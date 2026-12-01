@@ -1,0 +1,17 @@
+Oi Marco, tudo bem?
+
+Segue um resumo de como está a aba Despesas do regulador (LTDEV-104). A entrega continua prevista para 16/12.
+
+Já pronto
+- Análise e entendimento do projeto.
+- Backend: consulta das despesas, os três indicadores (Pagamento agendado, A receber e Em análise) e os filtros. Tudo vem do ClaimMovement, sem linked server, com corte em 01/11/2026 e despesa recusada fora dos indicadores, como você orientou.
+- Integração do Brasil (Service-IntegracaoBRS): a rotina nova que traz a situação das despesas do BRS2 está pronta e testada. Ela não sobrescreve despesa já fechada, cancelada ou excluída no Cloud, e ignora situações que não reconhece (fica registrado no log).
+
+Em andamento (até 02/12)
+- Exportação para Excel e fechamento do backend. A geração do arquivo será validada na homologação, porque o serviço de relatórios não roda no ambiente local.
+
+Próximos passos
+- 03/12 a 09/12: tela da aba Despesas (indicadores, filtros, tabela com cores e legenda, clique que abre a despesa no sinistro, botão de exportar). Boa parte da tela já está construída; essa etapa é de ajustes, traduções e testes visuais.
+- 10/12 a 16/12: testes, roteiro para a QA e entrega em homologação.
+
+Qualquer dúvida, fico à disposição.
