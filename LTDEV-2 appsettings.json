@@ -1,0 +1,73 @@
+{
+  "AppSettings": {
+    "Secret": "<igual ao appsettings da API do ambiente>",
+    "MasterPassword": "<igual ao appsettings da API do ambiente>",
+    "DisableRedis": true,
+    "DisableEventBus": true,
+    "DisableInsights": true,
+    "SecretCaptcha": "<igual ao appsettings da API do ambiente>",
+    "CorsOrigins": []
+  },
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=<servidor>;Database=<OneCrawfordDB>;Integrated Security=True",
+    "LogConnection": "Server=<servidor>;Database=<LogDB>;Integrated Security=True",
+    "RedisConnection": "<igual ao appsettings da API do ambiente>",
+    "LocalizationsConnection": "Server=<servidor>;Database=<LocalizationsDB>;Integrated Security=True"
+  },
+  "RabbitMQ": {
+    "Host": "<host do RabbitMQ do ambiente>",
+    "Timeout": 60,
+    "Username": "<usuario do RabbitMQ>",
+    "Password": "",
+    "Endpoint": {
+      "TaskSchedulerEndpoint": "TaskSchedulers",
+      "RealtimeEndpoint": "RTQueue",
+      "LogEndpoint": "LogEventDataQueue",
+      "BRS2EndPoint": "<igual ao appsettings da API do ambiente>",
+      "ReportEndPoint": "ReportQueue",
+      "EmailEndPoint": "EmailEndpoint",
+      "EmailReiterationEndPoint": "EmailReiterationQueue",
+      "ActiveDirectoryEndpoint": "ActiveDirectoryQueue",
+      "ImportEndPoint": "ImportConfigurationQueue",
+      "ClaimSystemLockEndPoint": "ClaimSystemLockEndPointQueue",
+      "FinanceEndPoint": "FinanceEndPointQueue",
+      "AuditEndPoint": "AuditEndPointQueue"
+    }
+  },
+  "Files": {
+    "Environment": "Developer",
+    "Temp": "<pasta compartilhada: o mesmo Files.Temp da API>",
+    "Attachments": "<o mesmo Files.Attachments da API>"
+  },
+  "Integration": {
+    "PeruUrl": "<igual ao appsettings da API do ambiente>",
+    "ArgentinaUrl": "<igual ao appsettings da API do ambiente>",
+    "MexicoUrl": "<igual ao appsettings da API do ambiente>",
+    "ColombiaUrl": "<igual ao appsettings da API do ambiente>"
+  },
+  "ServiceConfiguration": {
+    "ServiceName": "_OneCrawford EmailIndexingService HostedService",
+    "DisplayName": "_OneCrawford EmailIndexingService HostedService",
+    "Description": "Anexa nos sinistros os e-mails da caixa monitorada"
+  },
+  "Graph": {
+    "TenantId": "<tenant do Azure AD>",
+    "ClientId": "<client id do aplicativo>",
+    "CertificateThumbprint": "",
+    "ClientSecret": "",
+    "ProcessedFolder": "Processados",
+    "RejectedFolder": "Rejeitados",
+    "FoldersAtRoot": false,
+    "DeltaStatePath": "delta-state.txt"
+  },
+  "Indexing": {
+    "IntervalMinutes": 10,
+    "BatchSize": 50,
+    "MaxAttachmentSizeMB": 25,
+    "HealthPort": 0,
+    "AlertWindowMinutes": 60
+  },
+  "ServiceUser": {
+    "UserName": "<UniqueId (GUID) do usuario de servico em usr.UserX>"
+  }
+}

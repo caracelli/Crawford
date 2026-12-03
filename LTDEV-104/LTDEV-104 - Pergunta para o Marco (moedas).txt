@@ -1,0 +1,15 @@
+Oi Marco, tudo bem?
+
+Tenho uma dúvida sobre os indicadores da aba Despesas do regulador (LTDEV-104).
+
+Hoje os três totais (Pagamento agendado, A receber e Em análise) somam todas as despesas do regulador num valor só, mostrado com uma moeda. No Brasil isso não muda nada, porque tudo está em reais. Mas, se num país o regulador tiver despesas em mais de uma moeda (por exemplo, pesos e dólares na Argentina), a soma mistura as duas e o total fica sem sentido.
+
+Como você prefere?
+
+1. Um total por moeda em cada indicador (ex.: "ARS 120.000 | USD 350").
+2. Converter tudo para a moeda do país, usando a cotação que já fica gravada na despesa.
+3. Na prática o regulador só lança na moeda do país, então pode ficar como está.
+
+Isso só afeta os indicadores: na tabela, cada despesa já aparece com a sua moeda.
+
+Obrigado!
