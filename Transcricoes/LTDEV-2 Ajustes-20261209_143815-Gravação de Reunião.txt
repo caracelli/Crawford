@@ -1,0 +1,2899 @@
+Transcrição. Use as teclas de direção para navegar entre entradas de transcrição. Selecione uma entrada para navegar pela mídia até a hora da entrada.
+
+
+
+O conteúdo gerado por IA pode estar incorreto
+
+
+Caroline Poteria
+começou a transcrição
+Caroline Poteria
+0 6
+0:06
+Caroline Poteria 0 minutos 6 segundos
+Está vendo minha tela?
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 1 minuto 59 segundos
+o sistema entender que esse template de e-mail tem que ser utilizado. Eu tenho a parametrização. Aqui na parametrização eu tenho uma parametrização de e-mail, de template de e-mail. Então, o que acontece aqui, alteração de situação.
+Nelson Diniz
+2 minutos 11 segundos
+2:11
+Nelson Diniz 2 minutos 11 segundos
+That's.
+Caroline Poteria
+2 minutos 15 segundos
+2:15
+Caroline Poteria 2 minutos 15 segundos
+Todos os e-mails, todos esses templates, a gente tem uma ação. Essa ação, ela é um enum dentro do sistema, tá? Então, por exemplo, se eu quiser ver aqui onde ela está, por exemplo,
+Caroline Poteria 2 minutos 29 segundos
+Deixa eu pegar esse aqui. Esse aqui é do Peru, mas é só para a gente, para eu te mostrar onde ele está. Eu não lembro se ele está no back ou se ele está no micro serviço ou no está aqui no domínio, aqui está vendo? Tem um enum.
+Nelson Diniz
+2 minutos 34 segundos
+2:34
+Nelson Diniz 2 minutos 34 segundos
+Yes.
+Nelson Diniz 2 minutos 38 segundos
+Okay.
+Caroline Poteria
+2 minutos 45 segundos
+2:45
+Caroline Poteria 2 minutos 45 segundos
+De template de e-mail.
+Nelson Diniz
+2 minutos 48 segundos
+2:48
+Nelson Diniz 2 minutos 48 segundos
+Yeah.
+Caroline Poteria
+2 minutos 48 segundos
+2:48
+Caroline Poteria 2 minutos 48 segundos
+Tá vendo aqui? É, tem uma tabela que grava isso, aí eu replico o unique ID dela aqui, né? Então eu tenho aqui esse num e aqui também tem numerozinhos, né? Tem aqui e aqui, é aqui é uma constante do.
+Caroline Poteria 3 minutos 4 segundos
+com o unique ID e aqui em número né então isso daqui tá no meu domínio no meu projeto de domain nas entidades eu tenho esse types aqui que na verdade todos os enuns eles estão no mesmo lugar
+Caroline Poteria 3 minutos 19 segundos
+né então eu só separo aqui por pelo pelo nome da classe né eu gravo esse num aqui e esse num é o que aparece aqui na ação né então eu venho aqui parametrizar um template deixa eu pegar por exemplo isso aqui da situação
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 1 minuto 59 segundos
+o sistema entender que esse template de e-mail tem que ser utilizado. Eu tenho a parametrização. Aqui na parametrização eu tenho uma parametrização de e-mail, de template de e-mail. Então, o que acontece aqui, alteração de situação.
+ND
+Nelson Diniz
+2 minutos 11 segundos
+2:11
+Nelson Diniz 2 minutos 11 segundos
+That's.
+Caroline Poteria
+2 minutos 15 segundos
+2:15
+Caroline Poteria 2 minutos 15 segundos
+Todos os e-mails, todos esses templates, a gente tem uma ação. Essa ação, ela é um enum dentro do sistema, tá? Então, por exemplo, se eu quiser ver aqui onde ela está, por exemplo,
+Caroline Poteria 2 minutos 29 segundos
+Deixa eu pegar esse aqui. Esse aqui é do Peru, mas é só para a gente, para eu te mostrar onde ele está. Eu não lembro se ele está no back ou se ele está no micro serviço ou no está aqui no domínio, aqui está vendo? Tem um enum.
+ND
+Nelson Diniz
+2 minutos 34 segundos
+2:34
+Nelson Diniz 2 minutos 34 segundos
+Yes.
+Nelson Diniz 2 minutos 38 segundos
+Okay.
+Caroline Poteria
+2 minutos 45 segundos
+2:45
+Caroline Poteria 2 minutos 45 segundos
+De template de e-mail.
+ND
+Nelson Diniz
+2 minutos 48 segundos
+2:48
+Nelson Diniz 2 minutos 48 segundos
+Yeah.
+Caroline Poteria
+2 minutos 48 segundos
+2:48
+Caroline Poteria 2 minutos 48 segundos
+Tá vendo aqui? É, tem uma tabela que grava isso, aí eu replico o unique ID dela aqui, né? Então eu tenho aqui esse num e aqui também tem numerozinhos, né? Tem aqui e aqui, é aqui é uma constante do.
+Caroline Poteria 3 minutos 4 segundos
+com o unique ID e aqui em número né então isso daqui tá no meu domínio no meu projeto de domain nas entidades eu tenho esse types aqui que na verdade todos os enuns eles estão no mesmo lugar
+Caroline Poteria 3 minutos 19 segundos
+né então eu só separo aqui por pelo pelo nome da classe né eu gravo esse num aqui e esse num é o que aparece aqui na ação né então eu venho aqui parametrizar um template deixa eu pegar por exemplo isso aqui da situação
+Caroline Poteria 3 minutos 37 segundos
+Então, o que eu parametrizei? Aquele template que eu criei, que eu dei o nome de alteração de situação, ele está vinculado com a ação situation.
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Okay.
+Caroline Poteria
+3 minutos 47 segundos
+3:47
+Caroline Poteria 3 minutos 47 segundos
+Declarei aqui essa ação aqui, eu que vou definir no meu código o que ele vai fazer, mas aqui eu só fiz esse vínculo aqui do meu situation. Aí aqui, o que é legal? Eu posso parametrizar algumas coisas mais específicas. De repente, é um e-mail que eu quero sempre enviar fixo.
+Caroline Poteria 4 minutos 4 segundos
+Para uma pessoa diferente, porque por padrão, alguns e-mails eles já enviam direto para o regulador, tem coisas que já estão fixas no código, mas eu tenho essa opção aqui, onde eu posso adicionar outros e-mails, então, por exemplo, na ferramenta externa, quando eu faço um cadastro.
+ND
+Nelson Diniz
+4 minutos 20 segundos
+4:20
+Nelson Diniz 4 minutos 20 segundos
+Yes.
+Caroline Poteria
+4 minutos 21 segundos
+4:21
+Caroline Poteria 4 minutos 21 segundos
+Automaticamente ele manda para o gestor da área que ele puxou na base de dados, mas eu posso colocar aqui um e-mail, por exemplo, de um grupo de cadastro, então ele vai mandar para o gestor e também manda para o grupo, porque ele pegou pela parametrização aqui, tá?
+Caroline Poteria 4 minutos 36 segundos
+Aí aqui eu faço essa amarração entre o template e ação. Como que eu utilizo um?
+ND
+Nelson Diniz
+4 minutos 40 segundos
+4:40
+Nelson Diniz 4 minutos 40 segundos
+Está hoje eu tenho isso daí configurado na tabela lá, qual que é o e-mail de envio do da falha do coisa?
+Caroline Poteria
+4 minutos 48 segundos
+4:48
+Caroline Poteria 4 minutos 48 segundos
+Mm.
+ND
+Nelson Diniz
+4 minutos 50 segundos
+4:50
+Nelson Diniz 4 minutos 50 segundos
+Está eu poderia tirar de lá e jogar aí.
+Caroline Poteria
+4 minutos 50 segundos
+4:50
+Caroline Poteria 4 minutos 50 segundos
+Mm-hmm.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 1 minuto 59 segundos
+o sistema entender que esse template de e-mail tem que ser utilizado. Eu tenho a parametrização. Aqui na parametrização eu tenho uma parametrização de e-mail, de template de e-mail. Então, o que acontece aqui, alteração de situação.
+ND
+Nelson Diniz
+2 minutos 11 segundos
+2:11
+Nelson Diniz 2 minutos 11 segundos
+That's.
+Caroline Poteria
+2 minutos 15 segundos
+2:15
+Caroline Poteria 2 minutos 15 segundos
+Todos os e-mails, todos esses templates, a gente tem uma ação. Essa ação, ela é um enum dentro do sistema, tá? Então, por exemplo, se eu quiser ver aqui onde ela está, por exemplo,
+Caroline Poteria 2 minutos 29 segundos
+Deixa eu pegar esse aqui. Esse aqui é do Peru, mas é só para a gente, para eu te mostrar onde ele está. Eu não lembro se ele está no back ou se ele está no micro serviço ou no está aqui no domínio, aqui está vendo? Tem um enum.
+ND
+Nelson Diniz
+2 minutos 34 segundos
+2:34
+Nelson Diniz 2 minutos 34 segundos
+Yes.
+Nelson Diniz 2 minutos 38 segundos
+Okay.
+Caroline Poteria
+2 minutos 45 segundos
+2:45
+Caroline Poteria 2 minutos 45 segundos
+De template de e-mail.
+ND
+Nelson Diniz
+2 minutos 48 segundos
+2:48
+Nelson Diniz 2 minutos 48 segundos
+Yeah.
+Caroline Poteria
+2 minutos 48 segundos
+2:48
+Caroline Poteria 2 minutos 48 segundos
+Tá vendo aqui? É, tem uma tabela que grava isso, aí eu replico o unique ID dela aqui, né? Então eu tenho aqui esse num e aqui também tem numerozinhos, né? Tem aqui e aqui, é aqui é uma constante do.
+Caroline Poteria 3 minutos 4 segundos
+com o unique ID e aqui em número né então isso daqui tá no meu domínio no meu projeto de domain nas entidades eu tenho esse types aqui que na verdade todos os enuns eles estão no mesmo lugar
+Caroline Poteria 3 minutos 19 segundos
+né então eu só separo aqui por pelo pelo nome da classe né eu gravo esse num aqui e esse num é o que aparece aqui na ação né então eu venho aqui parametrizar um template deixa eu pegar por exemplo isso aqui da situação
+Caroline Poteria 3 minutos 37 segundos
+Então, o que eu parametrizei? Aquele template que eu criei, que eu dei o nome de alteração de situação, ele está vinculado com a ação situation.
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Okay.
+Caroline Poteria
+3 minutos 47 segundos
+3:47
+Caroline Poteria 3 minutos 47 segundos
+Declarei aqui essa ação aqui, eu que vou definir no meu código o que ele vai fazer, mas aqui eu só fiz esse vínculo aqui do meu situation. Aí aqui, o que é legal? Eu posso parametrizar algumas coisas mais específicas. De repente, é um e-mail que eu quero sempre enviar fixo.
+Caroline Poteria 4 minutos 4 segundos
+Para uma pessoa diferente, porque por padrão, alguns e-mails eles já enviam direto para o regulador, tem coisas que já estão fixas no código, mas eu tenho essa opção aqui, onde eu posso adicionar outros e-mails, então, por exemplo, na ferramenta externa, quando eu faço um cadastro.
+ND
+Nelson Diniz
+4 minutos 20 segundos
+4:20
+Nelson Diniz 4 minutos 20 segundos
+Yes.
+Caroline Poteria
+4 minutos 21 segundos
+4:21
+Caroline Poteria 4 minutos 21 segundos
+Automaticamente ele manda para o gestor da área que ele puxou na base de dados, mas eu posso colocar aqui um e-mail, por exemplo, de um grupo de cadastro, então ele vai mandar para o gestor e também manda para o grupo, porque ele pegou pela parametrização aqui, tá?
+Caroline Poteria 4 minutos 36 segundos
+Aí aqui eu faço essa amarração entre o template e ação. Como que eu utilizo um?
+ND
+Nelson Diniz
+4 minutos 40 segundos
+4:40
+Nelson Diniz 4 minutos 40 segundos
+Está hoje eu tenho isso daí configurado na tabela lá, qual que é o e-mail de envio do da falha do coisa?
+Caroline Poteria
+4 minutos 48 segundos
+4:48
+Caroline Poteria 4 minutos 48 segundos
+Mm.
+ND
+Nelson Diniz
+4 minutos 50 segundos
+4:50
+Nelson Diniz 4 minutos 50 segundos
+Está eu poderia tirar de lá e jogar aí.
+Caroline Poteria
+4 minutos 50 segundos
+4:50
+Caroline Poteria 4 minutos 50 segundos
+Mm-hmm.
+Caroline Poteria 4 minutos 54 segundos
+Pode ser também, pode ser, porque pode ser sim, porque pode que vai mudar por país. Os outros países vão ser em meios diferentes aí aqui.
+ND
+Nelson Diniz
+5 minutos
+5:00
+Nelson Diniz 5 minutos
+Um.
+Nelson Diniz 5 minutos 3 segundos
+Não, lá ele está pro país, cada país lá a gente configura a linha dele.
+Caroline Poteria
+5 minutos 6 segundos
+5:06
+Caroline Poteria 5 minutos 6 segundos
+Sim, uhum, entendi. É, pode ser. Pode deixar lá, é. Mas eu acho que é melhor deixar lá, porque é um e-mail que dificilmente vai mudar. Eu tenho medo de deixar aqui, alguém vai mexer, entendeu? Aqui é mais para casos específicos mesmo, de tipo.
+ND
+Nelson Diniz
+5 minutos 18 segundos
+5:18
+Nelson Diniz 5 minutos 18 segundos
+Yeah.
+Caroline Poteria
+5 minutos 21 segundos
+5:21
+Caroline Poteria 5 minutos 21 segundos
+Alguém adicional, porque aquele lá é obrigatório. Ele sempre tem que mandar para aquele meio. Esse daqui é mais um opcional. Tanto que aqui, por exemplo, não tem ninguém, então ele só vai mandar para as pessoas que já estão fixas no código.
+ND
+Nelson Diniz
+5 minutos 30 segundos
+5:30
+Nelson Diniz 5 minutos 30 segundos
+Yeah.
+Nelson Diniz 5 minutos 33 segundos
+Tá aí no caso, no caso eu leria aí também e se tiver alguém aí ele vai adicionar para o que está para metade mais esse alguém.
+Caroline Poteria
+5 minutos 39 segundos
+5:39
+Caroline Poteria 5 minutos 39 segundos
+Isso.
+Caroline Poteria 5 minutos 41 segundos
+exato exatamente e como que é essa parametrização aqui ó na situation eu até peguei o mesmo exemplo para você ver aqui na situation depois que ele faz tudo que ele tem que fazer ele vem aqui no final ele verifica tem uma validação aqui você precisa enviar e-mail no seu caso vai ser sempre enviar então não precisa da validação
+ND
+Nelson Diniz
+5 minutos 50 segundos
+5:50
+Nelson Diniz 5 minutos 50 segundos
+Yeah.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 3 minutos 37 segundos
+Então, o que eu parametrizei? Aquele template que eu criei, que eu dei o nome de alteração de situação, ele está vinculado com a ação situation.
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Okay.
+Caroline Poteria
+3 minutos 47 segundos
+3:47
+Caroline Poteria 3 minutos 47 segundos
+Declarei aqui essa ação aqui, eu que vou definir no meu código o que ele vai fazer, mas aqui eu só fiz esse vínculo aqui do meu situation. Aí aqui, o que é legal? Eu posso parametrizar algumas coisas mais específicas. De repente, é um e-mail que eu quero sempre enviar fixo.
+Caroline Poteria 4 minutos 4 segundos
+Para uma pessoa diferente, porque por padrão, alguns e-mails eles já enviam direto para o regulador, tem coisas que já estão fixas no código, mas eu tenho essa opção aqui, onde eu posso adicionar outros e-mails, então, por exemplo, na ferramenta externa, quando eu faço um cadastro.
+ND
+Nelson Diniz
+4 minutos 20 segundos
+4:20
+Nelson Diniz 4 minutos 20 segundos
+Yes.
+Caroline Poteria
+4 minutos 21 segundos
+4:21
+Caroline Poteria 4 minutos 21 segundos
+Automaticamente ele manda para o gestor da área que ele puxou na base de dados, mas eu posso colocar aqui um e-mail, por exemplo, de um grupo de cadastro, então ele vai mandar para o gestor e também manda para o grupo, porque ele pegou pela parametrização aqui, tá?
+Caroline Poteria 4 minutos 36 segundos
+Aí aqui eu faço essa amarração entre o template e ação. Como que eu utilizo um?
+ND
+Nelson Diniz
+4 minutos 40 segundos
+4:40
+Nelson Diniz 4 minutos 40 segundos
+Está hoje eu tenho isso daí configurado na tabela lá, qual que é o e-mail de envio do da falha do coisa?
+Caroline Poteria
+4 minutos 48 segundos
+4:48
+Caroline Poteria 4 minutos 48 segundos
+Mm.
+ND
+Nelson Diniz
+4 minutos 50 segundos
+4:50
+Nelson Diniz 4 minutos 50 segundos
+Está eu poderia tirar de lá e jogar aí.
+Caroline Poteria
+4 minutos 50 segundos
+4:50
+Caroline Poteria 4 minutos 50 segundos
+Mm-hmm.
+Caroline Poteria 4 minutos 54 segundos
+Pode ser também, pode ser, porque pode ser sim, porque pode que vai mudar por país. Os outros países vão ser em meios diferentes aí aqui.
+ND
+Nelson Diniz
+5 minutos
+5:00
+Nelson Diniz 5 minutos
+Um.
+Nelson Diniz 5 minutos 3 segundos
+Não, lá ele está pro país, cada país lá a gente configura a linha dele.
+Caroline Poteria
+5 minutos 6 segundos
+5:06
+Caroline Poteria 5 minutos 6 segundos
+Sim, uhum, entendi. É, pode ser. Pode deixar lá, é. Mas eu acho que é melhor deixar lá, porque é um e-mail que dificilmente vai mudar. Eu tenho medo de deixar aqui, alguém vai mexer, entendeu? Aqui é mais para casos específicos mesmo, de tipo.
+ND
+Nelson Diniz
+5 minutos 18 segundos
+5:18
+Nelson Diniz 5 minutos 18 segundos
+Yeah.
+Caroline Poteria
+5 minutos 21 segundos
+5:21
+Caroline Poteria 5 minutos 21 segundos
+Alguém adicional, porque aquele lá é obrigatório. Ele sempre tem que mandar para aquele meio. Esse daqui é mais um opcional. Tanto que aqui, por exemplo, não tem ninguém, então ele só vai mandar para as pessoas que já estão fixas no código.
+ND
+Nelson Diniz
+5 minutos 30 segundos
+5:30
+Nelson Diniz 5 minutos 30 segundos
+Yeah.
+Nelson Diniz 5 minutos 33 segundos
+Tá aí no caso, no caso eu leria aí também e se tiver alguém aí ele vai adicionar para o que está para metade mais esse alguém.
+Caroline Poteria
+5 minutos 39 segundos
+5:39
+Caroline Poteria 5 minutos 39 segundos
+Isso.
+Caroline Poteria 5 minutos 41 segundos
+exato exatamente e como que é essa parametrização aqui ó na situation eu até peguei o mesmo exemplo para você ver aqui na situation depois que ele faz tudo que ele tem que fazer ele vem aqui no final ele verifica tem uma validação aqui você precisa enviar e-mail no seu caso vai ser sempre enviar então não precisa da validação
+ND
+Nelson Diniz
+5 minutos 50 segundos
+5:50
+Nelson Diniz 5 minutos 50 segundos
+Yeah.
+Caroline Poteria
+6 minutos 1 segundo
+6:01
+Caroline Poteria 6 minutos 1 segundo
+Ele tem aqui, Oh, esse two é o seu, é o que você já tem, que hoje ele já busca lá do ele já busca do da tabela. Aqui é a mesma coisa, porque ele está pegando as pessoas que são que estão na tabela de situação do.
+ND
+Nelson Diniz
+6 minutos 2 segundos
+6:02
+Nelson Diniz 6 minutos 2 segundos
+Yes.
+Nelson Diniz 6 minutos 4 segundos
+Yes.
+Nelson Diniz 6 minutos 6 segundos
+Sim.
+Nelson Diniz 6 minutos 8 segundos
+uma tabela
+Caroline Poteria
+6 minutos 17 segundos
+6:17
+Caroline Poteria 6 minutos 17 segundos
+Da daquela situação, aquele é, mas é a mesma coisa. Ele só está pegando o e-mail daquela pessoa. Aí é isso aqui, aqui que ele pega o template, então ele chama. Ele tem essa função de getParametrization, já é fixo. Todos os nossos envios de e-mail já utilizam essa mesma função.
+Caroline Poteria 6 minutos 34 segundos
+Ele dá um new aqui e ele passa o root ID, que é o padrão, operação, suboperação e o template, que são as informações que eu tenho aqui. Então eu passo a operação, a seguradora.
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Okay.
+Caroline Poteria
+6 minutos 47 segundos
+6:47
+Caroline Poteria 6 minutos 47 segundos
+É o insurance, o root ID, que é sempre o primeiro que a gente passa, porque ele tem que saber qual o país. E o template do e-mail. Esse template é o enum que está salvo aqui. Ó, situation, situation. Então aqui é a amarração.
+ND
+Nelson Diniz
+6 minutos 48 segundos
+6:48
+Nelson Diniz 6 minutos 48 segundos
+Okay.
+Caroline Poteria
+7 minutos 3 segundos
+7:03
+Caroline Poteria 7 minutos 3 segundos
+Que eu sei é para qual parametrização eu tenho que pegar. Aí o próprio sistema vai verificar isso. Se ele encontrar uma parametrização, ele monta o envio do e-mail aqui. Se ele não encontrar nada, ele pula.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 4 minutos 54 segundos
+Pode ser também, pode ser, porque pode ser sim, porque pode que vai mudar por país. Os outros países vão ser em meios diferentes aí aqui.
+ND
+Nelson Diniz
+5 minutos
+5:00
+Nelson Diniz 5 minutos
+Um.
+Nelson Diniz 5 minutos 3 segundos
+Não, lá ele está pro país, cada país lá a gente configura a linha dele.
+Caroline Poteria
+5 minutos 6 segundos
+5:06
+Caroline Poteria 5 minutos 6 segundos
+Sim, uhum, entendi. É, pode ser. Pode deixar lá, é. Mas eu acho que é melhor deixar lá, porque é um e-mail que dificilmente vai mudar. Eu tenho medo de deixar aqui, alguém vai mexer, entendeu? Aqui é mais para casos específicos mesmo, de tipo.
+ND
+Nelson Diniz
+5 minutos 18 segundos
+5:18
+Nelson Diniz 5 minutos 18 segundos
+Yeah.
+Caroline Poteria
+5 minutos 21 segundos
+5:21
+Caroline Poteria 5 minutos 21 segundos
+Alguém adicional, porque aquele lá é obrigatório. Ele sempre tem que mandar para aquele meio. Esse daqui é mais um opcional. Tanto que aqui, por exemplo, não tem ninguém, então ele só vai mandar para as pessoas que já estão fixas no código.
+ND
+Nelson Diniz
+5 minutos 30 segundos
+5:30
+Nelson Diniz 5 minutos 30 segundos
+Yeah.
+Nelson Diniz 5 minutos 33 segundos
+Tá aí no caso, no caso eu leria aí também e se tiver alguém aí ele vai adicionar para o que está para metade mais esse alguém.
+Caroline Poteria
+5 minutos 39 segundos
+5:39
+Caroline Poteria 5 minutos 39 segundos
+Isso.
+Caroline Poteria 5 minutos 41 segundos
+exato exatamente e como que é essa parametrização aqui ó na situation eu até peguei o mesmo exemplo para você ver aqui na situation depois que ele faz tudo que ele tem que fazer ele vem aqui no final ele verifica tem uma validação aqui você precisa enviar e-mail no seu caso vai ser sempre enviar então não precisa da validação
+ND
+Nelson Diniz
+5 minutos 50 segundos
+5:50
+Nelson Diniz 5 minutos 50 segundos
+Yeah.
+Caroline Poteria
+6 minutos 1 segundo
+6:01
+Caroline Poteria 6 minutos 1 segundo
+Ele tem aqui, Oh, esse two é o seu, é o que você já tem, que hoje ele já busca lá do ele já busca do da tabela. Aqui é a mesma coisa, porque ele está pegando as pessoas que são que estão na tabela de situação do.
+ND
+Nelson Diniz
+6 minutos 2 segundos
+6:02
+Nelson Diniz 6 minutos 2 segundos
+Yes.
+Nelson Diniz 6 minutos 4 segundos
+Yes.
+Nelson Diniz 6 minutos 6 segundos
+Sim.
+Nelson Diniz 6 minutos 8 segundos
+uma tabela
+Caroline Poteria
+6 minutos 17 segundos
+6:17
+Caroline Poteria 6 minutos 17 segundos
+Da daquela situação, aquele é, mas é a mesma coisa. Ele só está pegando o e-mail daquela pessoa. Aí é isso aqui, aqui que ele pega o template, então ele chama. Ele tem essa função de getParametrization, já é fixo. Todos os nossos envios de e-mail já utilizam essa mesma função.
+Caroline Poteria 6 minutos 34 segundos
+Ele dá um new aqui e ele passa o root ID, que é o padrão, operação, suboperação e o template, que são as informações que eu tenho aqui. Então eu passo a operação, a seguradora.
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Okay.
+Caroline Poteria
+6 minutos 47 segundos
+6:47
+Caroline Poteria 6 minutos 47 segundos
+É o insurance, o root ID, que é sempre o primeiro que a gente passa, porque ele tem que saber qual o país. E o template do e-mail. Esse template é o enum que está salvo aqui. Ó, situation, situation. Então aqui é a amarração.
+ND
+Nelson Diniz
+6 minutos 48 segundos
+6:48
+Nelson Diniz 6 minutos 48 segundos
+Okay.
+Caroline Poteria
+7 minutos 3 segundos
+7:03
+Caroline Poteria 7 minutos 3 segundos
+Que eu sei é para qual parametrização eu tenho que pegar. Aí o próprio sistema vai verificar isso. Se ele encontrar uma parametrização, ele monta o envio do e-mail aqui. Se ele não encontrar nada, ele pula.
+ND
+Nelson Diniz
+7 minutos 4 segundos
+7:04
+Nelson Diniz 7 minutos 4 segundos
+Sure.
+Caroline Poteria
+7 minutos 18 segundos
+7:18
+Caroline Poteria 7 minutos 18 segundos
+Ele encontrando aqui uma parametrização, ele vai montar aqui o e-mail, então aqui no caso ele tem esse e-mail message clean, ele passa aqui as informações do sinistro, as informações para mandar o e-mail, desculpa, então ele tem aqui um.
+ND
+Nelson Diniz
+7 minutos 22 segundos
+7:22
+Nelson Diniz 7 minutos 22 segundos
+Okay.
+Caroline Poteria
+7 minutos 35 segundos
+7:35
+Caroline Poteria 7 minutos 35 segundos
+o attachment se tiver as datas né aqui o body esse body ele pega do template assim como o assunto né que são os que a gente cadastrou lá naquele primeiro template aí aqui ele pega os e-mails da parametrização
+ND
+Nelson Diniz
+7 minutos 36 segundos
+7:36
+Nelson Diniz 7 minutos 36 segundos
+Yeah.
+Caroline Poteria
+7 minutos 52 segundos
+7:52
+Caroline Poteria 7 minutos 52 segundos
+Então aqui ele tem essa validação, se ele encontrar algum e-mail, ele adiciona no e-mail zed aqui, que é o two.
+ND
+Nelson Diniz
+7 minutos 59 segundos
+7:59
+Nelson Diniz 7 minutos 59 segundos
+Yeah.
+Nelson Diniz 8 minutos 1 segundo
+Okay.
+Caroline Poteria
+8 minutos 4 segundos
+8:04
+Caroline Poteria 8 minutos 4 segundos
+Eu acho que esse aqui ainda está até um pouco velho, eu vou procurar o que um outro que eu acho que está mais novo, mas de qualquer forma é esse bloquinho aqui.
+Caroline Poteria 8 minutos 14 segundos
+que é padrão para todo mundo. Então ele vai lá, ele cria aqui o template do e-mail, aqui ele faz a substituições, caso ele tenha, no caso esse daqui tem uma observação que tem observação da situação, então ele faz essa troca aqui é.
+ND
+Nelson Diniz
+8 minutos 28 segundos
+8:28
+Nelson Diniz 8 minutos 28 segundos
+Yeah.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 1 minuto 59 segundos
+o sistema entender que esse template de e-mail tem que ser utilizado. Eu tenho a parametrização. Aqui na parametrização eu tenho uma parametrização de e-mail, de template de e-mail. Então, o que acontece aqui, alteração de situação.
+ND
+Nelson Diniz
+2 minutos 11 segundos
+2:11
+Nelson Diniz 2 minutos 11 segundos
+That's.
+Caroline Poteria
+2 minutos 15 segundos
+2:15
+Caroline Poteria 2 minutos 15 segundos
+Todos os e-mails, todos esses templates, a gente tem uma ação. Essa ação, ela é um enum dentro do sistema, tá? Então, por exemplo, se eu quiser ver aqui onde ela está, por exemplo,
+Caroline Poteria 2 minutos 29 segundos
+Deixa eu pegar esse aqui. Esse aqui é do Peru, mas é só para a gente, para eu te mostrar onde ele está. Eu não lembro se ele está no back ou se ele está no micro serviço ou no está aqui no domínio, aqui está vendo? Tem um enum.
+ND
+Nelson Diniz
+2 minutos 34 segundos
+2:34
+Nelson Diniz 2 minutos 34 segundos
+Yes.
+Nelson Diniz 2 minutos 38 segundos
+Okay.
+Caroline Poteria
+2 minutos 45 segundos
+2:45
+Caroline Poteria 2 minutos 45 segundos
+De template de e-mail.
+ND
+Nelson Diniz
+2 minutos 48 segundos
+2:48
+Nelson Diniz 2 minutos 48 segundos
+Yeah.
+Caroline Poteria
+2 minutos 48 segundos
+2:48
+Caroline Poteria 2 minutos 48 segundos
+Tá vendo aqui? É, tem uma tabela que grava isso, aí eu replico o unique ID dela aqui, né? Então eu tenho aqui esse num e aqui também tem numerozinhos, né? Tem aqui e aqui, é aqui é uma constante do.
+Caroline Poteria 3 minutos 4 segundos
+com o unique ID e aqui em número né então isso daqui tá no meu domínio no meu projeto de domain nas entidades eu tenho esse types aqui que na verdade todos os enuns eles estão no mesmo lugar
+Caroline Poteria 3 minutos 19 segundos
+né então eu só separo aqui por pelo pelo nome da classe né eu gravo esse num aqui e esse num é o que aparece aqui na ação né então eu venho aqui parametrizar um template deixa eu pegar por exemplo isso aqui da situação
+Caroline Poteria 3 minutos 37 segundos
+Então, o que eu parametrizei? Aquele template que eu criei, que eu dei o nome de alteração de situação, ele está vinculado com a ação situation.
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Okay.
+Caroline Poteria
+3 minutos 47 segundos
+3:47
+Caroline Poteria 3 minutos 47 segundos
+Declarei aqui essa ação aqui, eu que vou definir no meu código o que ele vai fazer, mas aqui eu só fiz esse vínculo aqui do meu situation. Aí aqui, o que é legal? Eu posso parametrizar algumas coisas mais específicas. De repente, é um e-mail que eu quero sempre enviar fixo.
+Caroline Poteria 4 minutos 4 segundos
+Para uma pessoa diferente, porque por padrão, alguns e-mails eles já enviam direto para o regulador, tem coisas que já estão fixas no código, mas eu tenho essa opção aqui, onde eu posso adicionar outros e-mails, então, por exemplo, na ferramenta externa, quando eu faço um cadastro.
+ND
+Nelson Diniz
+4 minutos 20 segundos
+4:20
+Nelson Diniz 4 minutos 20 segundos
+Yes.
+Caroline Poteria
+4 minutos 21 segundos
+4:21
+Caroline Poteria 4 minutos 21 segundos
+Automaticamente ele manda para o gestor da área que ele puxou na base de dados, mas eu posso colocar aqui um e-mail, por exemplo, de um grupo de cadastro, então ele vai mandar para o gestor e também manda para o grupo, porque ele pegou pela parametrização aqui, tá?
+Caroline Poteria 4 minutos 36 segundos
+Aí aqui eu faço essa amarração entre o template e ação. Como que eu utilizo um?
+ND
+Nelson Diniz
+4 minutos 40 segundos
+4:40
+Nelson Diniz 4 minutos 40 segundos
+Está hoje eu tenho isso daí configurado na tabela lá, qual que é o e-mail de envio do da falha do coisa?
+Caroline Poteria
+4 minutos 48 segundos
+4:48
+Caroline Poteria 4 minutos 48 segundos
+Mm.
+ND
+Nelson Diniz
+4 minutos 50 segundos
+4:50
+Nelson Diniz 4 minutos 50 segundos
+Está eu poderia tirar de lá e jogar aí.
+Caroline Poteria
+4 minutos 50 segundos
+4:50
+Caroline Poteria 4 minutos 50 segundos
+Mm-hmm.
+Caroline Poteria 4 minutos 54 segundos
+Pode ser também, pode ser, porque pode ser sim, porque pode que vai mudar por país. Os outros países vão ser em meios diferentes aí aqui.
+ND
+Nelson Diniz
+5 minutos
+5:00
+Nelson Diniz 5 minutos
+Um.
+Nelson Diniz 5 minutos 3 segundos
+Não, lá ele está pro país, cada país lá a gente configura a linha dele.
+Caroline Poteria
+5 minutos 6 segundos
+5:06
+Caroline Poteria 5 minutos 6 segundos
+Sim, uhum, entendi. É, pode ser. Pode deixar lá, é. Mas eu acho que é melhor deixar lá, porque é um e-mail que dificilmente vai mudar. Eu tenho medo de deixar aqui, alguém vai mexer, entendeu? Aqui é mais para casos específicos mesmo, de tipo.
+ND
+Nelson Diniz
+5 minutos 18 segundos
+5:18
+Nelson Diniz 5 minutos 18 segundos
+Yeah.
+Caroline Poteria
+5 minutos 21 segundos
+5:21
+Caroline Poteria 5 minutos 21 segundos
+Alguém adicional, porque aquele lá é obrigatório. Ele sempre tem que mandar para aquele meio. Esse daqui é mais um opcional. Tanto que aqui, por exemplo, não tem ninguém, então ele só vai mandar para as pessoas que já estão fixas no código.
+ND
+Nelson Diniz
+5 minutos 30 segundos
+5:30
+Nelson Diniz 5 minutos 30 segundos
+Yeah.
+Nelson Diniz 5 minutos 33 segundos
+Tá aí no caso, no caso eu leria aí também e se tiver alguém aí ele vai adicionar para o que está para metade mais esse alguém.
+Caroline Poteria
+5 minutos 39 segundos
+5:39
+Caroline Poteria 5 minutos 39 segundos
+Isso.
+Caroline Poteria 5 minutos 41 segundos
+exato exatamente e como que é essa parametrização aqui ó na situation eu até peguei o mesmo exemplo para você ver aqui na situation depois que ele faz tudo que ele tem que fazer ele vem aqui no final ele verifica tem uma validação aqui você precisa enviar e-mail no seu caso vai ser sempre enviar então não precisa da validação
+ND
+Nelson Diniz
+5 minutos 50 segundos
+5:50
+Nelson Diniz 5 minutos 50 segundos
+Yeah.
+Caroline Poteria
+6 minutos 1 segundo
+6:01
+Caroline Poteria 6 minutos 1 segundo
+Ele tem aqui, Oh, esse two é o seu, é o que você já tem, que hoje ele já busca lá do ele já busca do da tabela. Aqui é a mesma coisa, porque ele está pegando as pessoas que são que estão na tabela de situação do.
+ND
+Nelson Diniz
+6 minutos 2 segundos
+6:02
+Nelson Diniz 6 minutos 2 segundos
+Yes.
+Nelson Diniz 6 minutos 4 segundos
+Yes.
+Nelson Diniz 6 minutos 6 segundos
+Sim.
+Nelson Diniz 6 minutos 8 segundos
+uma tabela
+Caroline Poteria
+6 minutos 17 segundos
+6:17
+Caroline Poteria 6 minutos 17 segundos
+Da daquela situação, aquele é, mas é a mesma coisa. Ele só está pegando o e-mail daquela pessoa. Aí é isso aqui, aqui que ele pega o template, então ele chama. Ele tem essa função de getParametrization, já é fixo. Todos os nossos envios de e-mail já utilizam essa mesma função.
+Caroline Poteria 6 minutos 34 segundos
+Ele dá um new aqui e ele passa o root ID, que é o padrão, operação, suboperação e o template, que são as informações que eu tenho aqui. Então eu passo a operação, a seguradora.
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Okay.
+Caroline Poteria
+6 minutos 47 segundos
+6:47
+Caroline Poteria 6 minutos 47 segundos
+É o insurance, o root ID, que é sempre o primeiro que a gente passa, porque ele tem que saber qual o país. E o template do e-mail. Esse template é o enum que está salvo aqui. Ó, situation, situation. Então aqui é a amarração.
+ND
+Nelson Diniz
+6 minutos 48 segundos
+6:48
+Nelson Diniz 6 minutos 48 segundos
+Okay.
+Caroline Poteria
+7 minutos 3 segundos
+7:03
+Caroline Poteria 7 minutos 3 segundos
+Que eu sei é para qual parametrização eu tenho que pegar. Aí o próprio sistema vai verificar isso. Se ele encontrar uma parametrização, ele monta o envio do e-mail aqui. Se ele não encontrar nada, ele pula.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 4 minutos 54 segundos
+Pode ser também, pode ser, porque pode ser sim, porque pode que vai mudar por país. Os outros países vão ser em meios diferentes aí aqui.
+ND
+Nelson Diniz
+5 minutos
+5:00
+Nelson Diniz 5 minutos
+Um.
+Nelson Diniz 5 minutos 3 segundos
+Não, lá ele está pro país, cada país lá a gente configura a linha dele.
+Caroline Poteria
+5 minutos 6 segundos
+5:06
+Caroline Poteria 5 minutos 6 segundos
+Sim, uhum, entendi. É, pode ser. Pode deixar lá, é. Mas eu acho que é melhor deixar lá, porque é um e-mail que dificilmente vai mudar. Eu tenho medo de deixar aqui, alguém vai mexer, entendeu? Aqui é mais para casos específicos mesmo, de tipo.
+ND
+Nelson Diniz
+5 minutos 18 segundos
+5:18
+Nelson Diniz 5 minutos 18 segundos
+Yeah.
+Caroline Poteria
+5 minutos 21 segundos
+5:21
+Caroline Poteria 5 minutos 21 segundos
+Alguém adicional, porque aquele lá é obrigatório. Ele sempre tem que mandar para aquele meio. Esse daqui é mais um opcional. Tanto que aqui, por exemplo, não tem ninguém, então ele só vai mandar para as pessoas que já estão fixas no código.
+ND
+Nelson Diniz
+5 minutos 30 segundos
+5:30
+Nelson Diniz 5 minutos 30 segundos
+Yeah.
+Nelson Diniz 5 minutos 33 segundos
+Tá aí no caso, no caso eu leria aí também e se tiver alguém aí ele vai adicionar para o que está para metade mais esse alguém.
+Caroline Poteria
+5 minutos 39 segundos
+5:39
+Caroline Poteria 5 minutos 39 segundos
+Isso.
+Caroline Poteria 5 minutos 41 segundos
+exato exatamente e como que é essa parametrização aqui ó na situation eu até peguei o mesmo exemplo para você ver aqui na situation depois que ele faz tudo que ele tem que fazer ele vem aqui no final ele verifica tem uma validação aqui você precisa enviar e-mail no seu caso vai ser sempre enviar então não precisa da validação
+ND
+Nelson Diniz
+5 minutos 50 segundos
+5:50
+Nelson Diniz 5 minutos 50 segundos
+Yeah.
+Caroline Poteria
+6 minutos 1 segundo
+6:01
+Caroline Poteria 6 minutos 1 segundo
+Ele tem aqui, Oh, esse two é o seu, é o que você já tem, que hoje ele já busca lá do ele já busca do da tabela. Aqui é a mesma coisa, porque ele está pegando as pessoas que são que estão na tabela de situação do.
+ND
+Nelson Diniz
+6 minutos 2 segundos
+6:02
+Nelson Diniz 6 minutos 2 segundos
+Yes.
+Nelson Diniz 6 minutos 4 segundos
+Yes.
+Nelson Diniz 6 minutos 6 segundos
+Sim.
+Nelson Diniz 6 minutos 8 segundos
+uma tabela
+Caroline Poteria
+6 minutos 17 segundos
+6:17
+Caroline Poteria 6 minutos 17 segundos
+Da daquela situação, aquele é, mas é a mesma coisa. Ele só está pegando o e-mail daquela pessoa. Aí é isso aqui, aqui que ele pega o template, então ele chama. Ele tem essa função de getParametrization, já é fixo. Todos os nossos envios de e-mail já utilizam essa mesma função.
+Caroline Poteria 6 minutos 34 segundos
+Ele dá um new aqui e ele passa o root ID, que é o padrão, operação, suboperação e o template, que são as informações que eu tenho aqui. Então eu passo a operação, a seguradora.
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Okay.
+Caroline Poteria
+6 minutos 47 segundos
+6:47
+Caroline Poteria 6 minutos 47 segundos
+É o insurance, o root ID, que é sempre o primeiro que a gente passa, porque ele tem que saber qual o país. E o template do e-mail. Esse template é o enum que está salvo aqui. Ó, situation, situation. Então aqui é a amarração.
+ND
+Nelson Diniz
+6 minutos 48 segundos
+6:48
+Nelson Diniz 6 minutos 48 segundos
+Okay.
+Caroline Poteria
+7 minutos 3 segundos
+7:03
+Caroline Poteria 7 minutos 3 segundos
+Que eu sei é para qual parametrização eu tenho que pegar. Aí o próprio sistema vai verificar isso. Se ele encontrar uma parametrização, ele monta o envio do e-mail aqui. Se ele não encontrar nada, ele pula.
+ND
+Nelson Diniz
+7 minutos 4 segundos
+7:04
+Nelson Diniz 7 minutos 4 segundos
+Sure.
+Caroline Poteria
+7 minutos 18 segundos
+7:18
+Caroline Poteria 7 minutos 18 segundos
+Ele encontrando aqui uma parametrização, ele vai montar aqui o e-mail, então aqui no caso ele tem esse e-mail message clean, ele passa aqui as informações do sinistro, as informações para mandar o e-mail, desculpa, então ele tem aqui um.
+ND
+Nelson Diniz
+7 minutos 22 segundos
+7:22
+Nelson Diniz 7 minutos 22 segundos
+Okay.
+Caroline Poteria
+7 minutos 35 segundos
+7:35
+Caroline Poteria 7 minutos 35 segundos
+o attachment se tiver as datas né aqui o body esse body ele pega do template assim como o assunto né que são os que a gente cadastrou lá naquele primeiro template aí aqui ele pega os e-mails da parametrização
+ND
+Nelson Diniz
+7 minutos 36 segundos
+7:36
+Nelson Diniz 7 minutos 36 segundos
+Yeah.
+Caroline Poteria
+7 minutos 52 segundos
+7:52
+Caroline Poteria 7 minutos 52 segundos
+Então aqui ele tem essa validação, se ele encontrar algum e-mail, ele adiciona no e-mail zed aqui, que é o two.
+ND
+Nelson Diniz
+7 minutos 59 segundos
+7:59
+Nelson Diniz 7 minutos 59 segundos
+Yeah.
+Nelson Diniz 8 minutos 1 segundo
+Okay.
+Caroline Poteria
+8 minutos 4 segundos
+8:04
+Caroline Poteria 8 minutos 4 segundos
+Eu acho que esse aqui ainda está até um pouco velho, eu vou procurar o que um outro que eu acho que está mais novo, mas de qualquer forma é esse bloquinho aqui.
+Caroline Poteria 8 minutos 14 segundos
+que é padrão para todo mundo. Então ele vai lá, ele cria aqui o template do e-mail, aqui ele faz a substituições, caso ele tenha, no caso esse daqui tem uma observação que tem observação da situação, então ele faz essa troca aqui é.
+ND
+Nelson Diniz
+8 minutos 28 segundos
+8:28
+Nelson Diniz 8 minutos 28 segundos
+Yeah.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 1 minuto 59 segundos
+o sistema entender que esse template de e-mail tem que ser utilizado. Eu tenho a parametrização. Aqui na parametrização eu tenho uma parametrização de e-mail, de template de e-mail. Então, o que acontece aqui, alteração de situação.
+ND
+Nelson Diniz
+2 minutos 11 segundos
+2:11
+Nelson Diniz 2 minutos 11 segundos
+That's.
+Caroline Poteria
+2 minutos 15 segundos
+2:15
+Caroline Poteria 2 minutos 15 segundos
+Todos os e-mails, todos esses templates, a gente tem uma ação. Essa ação, ela é um enum dentro do sistema, tá? Então, por exemplo, se eu quiser ver aqui onde ela está, por exemplo,
+Caroline Poteria 2 minutos 29 segundos
+Deixa eu pegar esse aqui. Esse aqui é do Peru, mas é só para a gente, para eu te mostrar onde ele está. Eu não lembro se ele está no back ou se ele está no micro serviço ou no está aqui no domínio, aqui está vendo? Tem um enum.
+ND
+Nelson Diniz
+2 minutos 34 segundos
+2:34
+Nelson Diniz 2 minutos 34 segundos
+Yes.
+Nelson Diniz 2 minutos 38 segundos
+Okay.
+Caroline Poteria
+2 minutos 45 segundos
+2:45
+Caroline Poteria 2 minutos 45 segundos
+De template de e-mail.
+ND
+Nelson Diniz
+2 minutos 48 segundos
+2:48
+Nelson Diniz 2 minutos 48 segundos
+Yeah.
+Caroline Poteria
+2 minutos 48 segundos
+2:48
+Caroline Poteria 2 minutos 48 segundos
+Tá vendo aqui? É, tem uma tabela que grava isso, aí eu replico o unique ID dela aqui, né? Então eu tenho aqui esse num e aqui também tem numerozinhos, né? Tem aqui e aqui, é aqui é uma constante do.
+Caroline Poteria 3 minutos 4 segundos
+com o unique ID e aqui em número né então isso daqui tá no meu domínio no meu projeto de domain nas entidades eu tenho esse types aqui que na verdade todos os enuns eles estão no mesmo lugar
+Caroline Poteria 3 minutos 19 segundos
+né então eu só separo aqui por pelo pelo nome da classe né eu gravo esse num aqui e esse num é o que aparece aqui na ação né então eu venho aqui parametrizar um template deixa eu pegar por exemplo isso aqui da situação
+Caroline Poteria 3 minutos 37 segundos
+Então, o que eu parametrizei? Aquele template que eu criei, que eu dei o nome de alteração de situação, ele está vinculado com a ação situation.
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Okay.
+Caroline Poteria
+3 minutos 47 segundos
+3:47
+Caroline Poteria 3 minutos 47 segundos
+Declarei aqui essa ação aqui, eu que vou definir no meu código o que ele vai fazer, mas aqui eu só fiz esse vínculo aqui do meu situation. Aí aqui, o que é legal? Eu posso parametrizar algumas coisas mais específicas. De repente, é um e-mail que eu quero sempre enviar fixo.
+Caroline Poteria 4 minutos 4 segundos
+Para uma pessoa diferente, porque por padrão, alguns e-mails eles já enviam direto para o regulador, tem coisas que já estão fixas no código, mas eu tenho essa opção aqui, onde eu posso adicionar outros e-mails, então, por exemplo, na ferramenta externa, quando eu faço um cadastro.
+ND
+Nelson Diniz
+4 minutos 20 segundos
+4:20
+Nelson Diniz 4 minutos 20 segundos
+Yes.
+Caroline Poteria
+4 minutos 21 segundos
+4:21
+Caroline Poteria 4 minutos 21 segundos
+Automaticamente ele manda para o gestor da área que ele puxou na base de dados, mas eu posso colocar aqui um e-mail, por exemplo, de um grupo de cadastro, então ele vai mandar para o gestor e também manda para o grupo, porque ele pegou pela parametrização aqui, tá?
+Caroline Poteria 4 minutos 36 segundos
+Aí aqui eu faço essa amarração entre o template e ação. Como que eu utilizo um?
+ND
+Nelson Diniz
+4 minutos 40 segundos
+4:40
+Nelson Diniz 4 minutos 40 segundos
+Está hoje eu tenho isso daí configurado na tabela lá, qual que é o e-mail de envio do da falha do coisa?
+Caroline Poteria
+4 minutos 48 segundos
+4:48
+Caroline Poteria 4 minutos 48 segundos
+Mm.
+ND
+Nelson Diniz
+4 minutos 50 segundos
+4:50
+Nelson Diniz 4 minutos 50 segundos
+Está eu poderia tirar de lá e jogar aí.
+Caroline Poteria
+4 minutos 50 segundos
+4:50
+Caroline Poteria 4 minutos 50 segundos
+Mm-hmm.
+Caroline Poteria 4 minutos 54 segundos
+Pode ser também, pode ser, porque pode ser sim, porque pode que vai mudar por país. Os outros países vão ser em meios diferentes aí aqui.
+ND
+Nelson Diniz
+5 minutos
+5:00
+Nelson Diniz 5 minutos
+Um.
+Nelson Diniz 5 minutos 3 segundos
+Não, lá ele está pro país, cada país lá a gente configura a linha dele.
+Caroline Poteria
+5 minutos 6 segundos
+5:06
+Caroline Poteria 5 minutos 6 segundos
+Sim, uhum, entendi. É, pode ser. Pode deixar lá, é. Mas eu acho que é melhor deixar lá, porque é um e-mail que dificilmente vai mudar. Eu tenho medo de deixar aqui, alguém vai mexer, entendeu? Aqui é mais para casos específicos mesmo, de tipo.
+ND
+Nelson Diniz
+5 minutos 18 segundos
+5:18
+Nelson Diniz 5 minutos 18 segundos
+Yeah.
+Caroline Poteria
+5 minutos 21 segundos
+5:21
+Caroline Poteria 5 minutos 21 segundos
+Alguém adicional, porque aquele lá é obrigatório. Ele sempre tem que mandar para aquele meio. Esse daqui é mais um opcional. Tanto que aqui, por exemplo, não tem ninguém, então ele só vai mandar para as pessoas que já estão fixas no código.
+ND
+Nelson Diniz
+5 minutos 30 segundos
+5:30
+Nelson Diniz 5 minutos 30 segundos
+Yeah.
+Nelson Diniz 5 minutos 33 segundos
+Tá aí no caso, no caso eu leria aí também e se tiver alguém aí ele vai adicionar para o que está para metade mais esse alguém.
+Caroline Poteria
+5 minutos 39 segundos
+5:39
+Caroline Poteria 5 minutos 39 segundos
+Isso.
+Caroline Poteria 5 minutos 41 segundos
+exato exatamente e como que é essa parametrização aqui ó na situation eu até peguei o mesmo exemplo para você ver aqui na situation depois que ele faz tudo que ele tem que fazer ele vem aqui no final ele verifica tem uma validação aqui você precisa enviar e-mail no seu caso vai ser sempre enviar então não precisa da validação
+ND
+Nelson Diniz
+5 minutos 50 segundos
+5:50
+Nelson Diniz 5 minutos 50 segundos
+Yeah.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 1 minuto 59 segundos
+o sistema entender que esse template de e-mail tem que ser utilizado. Eu tenho a parametrização. Aqui na parametrização eu tenho uma parametrização de e-mail, de template de e-mail. Então, o que acontece aqui, alteração de situação.
+ND
+Nelson Diniz
+2 minutos 11 segundos
+2:11
+Nelson Diniz 2 minutos 11 segundos
+That's.
+Caroline Poteria
+2 minutos 15 segundos
+2:15
+Caroline Poteria 2 minutos 15 segundos
+Todos os e-mails, todos esses templates, a gente tem uma ação. Essa ação, ela é um enum dentro do sistema, tá? Então, por exemplo, se eu quiser ver aqui onde ela está, por exemplo,
+Caroline Poteria 2 minutos 29 segundos
+Deixa eu pegar esse aqui. Esse aqui é do Peru, mas é só para a gente, para eu te mostrar onde ele está. Eu não lembro se ele está no back ou se ele está no micro serviço ou no está aqui no domínio, aqui está vendo? Tem um enum.
+ND
+Nelson Diniz
+2 minutos 34 segundos
+2:34
+Nelson Diniz 2 minutos 34 segundos
+Yes.
+Nelson Diniz 2 minutos 38 segundos
+Okay.
+Caroline Poteria
+2 minutos 45 segundos
+2:45
+Caroline Poteria 2 minutos 45 segundos
+De template de e-mail.
+ND
+Nelson Diniz
+2 minutos 48 segundos
+2:48
+Nelson Diniz 2 minutos 48 segundos
+Yeah.
+Caroline Poteria
+2 minutos 48 segundos
+2:48
+Caroline Poteria 2 minutos 48 segundos
+Tá vendo aqui? É, tem uma tabela que grava isso, aí eu replico o unique ID dela aqui, né? Então eu tenho aqui esse num e aqui também tem numerozinhos, né? Tem aqui e aqui, é aqui é uma constante do.
+Caroline Poteria 3 minutos 4 segundos
+com o unique ID e aqui em número né então isso daqui tá no meu domínio no meu projeto de domain nas entidades eu tenho esse types aqui que na verdade todos os enuns eles estão no mesmo lugar
+Caroline Poteria 3 minutos 19 segundos
+né então eu só separo aqui por pelo pelo nome da classe né eu gravo esse num aqui e esse num é o que aparece aqui na ação né então eu venho aqui parametrizar um template deixa eu pegar por exemplo isso aqui da situação
+Caroline Poteria 3 minutos 37 segundos
+Então, o que eu parametrizei? Aquele template que eu criei, que eu dei o nome de alteração de situação, ele está vinculado com a ação situation.
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Okay.
+Caroline Poteria
+3 minutos 47 segundos
+3:47
+Caroline Poteria 3 minutos 47 segundos
+Declarei aqui essa ação aqui, eu que vou definir no meu código o que ele vai fazer, mas aqui eu só fiz esse vínculo aqui do meu situation. Aí aqui, o que é legal? Eu posso parametrizar algumas coisas mais específicas. De repente, é um e-mail que eu quero sempre enviar fixo.
+Caroline Poteria 4 minutos 4 segundos
+Para uma pessoa diferente, porque por padrão, alguns e-mails eles já enviam direto para o regulador, tem coisas que já estão fixas no código, mas eu tenho essa opção aqui, onde eu posso adicionar outros e-mails, então, por exemplo, na ferramenta externa, quando eu faço um cadastro.
+Nelson Diniz
+4 minutos 20 segundos
+4:20
+Nelson Diniz 4 minutos 20 segundos
+Yes.
+Caroline Poteria
+4 minutos 21 segundos
+4:21
+Caroline Poteria 4 minutos 21 segundos
+Automaticamente ele manda para o gestor da área que ele puxou na base de dados, mas eu posso colocar aqui um e-mail, por exemplo, de um grupo de cadastro, então ele vai mandar para o gestor e também manda para o grupo, porque ele pegou pela parametrização aqui, tá?
+Caroline Poteria 4 minutos 36 segundos
+Aí aqui eu faço essa amarração entre o template e ação. Como que eu utilizo um?
+Nelson Diniz
+4 minutos 40 segundos
+4:40
+Nelson Diniz 4 minutos 40 segundos
+Está hoje eu tenho isso daí configurado na tabela lá, qual que é o e-mail de envio do da falha do coisa?
+Caroline Poteria
+4 minutos 48 segundos
+4:48
+Caroline Poteria 4 minutos 48 segundos
+Mm.
+Nelson Diniz
+4 minutos 50 segundos
+4:50
+Nelson Diniz 4 minutos 50 segundos
+Está eu poderia tirar de lá e jogar aí.
+Caroline Poteria
+4 minutos 50 segundos
+4:50
+Caroline Poteria 4 minutos 50 segundos
+Mm-hmm.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 1 minuto 59 segundos
+o sistema entender que esse template de e-mail tem que ser utilizado. Eu tenho a parametrização. Aqui na parametrização eu tenho uma parametrização de e-mail, de template de e-mail. Então, o que acontece aqui, alteração de situação.
+ND
+Nelson Diniz
+2 minutos 11 segundos
+2:11
+Nelson Diniz 2 minutos 11 segundos
+That's.
+Caroline Poteria
+2 minutos 15 segundos
+2:15
+Caroline Poteria 2 minutos 15 segundos
+Todos os e-mails, todos esses templates, a gente tem uma ação. Essa ação, ela é um enum dentro do sistema, tá? Então, por exemplo, se eu quiser ver aqui onde ela está, por exemplo,
+Caroline Poteria 2 minutos 29 segundos
+Deixa eu pegar esse aqui. Esse aqui é do Peru, mas é só para a gente, para eu te mostrar onde ele está. Eu não lembro se ele está no back ou se ele está no micro serviço ou no está aqui no domínio, aqui está vendo? Tem um enum.
+ND
+Nelson Diniz
+2 minutos 34 segundos
+2:34
+Nelson Diniz 2 minutos 34 segundos
+Yes.
+Nelson Diniz 2 minutos 38 segundos
+Okay.
+Caroline Poteria
+2 minutos 45 segundos
+2:45
+Caroline Poteria 2 minutos 45 segundos
+De template de e-mail.
+ND
+Nelson Diniz
+2 minutos 48 segundos
+2:48
+Nelson Diniz 2 minutos 48 segundos
+Yeah.
+Caroline Poteria
+2 minutos 48 segundos
+2:48
+Caroline Poteria 2 minutos 48 segundos
+Tá vendo aqui? É, tem uma tabela que grava isso, aí eu replico o unique ID dela aqui, né? Então eu tenho aqui esse num e aqui também tem numerozinhos, né? Tem aqui e aqui, é aqui é uma constante do.
+Caroline Poteria 3 minutos 4 segundos
+com o unique ID e aqui em número né então isso daqui tá no meu domínio no meu projeto de domain nas entidades eu tenho esse types aqui que na verdade todos os enuns eles estão no mesmo lugar
+Caroline Poteria 3 minutos 19 segundos
+né então eu só separo aqui por pelo pelo nome da classe né eu gravo esse num aqui e esse num é o que aparece aqui na ação né então eu venho aqui parametrizar um template deixa eu pegar por exemplo isso aqui da situação
+Caroline Poteria 3 minutos 37 segundos
+Então, o que eu parametrizei? Aquele template que eu criei, que eu dei o nome de alteração de situação, ele está vinculado com a ação situation.
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Okay.
+Caroline Poteria
+3 minutos 47 segundos
+3:47
+Caroline Poteria 3 minutos 47 segundos
+Declarei aqui essa ação aqui, eu que vou definir no meu código o que ele vai fazer, mas aqui eu só fiz esse vínculo aqui do meu situation. Aí aqui, o que é legal? Eu posso parametrizar algumas coisas mais específicas. De repente, é um e-mail que eu quero sempre enviar fixo.
+Caroline Poteria 4 minutos 4 segundos
+Para uma pessoa diferente, porque por padrão, alguns e-mails eles já enviam direto para o regulador, tem coisas que já estão fixas no código, mas eu tenho essa opção aqui, onde eu posso adicionar outros e-mails, então, por exemplo, na ferramenta externa, quando eu faço um cadastro.
+ND
+Nelson Diniz
+4 minutos 20 segundos
+4:20
+Nelson Diniz 4 minutos 20 segundos
+Yes.
+Caroline Poteria
+4 minutos 21 segundos
+4:21
+Caroline Poteria 4 minutos 21 segundos
+Automaticamente ele manda para o gestor da área que ele puxou na base de dados, mas eu posso colocar aqui um e-mail, por exemplo, de um grupo de cadastro, então ele vai mandar para o gestor e também manda para o grupo, porque ele pegou pela parametrização aqui, tá?
+Caroline Poteria 4 minutos 36 segundos
+Aí aqui eu faço essa amarração entre o template e ação. Como que eu utilizo um?
+ND
+Nelson Diniz
+4 minutos 40 segundos
+4:40
+Nelson Diniz 4 minutos 40 segundos
+Está hoje eu tenho isso daí configurado na tabela lá, qual que é o e-mail de envio do da falha do coisa?
+Caroline Poteria
+4 minutos 48 segundos
+4:48
+Caroline Poteria 4 minutos 48 segundos
+Mm.
+ND
+Nelson Diniz
+4 minutos 50 segundos
+4:50
+Nelson Diniz 4 minutos 50 segundos
+Está eu poderia tirar de lá e jogar aí.
+Caroline Poteria
+4 minutos 50 segundos
+4:50
+Caroline Poteria 4 minutos 50 segundos
+Mm-hmm.
+Caroline Poteria 4 minutos 54 segundos
+Pode ser também, pode ser, porque pode ser sim, porque pode que vai mudar por país. Os outros países vão ser em meios diferentes aí aqui.
+ND
+Nelson Diniz
+5 minutos
+5:00
+Nelson Diniz 5 minutos
+Um.
+Nelson Diniz 5 minutos 3 segundos
+Não, lá ele está pro país, cada país lá a gente configura a linha dele.
+Caroline Poteria
+5 minutos 6 segundos
+5:06
+Caroline Poteria 5 minutos 6 segundos
+Sim, uhum, entendi. É, pode ser. Pode deixar lá, é. Mas eu acho que é melhor deixar lá, porque é um e-mail que dificilmente vai mudar. Eu tenho medo de deixar aqui, alguém vai mexer, entendeu? Aqui é mais para casos específicos mesmo, de tipo.
+ND
+Nelson Diniz
+5 minutos 18 segundos
+5:18
+Nelson Diniz 5 minutos 18 segundos
+Yeah.
+Caroline Poteria
+5 minutos 21 segundos
+5:21
+Caroline Poteria 5 minutos 21 segundos
+Alguém adicional, porque aquele lá é obrigatório. Ele sempre tem que mandar para aquele meio. Esse daqui é mais um opcional. Tanto que aqui, por exemplo, não tem ninguém, então ele só vai mandar para as pessoas que já estão fixas no código.
+ND
+Nelson Diniz
+5 minutos 30 segundos
+5:30
+Nelson Diniz 5 minutos 30 segundos
+Yeah.
+Nelson Diniz 5 minutos 33 segundos
+Tá aí no caso, no caso eu leria aí também e se tiver alguém aí ele vai adicionar para o que está para metade mais esse alguém.
+Caroline Poteria
+5 minutos 39 segundos
+5:39
+Caroline Poteria 5 minutos 39 segundos
+Isso.
+Caroline Poteria 5 minutos 41 segundos
+exato exatamente e como que é essa parametrização aqui ó na situation eu até peguei o mesmo exemplo para você ver aqui na situation depois que ele faz tudo que ele tem que fazer ele vem aqui no final ele verifica tem uma validação aqui você precisa enviar e-mail no seu caso vai ser sempre enviar então não precisa da validação
+ND
+Nelson Diniz
+5 minutos 50 segundos
+5:50
+Nelson Diniz 5 minutos 50 segundos
+Yeah.
+Caroline Poteria
+6 minutos 1 segundo
+6:01
+Caroline Poteria 6 minutos 1 segundo
+Ele tem aqui, Oh, esse two é o seu, é o que você já tem, que hoje ele já busca lá do ele já busca do da tabela. Aqui é a mesma coisa, porque ele está pegando as pessoas que são que estão na tabela de situação do.
+ND
+Nelson Diniz
+6 minutos 2 segundos
+6:02
+Nelson Diniz 6 minutos 2 segundos
+Yes.
+Nelson Diniz 6 minutos 4 segundos
+Yes.
+Nelson Diniz 6 minutos 6 segundos
+Sim.
+Nelson Diniz 6 minutos 8 segundos
+uma tabela
+Caroline Poteria
+6 minutos 17 segundos
+6:17
+Caroline Poteria 6 minutos 17 segundos
+Da daquela situação, aquele é, mas é a mesma coisa. Ele só está pegando o e-mail daquela pessoa. Aí é isso aqui, aqui que ele pega o template, então ele chama. Ele tem essa função de getParametrization, já é fixo. Todos os nossos envios de e-mail já utilizam essa mesma função.
+Caroline Poteria 6 minutos 34 segundos
+Ele dá um new aqui e ele passa o root ID, que é o padrão, operação, suboperação e o template, que são as informações que eu tenho aqui. Então eu passo a operação, a seguradora.
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Okay.
+Caroline Poteria
+6 minutos 47 segundos
+6:47
+Caroline Poteria 6 minutos 47 segundos
+É o insurance, o root ID, que é sempre o primeiro que a gente passa, porque ele tem que saber qual o país. E o template do e-mail. Esse template é o enum que está salvo aqui. Ó, situation, situation. Então aqui é a amarração.
+ND
+Nelson Diniz
+6 minutos 48 segundos
+6:48
+Nelson Diniz 6 minutos 48 segundos
+Okay.
+Caroline Poteria
+7 minutos 3 segundos
+7:03
+Caroline Poteria 7 minutos 3 segundos
+Que eu sei é para qual parametrização eu tenho que pegar. Aí o próprio sistema vai verificar isso. Se ele encontrar uma parametrização, ele monta o envio do e-mail aqui. Se ele não encontrar nada, ele pula.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 4 minutos 54 segundos
+Pode ser também, pode ser, porque pode ser sim, porque pode que vai mudar por país. Os outros países vão ser em meios diferentes aí aqui.
+ND
+Nelson Diniz
+5 minutos
+5:00
+Nelson Diniz 5 minutos
+Um.
+Nelson Diniz 5 minutos 3 segundos
+Não, lá ele está pro país, cada país lá a gente configura a linha dele.
+Caroline Poteria
+5 minutos 6 segundos
+5:06
+Caroline Poteria 5 minutos 6 segundos
+Sim, uhum, entendi. É, pode ser. Pode deixar lá, é. Mas eu acho que é melhor deixar lá, porque é um e-mail que dificilmente vai mudar. Eu tenho medo de deixar aqui, alguém vai mexer, entendeu? Aqui é mais para casos específicos mesmo, de tipo.
+ND
+Nelson Diniz
+5 minutos 18 segundos
+5:18
+Nelson Diniz 5 minutos 18 segundos
+Yeah.
+Caroline Poteria
+5 minutos 21 segundos
+5:21
+Caroline Poteria 5 minutos 21 segundos
+Alguém adicional, porque aquele lá é obrigatório. Ele sempre tem que mandar para aquele meio. Esse daqui é mais um opcional. Tanto que aqui, por exemplo, não tem ninguém, então ele só vai mandar para as pessoas que já estão fixas no código.
+ND
+Nelson Diniz
+5 minutos 30 segundos
+5:30
+Nelson Diniz 5 minutos 30 segundos
+Yeah.
+Nelson Diniz 5 minutos 33 segundos
+Tá aí no caso, no caso eu leria aí também e se tiver alguém aí ele vai adicionar para o que está para metade mais esse alguém.
+Caroline Poteria
+5 minutos 39 segundos
+5:39
+Caroline Poteria 5 minutos 39 segundos
+Isso.
+Caroline Poteria 5 minutos 41 segundos
+exato exatamente e como que é essa parametrização aqui ó na situation eu até peguei o mesmo exemplo para você ver aqui na situation depois que ele faz tudo que ele tem que fazer ele vem aqui no final ele verifica tem uma validação aqui você precisa enviar e-mail no seu caso vai ser sempre enviar então não precisa da validação
+ND
+Nelson Diniz
+5 minutos 50 segundos
+5:50
+Nelson Diniz 5 minutos 50 segundos
+Yeah.
+Caroline Poteria
+6 minutos 1 segundo
+6:01
+Caroline Poteria 6 minutos 1 segundo
+Ele tem aqui, Oh, esse two é o seu, é o que você já tem, que hoje ele já busca lá do ele já busca do da tabela. Aqui é a mesma coisa, porque ele está pegando as pessoas que são que estão na tabela de situação do.
+ND
+Nelson Diniz
+6 minutos 2 segundos
+6:02
+Nelson Diniz 6 minutos 2 segundos
+Yes.
+Nelson Diniz 6 minutos 4 segundos
+Yes.
+Nelson Diniz 6 minutos 6 segundos
+Sim.
+Nelson Diniz 6 minutos 8 segundos
+uma tabela
+Caroline Poteria
+6 minutos 17 segundos
+6:17
+Caroline Poteria 6 minutos 17 segundos
+Da daquela situação, aquele é, mas é a mesma coisa. Ele só está pegando o e-mail daquela pessoa. Aí é isso aqui, aqui que ele pega o template, então ele chama. Ele tem essa função de getParametrization, já é fixo. Todos os nossos envios de e-mail já utilizam essa mesma função.
+Caroline Poteria 6 minutos 34 segundos
+Ele dá um new aqui e ele passa o root ID, que é o padrão, operação, suboperação e o template, que são as informações que eu tenho aqui. Então eu passo a operação, a seguradora.
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Okay.
+Caroline Poteria
+6 minutos 47 segundos
+6:47
+Caroline Poteria 6 minutos 47 segundos
+É o insurance, o root ID, que é sempre o primeiro que a gente passa, porque ele tem que saber qual o país. E o template do e-mail. Esse template é o enum que está salvo aqui. Ó, situation, situation. Então aqui é a amarração.
+ND
+Nelson Diniz
+6 minutos 48 segundos
+6:48
+Nelson Diniz 6 minutos 48 segundos
+Okay.
+Caroline Poteria
+7 minutos 3 segundos
+7:03
+Caroline Poteria 7 minutos 3 segundos
+Que eu sei é para qual parametrização eu tenho que pegar. Aí o próprio sistema vai verificar isso. Se ele encontrar uma parametrização, ele monta o envio do e-mail aqui. Se ele não encontrar nada, ele pula.
+ND
+Nelson Diniz
+7 minutos 4 segundos
+7:04
+Nelson Diniz 7 minutos 4 segundos
+Sure.
+Caroline Poteria
+7 minutos 18 segundos
+7:18
+Caroline Poteria 7 minutos 18 segundos
+Ele encontrando aqui uma parametrização, ele vai montar aqui o e-mail, então aqui no caso ele tem esse e-mail message clean, ele passa aqui as informações do sinistro, as informações para mandar o e-mail, desculpa, então ele tem aqui um.
+ND
+Nelson Diniz
+7 minutos 22 segundos
+7:22
+Nelson Diniz 7 minutos 22 segundos
+Okay.
+Caroline Poteria
+7 minutos 35 segundos
+7:35
+Caroline Poteria 7 minutos 35 segundos
+o attachment se tiver as datas né aqui o body esse body ele pega do template assim como o assunto né que são os que a gente cadastrou lá naquele primeiro template aí aqui ele pega os e-mails da parametrização
+ND
+Nelson Diniz
+7 minutos 36 segundos
+7:36
+Nelson Diniz 7 minutos 36 segundos
+Yeah.
+Caroline Poteria
+7 minutos 52 segundos
+7:52
+Caroline Poteria 7 minutos 52 segundos
+Então aqui ele tem essa validação, se ele encontrar algum e-mail, ele adiciona no e-mail zed aqui, que é o two.
+ND
+Nelson Diniz
+7 minutos 59 segundos
+7:59
+Nelson Diniz 7 minutos 59 segundos
+Yeah.
+Nelson Diniz 8 minutos 1 segundo
+Okay.
+Caroline Poteria
+8 minutos 4 segundos
+8:04
+Caroline Poteria 8 minutos 4 segundos
+Eu acho que esse aqui ainda está até um pouco velho, eu vou procurar o que um outro que eu acho que está mais novo, mas de qualquer forma é esse bloquinho aqui.
+Caroline Poteria 8 minutos 14 segundos
+que é padrão para todo mundo. Então ele vai lá, ele cria aqui o template do e-mail, aqui ele faz a substituições, caso ele tenha, no caso esse daqui tem uma observação que tem observação da situação, então ele faz essa troca aqui é.
+ND
+Nelson Diniz
+8 minutos 28 segundos
+8:28
+Nelson Diniz 8 minutos 28 segundos
+Yeah.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria
+6 minutos 1 segundo
+6:01
+Caroline Poteria 6 minutos 1 segundo
+Ele tem aqui, Oh, esse two é o seu, é o que você já tem, que hoje ele já busca lá do ele já busca do da tabela. Aqui é a mesma coisa, porque ele está pegando as pessoas que são que estão na tabela de situação do.
+ND
+Nelson Diniz
+6 minutos 2 segundos
+6:02
+Nelson Diniz 6 minutos 2 segundos
+Yes.
+Nelson Diniz 6 minutos 4 segundos
+Yes.
+Nelson Diniz 6 minutos 6 segundos
+Sim.
+Nelson Diniz 6 minutos 8 segundos
+uma tabela
+Caroline Poteria
+6 minutos 17 segundos
+6:17
+Caroline Poteria 6 minutos 17 segundos
+Da daquela situação, aquele é, mas é a mesma coisa. Ele só está pegando o e-mail daquela pessoa. Aí é isso aqui, aqui que ele pega o template, então ele chama. Ele tem essa função de getParametrization, já é fixo. Todos os nossos envios de e-mail já utilizam essa mesma função.
+Caroline Poteria 6 minutos 34 segundos
+Ele dá um new aqui e ele passa o root ID, que é o padrão, operação, suboperação e o template, que são as informações que eu tenho aqui. Então eu passo a operação, a seguradora.
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Okay.
+Caroline Poteria
+6 minutos 47 segundos
+6:47
+Caroline Poteria 6 minutos 47 segundos
+É o insurance, o root ID, que é sempre o primeiro que a gente passa, porque ele tem que saber qual o país. E o template do e-mail. Esse template é o enum que está salvo aqui. Ó, situation, situation. Então aqui é a amarração.
+ND
+Nelson Diniz
+6 minutos 48 segundos
+6:48
+Nelson Diniz 6 minutos 48 segundos
+Okay.
+Caroline Poteria
+7 minutos 3 segundos
+7:03
+Caroline Poteria 7 minutos 3 segundos
+Que eu sei é para qual parametrização eu tenho que pegar. Aí o próprio sistema vai verificar isso. Se ele encontrar uma parametrização, ele monta o envio do e-mail aqui. Se ele não encontrar nada, ele pula.
+ND
+Nelson Diniz
+7 minutos 4 segundos
+7:04
+Nelson Diniz 7 minutos 4 segundos
+Sure.
+Caroline Poteria
+7 minutos 18 segundos
+7:18
+Caroline Poteria 7 minutos 18 segundos
+Ele encontrando aqui uma parametrização, ele vai montar aqui o e-mail, então aqui no caso ele tem esse e-mail message clean, ele passa aqui as informações do sinistro, as informações para mandar o e-mail, desculpa, então ele tem aqui um.
+ND
+Nelson Diniz
+7 minutos 22 segundos
+7:22
+Nelson Diniz 7 minutos 22 segundos
+Okay.
+Caroline Poteria
+7 minutos 35 segundos
+7:35
+Caroline Poteria 7 minutos 35 segundos
+o attachment se tiver as datas né aqui o body esse body ele pega do template assim como o assunto né que são os que a gente cadastrou lá naquele primeiro template aí aqui ele pega os e-mails da parametrização
+ND
+Nelson Diniz
+7 minutos 36 segundos
+7:36
+Nelson Diniz 7 minutos 36 segundos
+Yeah.
+Caroline Poteria
+7 minutos 52 segundos
+7:52
+Caroline Poteria 7 minutos 52 segundos
+Então aqui ele tem essa validação, se ele encontrar algum e-mail, ele adiciona no e-mail zed aqui, que é o two.
+ND
+Nelson Diniz
+7 minutos 59 segundos
+7:59
+Nelson Diniz 7 minutos 59 segundos
+Yeah.
+Nelson Diniz 8 minutos 1 segundo
+Okay.
+Caroline Poteria
+8 minutos 4 segundos
+8:04
+Caroline Poteria 8 minutos 4 segundos
+Eu acho que esse aqui ainda está até um pouco velho, eu vou procurar o que um outro que eu acho que está mais novo, mas de qualquer forma é esse bloquinho aqui.
+Caroline Poteria 8 minutos 14 segundos
+que é padrão para todo mundo. Então ele vai lá, ele cria aqui o template do e-mail, aqui ele faz a substituições, caso ele tenha, no caso esse daqui tem uma observação que tem observação da situação, então ele faz essa troca aqui é.
+ND
+Nelson Diniz
+8 minutos 28 segundos
+8:28
+Nelson Diniz 8 minutos 28 segundos
+Yeah.
+Caroline Poteria
+8 minutos 30 segundos
+8:30
+Caroline Poteria 8 minutos 30 segundos
+mas a própria tag, porque do jeito que ele manda aqui, ele monta e quando ele manda nesse insert aqui, ele próprio vai chamar o micro serviço de e-mail e o micro serviço de e-mail faz as substituições das tags, tá?
+ND
+Nelson Diniz
+8 minutos 30 segundos
+8:30
+Nelson Diniz 8 minutos 30 segundos
+O.
+Nelson Diniz 8 minutos 44 segundos
+se eu precisar de alguma eu posso criar lá sem problema eu creio que pela quantidade que tem eu acho que deve ter tudo já entendeu
+Caroline Poteria
+8 minutos 49 segundos
+8:49
+Caroline Poteria 8 minutos 49 segundos
+Pode, porque são as tags que estão.
+Caroline Poteria 8 minutos 54 segundos
+É porque são aquelas tags que estão no relatório, lembra naquele relatório de que estão na navio?
+Caroline Poteria 9 minutos 1 segundo
+É aquela view que ele utiliza de gerar relatório.
+ND
+Nelson Diniz
+9 minutos 1 segundo
+9:01
+Nelson Diniz 9 minutos 1 segundo
+Okay.
+Nelson Diniz 9 minutos 5 segundos
+That.
+Caroline Poteria
+9 minutos 6 segundos
+9:06
+Caroline Poteria 9 minutos 6 segundos
+Deixa aqui a clean service aqui.
+Caroline Poteria 9 minutos 9 segundos
+Eu tenho um não sei que de externo aqui, deixa eu ver como que é.
+Caroline Poteria 9 minutos 19 segundos
+Okay.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+ND
+Nelson Diniz
+7 minutos 4 segundos
+7:04
+Nelson Diniz 7 minutos 4 segundos
+Sure.
+Caroline Poteria
+7 minutos 18 segundos
+7:18
+Caroline Poteria 7 minutos 18 segundos
+Ele encontrando aqui uma parametrização, ele vai montar aqui o e-mail, então aqui no caso ele tem esse e-mail message clean, ele passa aqui as informações do sinistro, as informações para mandar o e-mail, desculpa, então ele tem aqui um.
+ND
+Nelson Diniz
+7 minutos 22 segundos
+7:22
+Nelson Diniz 7 minutos 22 segundos
+Okay.
+Caroline Poteria
+7 minutos 35 segundos
+7:35
+Caroline Poteria 7 minutos 35 segundos
+o attachment se tiver as datas né aqui o body esse body ele pega do template assim como o assunto né que são os que a gente cadastrou lá naquele primeiro template aí aqui ele pega os e-mails da parametrização
+ND
+Nelson Diniz
+7 minutos 36 segundos
+7:36
+Nelson Diniz 7 minutos 36 segundos
+Yeah.
+Caroline Poteria
+7 minutos 52 segundos
+7:52
+Caroline Poteria 7 minutos 52 segundos
+Então aqui ele tem essa validação, se ele encontrar algum e-mail, ele adiciona no e-mail zed aqui, que é o two.
+ND
+Nelson Diniz
+7 minutos 59 segundos
+7:59
+Nelson Diniz 7 minutos 59 segundos
+Yeah.
+Nelson Diniz 8 minutos 1 segundo
+Okay.
+Caroline Poteria
+8 minutos 4 segundos
+8:04
+Caroline Poteria 8 minutos 4 segundos
+Eu acho que esse aqui ainda está até um pouco velho, eu vou procurar o que um outro que eu acho que está mais novo, mas de qualquer forma é esse bloquinho aqui.
+Caroline Poteria 8 minutos 14 segundos
+que é padrão para todo mundo. Então ele vai lá, ele cria aqui o template do e-mail, aqui ele faz a substituições, caso ele tenha, no caso esse daqui tem uma observação que tem observação da situação, então ele faz essa troca aqui é.
+ND
+Nelson Diniz
+8 minutos 28 segundos
+8:28
+Nelson Diniz 8 minutos 28 segundos
+Yeah.
+Caroline Poteria
+8 minutos 30 segundos
+8:30
+Caroline Poteria 8 minutos 30 segundos
+mas a própria tag, porque do jeito que ele manda aqui, ele monta e quando ele manda nesse insert aqui, ele próprio vai chamar o micro serviço de e-mail e o micro serviço de e-mail faz as substituições das tags, tá?
+ND
+Nelson Diniz
+8 minutos 30 segundos
+8:30
+Nelson Diniz 8 minutos 30 segundos
+O.
+Nelson Diniz 8 minutos 44 segundos
+se eu precisar de alguma eu posso criar lá sem problema eu creio que pela quantidade que tem eu acho que deve ter tudo já entendeu
+Caroline Poteria
+8 minutos 49 segundos
+8:49
+Caroline Poteria 8 minutos 49 segundos
+Pode, porque são as tags que estão.
+Caroline Poteria 8 minutos 54 segundos
+É porque são aquelas tags que estão no relatório, lembra naquele relatório de que estão na navio?
+Caroline Poteria 9 minutos 1 segundo
+É aquela view que ele utiliza de gerar relatório.
+ND
+Nelson Diniz
+9 minutos 1 segundo
+9:01
+Nelson Diniz 9 minutos 1 segundo
+Okay.
+Nelson Diniz 9 minutos 5 segundos
+That.
+Caroline Poteria
+9 minutos 6 segundos
+9:06
+Caroline Poteria 9 minutos 6 segundos
+Deixa aqui a clean service aqui.
+Caroline Poteria 9 minutos 9 segundos
+Eu tenho um não sei que de externo aqui, deixa eu ver como que é.
+Caroline Poteria 9 minutos 19 segundos
+Okay.
+ND
+Nelson Diniz
+9 minutos 19 segundos
+9:19
+Nelson Diniz 9 minutos 19 segundos
+It.
+Caroline Poteria
+9 minutos 21 segundos
+9:21
+Caroline Poteria 9 minutos 21 segundos
+que eu acho que tem um negocinho que envia o e-mail melhorzinho
+ND
+Nelson Diniz
+9 minutos 28 segundos
+9:28
+Nelson Diniz 9 minutos 28 segundos
+Okay.
+Caroline Poteria
+9 minutos 32 segundos
+9:32
+Caroline Poteria 9 minutos 32 segundos
+É tudo igual, está certo, está do mesmo jeito.
+Caroline Poteria 9 minutos 35 segundos
+Achei que mudava.
+Caroline Poteria 9 minutos 38 segundos
+Aqui auditoria é aqui também. Oh, ele manda, ele manda o e-mail também do mesmo.
+Caroline Poteria 9 minutos 45 segundos
+Não, aqui no envio de e-mail, cadê? Onde foi que eu vi? Deixa eu ver se foi isso aí.
+ND
+Nelson Diniz
+9 minutos 49 segundos
+9:49
+Nelson Diniz 9 minutos 49 segundos
+Could you have existing?
+Caroline Poteria
+9 minutos 52 segundos
+9:52
+Caroline Poteria 9 minutos 52 segundos
+Aqui.
+Caroline Poteria 9 minutos 53 segundos
+Aqui também está vendo, new parameter, var template.
+Caroline Poteria 9 minutos 59 segundos
+O new parameter, ele passa as informações, ele faz aqui um.
+Caroline Poteria 10 minutos 5 segundos
+Ou monta o e-mail no meio message?
+Caroline Poteria 10 minutos 9 segundos
+Ele monta tudo, faz essas substituições aqui que tem, que ele tem o edge, tá vendo aqui? Então ele busca se tem aqui, ele tá colocando fixo. Aqui ele pegou da parametrização, né? Então se ele encontrou algum e-mail naquela parametrização, ele adiciona aqui. Se ele não encontrar.
+ND
+Nelson Diniz
+10 minutos 20 segundos
+10:20
+Nelson Diniz 10 minutos 20 segundos
+O.
+Caroline Poteria
+10 minutos 28 segundos
+10:28
+Caroline Poteria 10 minutos 28 segundos
+Beleza, ele vai seguir o fluxo. Aqui ele está incluindo fixo, tá vendo? O adjuster, esse from que eu não sei quem é, eu preciso ver aqui no código e o main adjuster. No seu caso, é a mesma história. Você vai ter que colocar fixo aquele quando for rejeitado do rejeitado, quando for para sistemas ou de sistemas, que é o que você está pegando da tabelinha.
+ND
+Nelson Diniz
+10 minutos 39 segundos
+10:39
+Nelson Diniz 10 minutos 39 segundos
+Yeah.
+Nelson Diniz 10 minutos 44 segundos
+Thank you.
+Nelson Diniz 10 minutos 48 segundos
+Okay.
+Caroline Poteria
+10 minutos 48 segundos
+10:48
+Caroline Poteria 10 minutos 48 segundos
+Que aí é esse fixo aqui, mas é desse jeitinho aqui que é a estrutura para fazer esse envio, porque aí com isso eu consigo criar um template para cada país. Então, e eu faço essa amarração aqui em cada país, eu não preciso ficar me preocupando com tradução.
+Caroline Poteria 11 minutos 7 segundos
+aí eu consigo colocar dentro do template porque os países mudam aquele template por exemplo aquele lá é do Brasil né se eu vier aqui no cadastro isso daqui eu tenho tá como Brasil tá vendo a filial Brasil aí o da Argentina muda aqui para o endereço da Argentina o do México idem
+Caroline Poteria 11 minutos 25 segundos
+Então essa abinha aqui, mas isso aqui é um HTML, então assim, o que você colocar aqui no HTML, ele vai enviar. Essa aqui é a minha perfumaria quando eu for colocar em produção. Ele só precisa pegar esse assunto aqui, tá vendo? Tudo as tagzinhas estão aqui, aí você pode colocar dentro do corpo, você pode colocar no assunto.
+ND
+Nelson Diniz
+11 minutos 35 segundos
+11:35
+Nelson Diniz 11 minutos 35 segundos
+Good.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+ND
+Nelson Diniz
+9 minutos 19 segundos
+9:19
+Nelson Diniz 9 minutos 19 segundos
+It.
+Caroline Poteria
+9 minutos 21 segundos
+9:21
+Caroline Poteria 9 minutos 21 segundos
+que eu acho que tem um negocinho que envia o e-mail melhorzinho
+ND
+Nelson Diniz
+9 minutos 28 segundos
+9:28
+Nelson Diniz 9 minutos 28 segundos
+Okay.
+Caroline Poteria
+9 minutos 32 segundos
+9:32
+Caroline Poteria 9 minutos 32 segundos
+É tudo igual, está certo, está do mesmo jeito.
+Caroline Poteria 9 minutos 35 segundos
+Achei que mudava.
+Caroline Poteria 9 minutos 38 segundos
+Aqui auditoria é aqui também. Oh, ele manda, ele manda o e-mail também do mesmo.
+Caroline Poteria 9 minutos 45 segundos
+Não, aqui no envio de e-mail, cadê? Onde foi que eu vi? Deixa eu ver se foi isso aí.
+ND
+Nelson Diniz
+9 minutos 49 segundos
+9:49
+Nelson Diniz 9 minutos 49 segundos
+Could you have existing?
+Caroline Poteria
+9 minutos 52 segundos
+9:52
+Caroline Poteria 9 minutos 52 segundos
+Aqui.
+Caroline Poteria 9 minutos 53 segundos
+Aqui também está vendo, new parameter, var template.
+Caroline Poteria 9 minutos 59 segundos
+O new parameter, ele passa as informações, ele faz aqui um.
+Caroline Poteria 10 minutos 5 segundos
+Ou monta o e-mail no meio message?
+Caroline Poteria 10 minutos 9 segundos
+Ele monta tudo, faz essas substituições aqui que tem, que ele tem o edge, tá vendo aqui? Então ele busca se tem aqui, ele tá colocando fixo. Aqui ele pegou da parametrização, né? Então se ele encontrou algum e-mail naquela parametrização, ele adiciona aqui. Se ele não encontrar.
+ND
+Nelson Diniz
+10 minutos 20 segundos
+10:20
+Nelson Diniz 10 minutos 20 segundos
+O.
+Caroline Poteria
+10 minutos 28 segundos
+10:28
+Caroline Poteria 10 minutos 28 segundos
+Beleza, ele vai seguir o fluxo. Aqui ele está incluindo fixo, tá vendo? O adjuster, esse from que eu não sei quem é, eu preciso ver aqui no código e o main adjuster. No seu caso, é a mesma história. Você vai ter que colocar fixo aquele quando for rejeitado do rejeitado, quando for para sistemas ou de sistemas, que é o que você está pegando da tabelinha.
+ND
+Nelson Diniz
+10 minutos 39 segundos
+10:39
+Nelson Diniz 10 minutos 39 segundos
+Yeah.
+Nelson Diniz 10 minutos 44 segundos
+Thank you.
+Nelson Diniz 10 minutos 48 segundos
+Okay.
+Caroline Poteria
+10 minutos 48 segundos
+10:48
+Caroline Poteria 10 minutos 48 segundos
+Que aí é esse fixo aqui, mas é desse jeitinho aqui que é a estrutura para fazer esse envio, porque aí com isso eu consigo criar um template para cada país. Então, e eu faço essa amarração aqui em cada país, eu não preciso ficar me preocupando com tradução.
+Caroline Poteria 11 minutos 7 segundos
+aí eu consigo colocar dentro do template porque os países mudam aquele template por exemplo aquele lá é do Brasil né se eu vier aqui no cadastro isso daqui eu tenho tá como Brasil tá vendo a filial Brasil aí o da Argentina muda aqui para o endereço da Argentina o do México idem
+Caroline Poteria 11 minutos 25 segundos
+Então essa abinha aqui, mas isso aqui é um HTML, então assim, o que você colocar aqui no HTML, ele vai enviar. Essa aqui é a minha perfumaria quando eu for colocar em produção. Ele só precisa pegar esse assunto aqui, tá vendo? Tudo as tagzinhas estão aqui, aí você pode colocar dentro do corpo, você pode colocar no assunto.
+ND
+Nelson Diniz
+11 minutos 35 segundos
+11:35
+Nelson Diniz 11 minutos 35 segundos
+Good.
+Nelson Diniz 11 minutos 44 segundos
+eu queria uma coisa bem simplesinha para a gente fazer um teste aí depois só ajusta em produção bonitinho com a assinatura
+Caroline Poteria
+11 minutos 52 segundos
+11:52
+Caroline Poteria 11 minutos 52 segundos
+Mm-hmm.
+ND
+Nelson Diniz
+11 minutos 55 segundos
+11:55
+Nelson Diniz 11 minutos 55 segundos
+They seem to me.
+Caroline Poteria
+11 minutos 56 segundos
+11:56
+Caroline Poteria 11 minutos 56 segundos
+É, não, se você quiser já fazer do jeito que vai para a produção, é melhor, porque aí não precisa ficar voltando, que aí é só, na verdade, pegar o todos os seus envios de e-mail, os seus disparos e colocar dentro desse template.
+ND
+Nelson Diniz
+12 minutos
+12:00
+Nelson Diniz 12 minutos
+Yes.
+Caroline Poteria
+12 minutos 12 segundos
+12:12
+Caroline Poteria 12 minutos 12 segundos
+Porque acho que todos eles estão iguais.
+ND
+Nelson Diniz
+12 minutos 12 segundos
+12:12
+Nelson Diniz 12 minutos 12 segundos
+Não, eu vou já criar um template, pode copiar um template que já tem.
+Caroline Poteria
+12 minutos 15 segundos
+12:15
+Caroline Poteria 12 minutos 15 segundos
+Hmm.
+Caroline Poteria 12 minutos 18 segundos
+Entendi, entendi, pode ser também. É os meninos, às vezes, o que eles fazem, eles criam, aí depois eles já pegam aquele HTML. Como ele fica salvo no banco, eles já deixam o script com aquele HTML. Aí eu só executo, ele já cria sozinho.
+ND
+Nelson Diniz
+12 minutos 32 segundos
+12:32
+Nelson Diniz 12 minutos 32 segundos
+Nothing.
+Caroline Poteria
+12 minutos 33 segundos
+12:33
+Caroline Poteria 12 minutos 33 segundos
+Geralmente, os meninos fazem isso quando eles, quando eles criam.
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 10 minutos 5 segundos
+Ou monta o e-mail no meio message?
+Caroline Poteria 10 minutos 9 segundos
+Ele monta tudo, faz essas substituições aqui que tem, que ele tem o edge, tá vendo aqui? Então ele busca se tem aqui, ele tá colocando fixo. Aqui ele pegou da parametrização, né? Então se ele encontrou algum e-mail naquela parametrização, ele adiciona aqui. Se ele não encontrar.
+ND
+Nelson Diniz
+10 minutos 20 segundos
+10:20
+Nelson Diniz 10 minutos 20 segundos
+O.
+Caroline Poteria
+10 minutos 28 segundos
+10:28
+Caroline Poteria 10 minutos 28 segundos
+Beleza, ele vai seguir o fluxo. Aqui ele está incluindo fixo, tá vendo? O adjuster, esse from que eu não sei quem é, eu preciso ver aqui no código e o main adjuster. No seu caso, é a mesma história. Você vai ter que colocar fixo aquele quando for rejeitado do rejeitado, quando for para sistemas ou de sistemas, que é o que você está pegando da tabelinha.
+ND
+Nelson Diniz
+10 minutos 39 segundos
+10:39
+Nelson Diniz 10 minutos 39 segundos
+Yeah.
+Nelson Diniz 10 minutos 44 segundos
+Thank you.
+Nelson Diniz 10 minutos 48 segundos
+Okay.
+Caroline Poteria
+10 minutos 48 segundos
+10:48
+Caroline Poteria 10 minutos 48 segundos
+Que aí é esse fixo aqui, mas é desse jeitinho aqui que é a estrutura para fazer esse envio, porque aí com isso eu consigo criar um template para cada país. Então, e eu faço essa amarração aqui em cada país, eu não preciso ficar me preocupando com tradução.
+Caroline Poteria 11 minutos 7 segundos
+aí eu consigo colocar dentro do template porque os países mudam aquele template por exemplo aquele lá é do Brasil né se eu vier aqui no cadastro isso daqui eu tenho tá como Brasil tá vendo a filial Brasil aí o da Argentina muda aqui para o endereço da Argentina o do México idem
+Caroline Poteria 11 minutos 25 segundos
+Então essa abinha aqui, mas isso aqui é um HTML, então assim, o que você colocar aqui no HTML, ele vai enviar. Essa aqui é a minha perfumaria quando eu for colocar em produção. Ele só precisa pegar esse assunto aqui, tá vendo? Tudo as tagzinhas estão aqui, aí você pode colocar dentro do corpo, você pode colocar no assunto.
+ND
+Nelson Diniz
+11 minutos 35 segundos
+11:35
+Nelson Diniz 11 minutos 35 segundos
+Good.
+Nelson Diniz 11 minutos 44 segundos
+eu queria uma coisa bem simplesinha para a gente fazer um teste aí depois só ajusta em produção bonitinho com a assinatura
+Caroline Poteria
+11 minutos 52 segundos
+11:52
+Caroline Poteria 11 minutos 52 segundos
+Mm-hmm.
+ND
+Nelson Diniz
+11 minutos 55 segundos
+11:55
+Nelson Diniz 11 minutos 55 segundos
+They seem to me.
+Caroline Poteria
+11 minutos 56 segundos
+11:56
+Caroline Poteria 11 minutos 56 segundos
+É, não, se você quiser já fazer do jeito que vai para a produção, é melhor, porque aí não precisa ficar voltando, que aí é só, na verdade, pegar o todos os seus envios de e-mail, os seus disparos e colocar dentro desse template.
+ND
+Nelson Diniz
+12 minutos
+12:00
+Nelson Diniz 12 minutos
+Yes.
+Caroline Poteria
+12 minutos 12 segundos
+12:12
+Caroline Poteria 12 minutos 12 segundos
+Porque acho que todos eles estão iguais.
+ND
+Nelson Diniz
+12 minutos 12 segundos
+12:12
+Nelson Diniz 12 minutos 12 segundos
+Não, eu vou já criar um template, pode copiar um template que já tem.
+Caroline Poteria
+12 minutos 15 segundos
+12:15
+Caroline Poteria 12 minutos 15 segundos
+Hmm.
+Caroline Poteria 12 minutos 18 segundos
+Entendi, entendi, pode ser também. É os meninos, às vezes, o que eles fazem, eles criam, aí depois eles já pegam aquele HTML. Como ele fica salvo no banco, eles já deixam o script com aquele HTML. Aí eu só executo, ele já cria sozinho.
+ND
+Nelson Diniz
+12 minutos 32 segundos
+12:32
+Nelson Diniz 12 minutos 32 segundos
+Nothing.
+Caroline Poteria
+12 minutos 33 segundos
+12:33
+Caroline Poteria 12 minutos 33 segundos
+Geralmente, os meninos fazem isso quando eles, quando eles criam.
+Caroline Poteria 12 minutos 39 segundos
+Estou pensando aqui se eu tenho onde eu tenho mais alguma coisa que faça envio de e-mail.
+Caroline Poteria 12 minutos 44 segundos
+Que eu tenho o cadastro, ele me envia e-mail. A cronologia eu acho que envia e-mail também. Só quero confirmar se é só isso, se é isso mesmo, se não está faltando mais nada.
+ND
+Nelson Diniz
+12 minutos 53 segundos
+12:53
+Nelson Diniz 12 minutos 53 segundos
+No.
+Caroline Poteria
+12 minutos 59 segundos
+12:59
+Caroline Poteria 12 minutos 59 segundos
+Ah, que a cronologia também, mas é que aí ela está pegando anexos, né? Ela está pegando os anexos específicos.
+Caroline Poteria 13 minutos 10 segundos
+E aqui ela manda, faz o disparo aqui, por exemplo, que ela dispara, ele tem esse cronology mail aqui, mas aqui está vendo parâmetro address é a mesma coisa, pega os templates.
+ND
+Nelson Diniz
+13 minutos 22 segundos
+13:22
+Nelson Diniz 13 minutos 22 segundos
+Go on, go on.
+Caroline Poteria
+13 minutos 26 segundos
+13:26
+Caroline Poteria 13 minutos 26 segundos
+Nanã aí aquele está mandando para a pessoa que está logada o regulador principal.
+ND
+Nelson Diniz
+13 minutos 28 segundos
+13:28
+Nelson Diniz 13 minutos 28 segundos
+Okay.
+Nelson Diniz 13 minutos 30 segundos
+Yeah, my.
+Caroline Poteria
+13 minutos 31 segundos
+13:31
+Caroline Poteria 13 minutos 31 segundos
+E aqui um foreach para cada e-mail que ele encontrar dentro daquela parametrização.
+ND
+Nelson Diniz
+13 minutos 36 segundos
+13:36
+Nelson Diniz 13 minutos 36 segundos
+If
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Nelson Diniz 11 minutos 44 segundos
+eu queria uma coisa bem simplesinha para a gente fazer um teste aí depois só ajusta em produção bonitinho com a assinatura
+Caroline Poteria
+11 minutos 52 segundos
+11:52
+Caroline Poteria 11 minutos 52 segundos
+Mm-hmm.
+ND
+Nelson Diniz
+11 minutos 55 segundos
+11:55
+Nelson Diniz 11 minutos 55 segundos
+They seem to me.
+Caroline Poteria
+11 minutos 56 segundos
+11:56
+Caroline Poteria 11 minutos 56 segundos
+É, não, se você quiser já fazer do jeito que vai para a produção, é melhor, porque aí não precisa ficar voltando, que aí é só, na verdade, pegar o todos os seus envios de e-mail, os seus disparos e colocar dentro desse template.
+ND
+Nelson Diniz
+12 minutos
+12:00
+Nelson Diniz 12 minutos
+Yes.
+Caroline Poteria
+12 minutos 12 segundos
+12:12
+Caroline Poteria 12 minutos 12 segundos
+Porque acho que todos eles estão iguais.
+ND
+Nelson Diniz
+12 minutos 12 segundos
+12:12
+Nelson Diniz 12 minutos 12 segundos
+Não, eu vou já criar um template, pode copiar um template que já tem.
+Caroline Poteria
+12 minutos 15 segundos
+12:15
+Caroline Poteria 12 minutos 15 segundos
+Hmm.
+Caroline Poteria 12 minutos 18 segundos
+Entendi, entendi, pode ser também. É os meninos, às vezes, o que eles fazem, eles criam, aí depois eles já pegam aquele HTML. Como ele fica salvo no banco, eles já deixam o script com aquele HTML. Aí eu só executo, ele já cria sozinho.
+ND
+Nelson Diniz
+12 minutos 32 segundos
+12:32
+Nelson Diniz 12 minutos 32 segundos
+Nothing.
+Caroline Poteria
+12 minutos 33 segundos
+12:33
+Caroline Poteria 12 minutos 33 segundos
+Geralmente, os meninos fazem isso quando eles, quando eles criam.
+Caroline Poteria 12 minutos 39 segundos
+Estou pensando aqui se eu tenho onde eu tenho mais alguma coisa que faça envio de e-mail.
+Caroline Poteria 12 minutos 44 segundos
+Que eu tenho o cadastro, ele me envia e-mail. A cronologia eu acho que envia e-mail também. Só quero confirmar se é só isso, se é isso mesmo, se não está faltando mais nada.
+ND
+Nelson Diniz
+12 minutos 53 segundos
+12:53
+Nelson Diniz 12 minutos 53 segundos
+No.
+Caroline Poteria
+12 minutos 59 segundos
+12:59
+Caroline Poteria 12 minutos 59 segundos
+Ah, que a cronologia também, mas é que aí ela está pegando anexos, né? Ela está pegando os anexos específicos.
+Caroline Poteria 13 minutos 10 segundos
+E aqui ela manda, faz o disparo aqui, por exemplo, que ela dispara, ele tem esse cronology mail aqui, mas aqui está vendo parâmetro address é a mesma coisa, pega os templates.
+ND
+Nelson Diniz
+13 minutos 22 segundos
+13:22
+Nelson Diniz 13 minutos 22 segundos
+Go on, go on.
+Caroline Poteria
+13 minutos 26 segundos
+13:26
+Caroline Poteria 13 minutos 26 segundos
+Nanã aí aquele está mandando para a pessoa que está logada o regulador principal.
+ND
+Nelson Diniz
+13 minutos 28 segundos
+13:28
+Nelson Diniz 13 minutos 28 segundos
+Okay.
+Nelson Diniz 13 minutos 30 segundos
+Yeah, my.
+Caroline Poteria
+13 minutos 31 segundos
+13:31
+Caroline Poteria 13 minutos 31 segundos
+E aqui um foreach para cada e-mail que ele encontrar dentro daquela parametrização.
+ND
+Nelson Diniz
+13 minutos 36 segundos
+13:36
+Nelson Diniz 13 minutos 36 segundos
+If
+Caroline Poteria
+13 minutos 39 segundos
+13:39
+Caroline Poteria 13 minutos 39 segundos
+aí aqui ele busca o template né aqui em cima
+Caroline Poteria 13 minutos 42 segundos
+Então é do mesmo jeitinho. É esse padrãozinho, né? Então ele tem o template aqui, ele busca o template. Se ele encontrar, ele monta o e-mail.
+ND
+Nelson Diniz
+13 minutos 53 segundos
+13:53
+Nelson Diniz 13 minutos 53 segundos
+Thank you.
+Nelson Diniz 13 minutos 55 segundos
+Yeah.
+Caroline Poteria
+13 minutos 56 segundos
+13:56
+Caroline Poteria 13 minutos 56 segundos
+Belay.
+ND
+Nelson Diniz
+13 minutos 57 segundos
+13:57
+Nelson Diniz 13 minutos 57 segundos
+Beleza, não acho que por enquanto sem problema pode estar aqui.
+Caroline Poteria
+14 minutos
+14:00
+Caroline Poteria 14 minutos
+é só isso porque eles não me passaram nenhum ajuste ainda eu vou perguntar de novo mas aparentemente deu tudo certo aí por mim se a gente fizer isso daqui eu já já junto com aquela PR que você mandou você na verdade junta né com a PR que você mandou já aprovo já coloco lá e dou um prazo para eles para agendar a versão
+Caroline Poteria 14 minutos 19 segundos
+Aí a gente só fica esperto com as versões depois que gerar a versão, né?
+Caroline Poteria 14 minutos 25 segundos
+Aí é outra história.
+Caroline Poteria 14 minutos 29 segundos
+Beleza.
+ND
+Nelson Diniz
+14 minutos 30 segundos
+14:30
+Nelson Diniz 14 minutos 30 segundos
+Não beleza beleza eu vou eu começo a mexer amanhã cedo eu tô feito tarde aqui mas tá tudo certo até amanhã tarde eu te dou um retorno já
+ND
+Nelson Diniz
+0 8
+0:08
+Nelson Diniz 0 minutos 8 segundos
+No.
+Caroline Poteria
+0 10
+0:10
+Caroline Poteria 0 minutos 10 segundos
+Aí o que acontece a parte de envio de e-mail? Hoje os nossos, a gente tem um padrãozinho de envio de e-mail. Por quê? Porque como o sistema é Latino América, é fica muito complicado da gente deixar um template fixado.
+ND
+Nelson Diniz
+0 17
+0:17
+Nelson Diniz 0 minutos 17 segundos
+Okay.
+Caroline Poteria
+0 26
+0:26
+Caroline Poteria 0 minutos 26 segundos
+Então, cada país, cada país tem o seu idioma e tem o próprio template de envio e tudo mais. Então, o que a gente tem no sistema? A gente tem um cadastro de template de e-mail.
+Caroline Poteria 0 minutos 41 segundos
+Deixa eu te mostrar aqui. Aqui na opção de cadastro, eu tenho aqui template de e-mail. Então aqui, por exemplo, esse daqui, eu crio um template qualquer, dou um nome para ele, eu coloco como é o assunto.
+Caroline Poteria 0 minutos 58 segundos
+Como o assunto vai ser enviado, então ele coloca aqui reiteração interna e aqui ele coloca uma tag para mim que o sistema vai substituir pelo número do regulador principal do processo. Então eu consigo colocar várias tags aqui, né? Eu tenho outros aqui para operação de situação.
+Caroline Poteria 1 minuto 13 segundos
+Então ele vem aqui, processo, número, aí ele coloca aqui a tag do processo, a tag da situação, seguradora, segurado e afins. E aqui dentro é um HTMLzinho.
+Caroline Poteria 1 minuto 24 segundos
+Aí ele coloca o template daquele e-mail, tá? É aí o que a gente faz? A gente consegue dessa maneira. Como o cadastro ele fica único por país, eu consigo fazer para todos os países também, né? Então eu não preciso ficar me preocupando com.
+Caroline Poteria 1 minuto 41 segundos
+Tradução e tudo mais. Eu venho aqui, por exemplo, eu estou logada com o meu usuário no Brasil. Eu vim aqui e cadastrei esse template. Eu que dei esse nome para ele. Isso aqui é só um template de e-mail. Até aí, tranquilo. Aí o que acontece? Como eu faço esse template de e-mail?
+Caroline Poteria 12 minutos 39 segundos
+Estou pensando aqui se eu tenho onde eu tenho mais alguma coisa que faça envio de e-mail.
+Caroline Poteria 12 minutos 44 segundos
+Que eu tenho o cadastro, ele me envia e-mail. A cronologia eu acho que envia e-mail também. Só quero confirmar se é só isso, se é isso mesmo, se não está faltando mais nada.
+ND
+Nelson Diniz
+12 minutos 53 segundos
+12:53
+Nelson Diniz 12 minutos 53 segundos
+No.
+Caroline Poteria
+12 minutos 59 segundos
+12:59
+Caroline Poteria 12 minutos 59 segundos
+Ah, que a cronologia também, mas é que aí ela está pegando anexos, né? Ela está pegando os anexos específicos.
+Caroline Poteria 13 minutos 10 segundos
+E aqui ela manda, faz o disparo aqui, por exemplo, que ela dispara, ele tem esse cronology mail aqui, mas aqui está vendo parâmetro address é a mesma coisa, pega os templates.
+ND
+Nelson Diniz
+13 minutos 22 segundos
+13:22
+Nelson Diniz 13 minutos 22 segundos
+Go on, go on.
+Caroline Poteria
+13 minutos 26 segundos
+13:26
+Caroline Poteria 13 minutos 26 segundos
+Nanã aí aquele está mandando para a pessoa que está logada o regulador principal.
+ND
+Nelson Diniz
+13 minutos 28 segundos
+13:28
+Nelson Diniz 13 minutos 28 segundos
+Okay.
+Nelson Diniz 13 minutos 30 segundos
+Yeah, my.
+Caroline Poteria
+13 minutos 31 segundos
+13:31
+Caroline Poteria 13 minutos 31 segundos
+E aqui um foreach para cada e-mail que ele encontrar dentro daquela parametrização.
+ND
+Nelson Diniz
+13 minutos 36 segundos
+13:36
+Nelson Diniz 13 minutos 36 segundos
+If
+Caroline Poteria
+13 minutos 39 segundos
+13:39
+Caroline Poteria 13 minutos 39 segundos
+aí aqui ele busca o template né aqui em cima
+Caroline Poteria 13 minutos 42 segundos
+Então é do mesmo jeitinho. É esse padrãozinho, né? Então ele tem o template aqui, ele busca o template. Se ele encontrar, ele monta o e-mail.
+ND
+Nelson Diniz
+13 minutos 53 segundos
+13:53
+Nelson Diniz 13 minutos 53 segundos
+Thank you.
+Nelson Diniz 13 minutos 55 segundos
+Yeah.
+Caroline Poteria
+13 minutos 56 segundos
+13:56
+Caroline Poteria 13 minutos 56 segundos
+Belay.
+ND
+Nelson Diniz
+13 minutos 57 segundos
+13:57
+Nelson Diniz 13 minutos 57 segundos
+Beleza, não acho que por enquanto sem problema pode estar aqui.
+Caroline Poteria
+14 minutos
+14:00
+Caroline Poteria 14 minutos
+é só isso porque eles não me passaram nenhum ajuste ainda eu vou perguntar de novo mas aparentemente deu tudo certo aí por mim se a gente fizer isso daqui eu já já junto com aquela PR que você mandou você na verdade junta né com a PR que você mandou já aprovo já coloco lá e dou um prazo para eles para agendar a versão
+Caroline Poteria 14 minutos 19 segundos
+Aí a gente só fica esperto com as versões depois que gerar a versão, né?
+Caroline Poteria 14 minutos 25 segundos
+Aí é outra história.
+Caroline Poteria 14 minutos 29 segundos
+Beleza.
+ND
+Nelson Diniz
+14 minutos 30 segundos
+14:30
+Nelson Diniz 14 minutos 30 segundos
+Não beleza beleza eu vou eu começo a mexer amanhã cedo eu tô feito tarde aqui mas tá tudo certo até amanhã tarde eu te dou um retorno já
+Caroline Poteria
+14 minutos 35 segundos
+14:35
+Caroline Poteria 14 minutos 35 segundos
+Tá bom?
+Caroline Poteria 14 minutos 37 segundos
+Tá?
+Caroline Poteria 14 minutos 40 segundos
+Tá bom, tranquilo. Aí você precisa de qualquer coisa você me liga também que amanhã eu to de casa é mais fácil.
+ND
+Nelson Diniz
+14 minutos 41 segundos
+14:41
+Nelson Diniz 14 minutos 41 segundos
+O.
+Nelson Diniz 14 minutos 45 segundos
+Believe.
+Caroline Poteria
+14 minutos 47 segundos
+14:47
+Caroline Poteria 14 minutos 47 segundos
+Tá bom? Acho que era isso então.
+ND
+Nelson Diniz
+14 minutos 48 segundos
+14:48
+Nelson Diniz 14 minutos 48 segundos
+They should.
+Nelson Diniz 14 minutos 50 segundos
+No.
+Caroline Poteria
+14 minutos 50 segundos
+14:50
+Caroline Poteria 14 minutos 50 segundos
+Aí já deixei gravado, que aí você pode ver depois se tiver alguma questão.
+ND
+Nelson Diniz
+14 minutos 53 segundos
+14:53
+Nelson Diniz 14 minutos 53 segundos
+Tá bom, tá bom.
+Caroline Poteria
+14 minutos 54 segundos
+14:54
+Caroline Poteria 14 minutos 54 segundos
+Tá bom, obrigada, Nelson.
+ND
+Nelson Diniz
+14 minutos 57 segundos
+14:57
+Nelson Diniz 14 minutos 57 segundos
+Yeah, that's all.
+Caroline Poteria
+14 minutos 58 segundos
+14:58
+Caroline Poteria 14 minutos 58 segundos
+I do, tchau, tchau.
+
+
+Caroline Poteria
+parou a transcrição
