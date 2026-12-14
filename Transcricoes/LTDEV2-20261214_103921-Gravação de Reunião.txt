@@ -1,0 +1,3529 @@
+Transcrição. Use as teclas de direção para navegar entre entradas de transcrição. Selecione uma entrada para navegar pela mídia até a hora da entrada.
+
+
+
+O conteúdo gerado por IA pode estar incorreto
+
+
+Caroline Poteria
+começou a transcrição
+Caroline Poteria
+0 minutos 3 segundos
+0:03
+Caroline Poteria 0 minutos 3 segundos
+Fim de semana.
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Nelson Diniz
+0 minutos 58 segundos
+0:58
+Nelson Diniz 0 minutos 58 segundos
+Tá, deixa eu, deixa eu analisar primeiro.
+Nelson Diniz 1 minuto 2 segundos
+Eu te falo se é estabelecer uma estabilidade simples ou se ele bloqueou alguma coisa, tem que correr atrás da gente faz isso.
+Caroline Poteria
+1 minuto 9 segundos
+1:09
+Caroline Poteria 1 minuto 9 segundos
+Combinado. Beleza.
+Nelson Diniz
+1 minuto 10 segundos
+1:10
+Nelson Diniz 1 minuto 10 segundos
+Yeah.
+Caroline Poteria
+1 minuto 12 segundos
+1:12
+Caroline Poteria 1 minuto 12 segundos
+aí aqui ó essa aqui é a versão que tá lá no teste tá que eles estão testando lembra esse campo aqui que foi criado comunicação do e-mail recebido
+Nelson Diniz
+1 minuto 20 segundos
+1:20
+Nelson Diniz 1 minuto 20 segundos
+Okay.
+Caroline Poteria
+1 minuto 21 segundos
+1:21
+Caroline Poteria 1 minuto 21 segundos
+aí qual que é a ideia deles tá não que eu acho que seja melhor mas qual que é a ideia deles esse campo eles queriam que ficasse habilitado porque o que que eles querem fazer o sistema preenche sozinha essa informação tá certíssimo só que o que que eles querem a beleza eu vi a informação
+Caroline Poteria 1 minuto 39 segundos
+pago porque o controle deles para saber se o regulador viu ou não esse campo é se essa informação está preenchida.
+Nelson Diniz
+1 minuto 39 segundos
+1:39
+Nelson Diniz 1 minuto 39 segundos
+He.
+Caroline Poteria
+1 minuto 49 segundos
+1:49
+Caroline Poteria 1 minuto 49 segundos
+Tá só que aí eles beleza aí a ideia inicial era habilitar esse campo para edição não ia dar trabalho tranquilo. Só que agora a gente tem um outro problema. O que acontece? Os anexos também são incluídos em processos que já estão encerrados.
+Nelson Diniz
+1 minuto 50 segundos
+1:50
+Nelson Diniz 1 minuto 50 segundos
+Yeah.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+ND
+Nelson Diniz
+0 minutos 58 segundos
+0:58
+Nelson Diniz 0 minutos 58 segundos
+Tá, deixa eu, deixa eu analisar primeiro.
+Nelson Diniz 1 minuto 2 segundos
+Eu te falo se é estabelecer uma estabilidade simples ou se ele bloqueou alguma coisa, tem que correr atrás da gente faz isso.
+Caroline Poteria
+1 minuto 9 segundos
+1:09
+Caroline Poteria 1 minuto 9 segundos
+Combinado. Beleza.
+ND
+Nelson Diniz
+1 minuto 10 segundos
+1:10
+Nelson Diniz 1 minuto 10 segundos
+Yeah.
+Caroline Poteria
+1 minuto 12 segundos
+1:12
+Caroline Poteria 1 minuto 12 segundos
+aí aqui ó essa aqui é a versão que tá lá no teste tá que eles estão testando lembra esse campo aqui que foi criado comunicação do e-mail recebido
+ND
+Nelson Diniz
+1 minuto 20 segundos
+1:20
+Nelson Diniz 1 minuto 20 segundos
+Okay.
+Caroline Poteria
+1 minuto 21 segundos
+1:21
+Caroline Poteria 1 minuto 21 segundos
+aí qual que é a ideia deles tá não que eu acho que seja melhor mas qual que é a ideia deles esse campo eles queriam que ficasse habilitado porque o que que eles querem fazer o sistema preenche sozinha essa informação tá certíssimo só que o que que eles querem a beleza eu vi a informação
+Caroline Poteria 1 minuto 39 segundos
+pago porque o controle deles para saber se o regulador viu ou não esse campo é se essa informação está preenchida.
+ND
+Nelson Diniz
+1 minuto 39 segundos
+1:39
+Nelson Diniz 1 minuto 39 segundos
+He.
+Caroline Poteria
+1 minuto 49 segundos
+1:49
+Caroline Poteria 1 minuto 49 segundos
+Tá só que aí eles beleza aí a ideia inicial era habilitar esse campo para edição não ia dar trabalho tranquilo. Só que agora a gente tem um outro problema. O que acontece? Os anexos também são incluídos em processos que já estão encerrados.
+ND
+Nelson Diniz
+1 minuto 50 segundos
+1:50
+Nelson Diniz 1 minuto 50 segundos
+Yeah.
+Caroline Poteria
+2 minutos 5 segundos
+2:05
+Caroline Poteria 2 minutos 5 segundos
+tá é o sistema permite não é nenhum problema o próprio esse próprio sistema tá fazendo isso né tá dando ruído no seu microfone
+Caroline Poteria 2 minutos 17 segundos
+Sensei.
+ND
+Nelson Diniz
+2 minutos 17 segundos
+2:17
+Nelson Diniz 2 minutos 17 segundos
+You remember point?
+Caroline Poteria
+2 minutos 19 segundos
+2:19
+Caroline Poteria 2 minutos 19 segundos
+É, está saindo um som, está saindo um som de fundo.
+ND
+Nelson Diniz
+2 minutos 22 segundos
+2:22
+Nelson Diniz 2 minutos 22 segundos
+Melhorou.
+Caroline Poteria
+2 minutos 23 segundos
+2:23
+Caroline Poteria 2 minutos 23 segundos
+melhorou melhorou beleza aí o que acontece a nossa regra tá o sistema se for cancelado ele não deixa incluir tá certíssimo voltou e meio de erro tudo bem o encerrado ele deixa então o sistema também aqui deixou tudo perfeito
+Caroline Poteria 2 minutos 38 segundos
+Só que qual que é a questão? Um processo encerrado, o sistema não deixa fazer nenhuma alteração, então ele não poderia alterar essa data. Aí o que o gerente me falou então para a gente não serve.
+ND
+Nelson Diniz
+2 minutos 45 segundos
+2:45
+Nelson Diniz 2 minutos 45 segundos
+Okay.
+Caroline Poteria
+2 minutos 51 segundos
+2:51
+Caroline Poteria 2 minutos 51 segundos
+aí eu falei mas isso é uma regra do sistema ele falou mas para a gente não serve eu tenho que limpar a data o que eu pensei a gente continua com esse campo como não editável tá porque qual que é a minha questão também o regulador falar querer dar um migué no sistema
+ND
+Nelson Diniz
+2 minutos 55 segundos
+2:55
+Nelson Diniz 2 minutos 55 segundos
+No.
+Caroline Poteria
+3 minutos 8 segundos
+3:08
+Caroline Poteria 3 minutos 8 segundos
+Se ele souber dessa regra, ele vai falar, beleza, finge que eu vi, desmarco, depois eu vejo e a gente não vai ter esse rastreio real. O que eu pensei nessa linha, a gente criar um botãozinho escrito ciente.
+ND
+Nelson Diniz
+3 minutos 8 segundos
+3:08
+Nelson Diniz 3 minutos 8 segundos
+G.
+Caroline Poteria
+3 minutos 22 segundos
+3:22
+Caroline Poteria 3 minutos 22 segundos
+Esse botão ciente vai fazer o quê? Apagar essa informação?
+ND
+Nelson Diniz
+3 minutos 22 segundos
+3:22
+Nelson Diniz 3 minutos 22 segundos
+Correct.
+Nelson Diniz 3 minutos 25 segundos
+Thank you.
+Caroline Poteria
+3 minutos 28 segundos
+3:28
+Caroline Poteria 3 minutos 28 segundos
+apagaria essa informação aí é esse campo pode continuar como
+ND
+Nelson Diniz
+3 minutos 28 segundos
+3:28
+Nelson Diniz 3 minutos 28 segundos
+Okay.
+Caroline Poteria
+3 minutos 36 segundos
+3:36
+Caroline Poteria 3 minutos 36 segundos
+Não editável, não tem problema, mas esse botão ciente deixaria o sistema editar mesmo com o processo encerrado.
+Caroline Poteria 3 minutos 46 segundos
+porque ele só vai editar esse campo não o sistema inteiro porque o salvar aqui embaixo né se ele apagar informações não salvar esse salvar ele traz ele ele tenta alterar todos esses Campos né porque ele manda o objeto inteiro do da cronologia
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Yeah, might have any.
+Caroline Poteria
+4 minutos 3 segundos
+4:03
+Caroline Poteria 4 minutos 3 segundos
+Que não é o nosso caso, a gente precisa só alterar essa informação.
+Caroline Poteria 4 minutos 10 segundos
+Aí eu não sei, eu pensei num botão que eu acho que seria talvez uma opção mais mais fácil, né?
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Caroline Poteria
+2 minutos 5 segundos
+2:05
+Caroline Poteria 2 minutos 5 segundos
+tá é o sistema permite não é nenhum problema o próprio esse próprio sistema tá fazendo isso né tá dando ruído no seu microfone
+Caroline Poteria 2 minutos 17 segundos
+Sensei.
+ND
+Nelson Diniz
+2 minutos 17 segundos
+2:17
+Nelson Diniz 2 minutos 17 segundos
+You remember point?
+Caroline Poteria
+2 minutos 19 segundos
+2:19
+Caroline Poteria 2 minutos 19 segundos
+É, está saindo um som, está saindo um som de fundo.
+ND
+Nelson Diniz
+2 minutos 22 segundos
+2:22
+Nelson Diniz 2 minutos 22 segundos
+Melhorou.
+Caroline Poteria
+2 minutos 23 segundos
+2:23
+Caroline Poteria 2 minutos 23 segundos
+melhorou melhorou beleza aí o que acontece a nossa regra tá o sistema se for cancelado ele não deixa incluir tá certíssimo voltou e meio de erro tudo bem o encerrado ele deixa então o sistema também aqui deixou tudo perfeito
+Caroline Poteria 2 minutos 38 segundos
+Só que qual que é a questão? Um processo encerrado, o sistema não deixa fazer nenhuma alteração, então ele não poderia alterar essa data. Aí o que o gerente me falou então para a gente não serve.
+ND
+Nelson Diniz
+2 minutos 45 segundos
+2:45
+Nelson Diniz 2 minutos 45 segundos
+Okay.
+Caroline Poteria
+2 minutos 51 segundos
+2:51
+Caroline Poteria 2 minutos 51 segundos
+aí eu falei mas isso é uma regra do sistema ele falou mas para a gente não serve eu tenho que limpar a data o que eu pensei a gente continua com esse campo como não editável tá porque qual que é a minha questão também o regulador falar querer dar um migué no sistema
+ND
+Nelson Diniz
+2 minutos 55 segundos
+2:55
+Nelson Diniz 2 minutos 55 segundos
+No.
+Caroline Poteria
+3 minutos 8 segundos
+3:08
+Caroline Poteria 3 minutos 8 segundos
+Se ele souber dessa regra, ele vai falar, beleza, finge que eu vi, desmarco, depois eu vejo e a gente não vai ter esse rastreio real. O que eu pensei nessa linha, a gente criar um botãozinho escrito ciente.
+ND
+Nelson Diniz
+3 minutos 8 segundos
+3:08
+Nelson Diniz 3 minutos 8 segundos
+G.
+Caroline Poteria
+3 minutos 22 segundos
+3:22
+Caroline Poteria 3 minutos 22 segundos
+Esse botão ciente vai fazer o quê? Apagar essa informação?
+ND
+Nelson Diniz
+3 minutos 22 segundos
+3:22
+Nelson Diniz 3 minutos 22 segundos
+Correct.
+Nelson Diniz 3 minutos 25 segundos
+Thank you.
+Caroline Poteria
+3 minutos 28 segundos
+3:28
+Caroline Poteria 3 minutos 28 segundos
+apagaria essa informação aí é esse campo pode continuar como
+ND
+Nelson Diniz
+3 minutos 28 segundos
+3:28
+Nelson Diniz 3 minutos 28 segundos
+Okay.
+Caroline Poteria
+3 minutos 36 segundos
+3:36
+Caroline Poteria 3 minutos 36 segundos
+Não editável, não tem problema, mas esse botão ciente deixaria o sistema editar mesmo com o processo encerrado.
+Caroline Poteria 3 minutos 46 segundos
+porque ele só vai editar esse campo não o sistema inteiro porque o salvar aqui embaixo né se ele apagar informações não salvar esse salvar ele traz ele ele tenta alterar todos esses Campos né porque ele manda o objeto inteiro do da cronologia
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Yeah, might have any.
+Caroline Poteria
+4 minutos 3 segundos
+4:03
+Caroline Poteria 4 minutos 3 segundos
+Que não é o nosso caso, a gente precisa só alterar essa informação.
+Caroline Poteria 4 minutos 10 segundos
+Aí eu não sei, eu pensei num botão que eu acho que seria talvez uma opção mais mais fácil, né?
+ND
+Nelson Diniz
+4 minutos 15 segundos
+4:15
+Nelson Diniz 4 minutos 15 segundos
+Okay.
+Nelson Diniz 4 minutos 16 segundos
+É, a gente só não vai conseguir bloquear o cara do migué, não é? anão ser que a gente tenha perfil específico.
+Caroline Poteria
+4 minutos 20 segundos
+4:20
+Caroline Poteria 4 minutos 20 segundos
+He's right.
+Caroline Poteria 4 minutos 22 segundos
+exato exato é porque assim o que eu pensei o Miguel que ele poderia dar é alterar a data tipo é três do 11 para ele ganhar tempo ele troca para o dia 5 por exemplo né isso com com o campo bloqueado ele não consegue mas ele vai conseguir apagar pelo ciente mas aí se ele apagar
+ND
+Nelson Diniz
+4 minutos 32 segundos
+4:32
+Nelson Diniz 4 minutos 32 segundos
+Mm.
+Nelson Diniz 4 minutos 35 segundos
+Yeah.
+Caroline Poteria
+4 minutos 39 segundos
+4:39
+Caroline Poteria 4 minutos 39 segundos
+e não vê aí é um problema dele aí ele vai ter que alinhar com o gestor porque ele tem esse controle depois
+ND
+Nelson Diniz
+4 minutos 46 segundos
+4:46
+Nelson Diniz 4 minutos 46 segundos
+Quando ele salva essa informação, ele vincula o usuário que salvou ou não?
+Caroline Poteria
+4 minutos 51 segundos
+4:51
+Caroline Poteria 4 minutos 51 segundos
+E no salvar sinistro, então, aí é o ponto. No salvar sinistro, ele geralmente altera o nome de quem foi a última pessoa que editou aquele sinistro. A gente tem essa informação, é, eu só não sei.
+Caroline Poteria 5 minutos 7 segundos
+Só que assim é interno no nosso banco. Eles não fica visível para eles essa informação de quem alterou. O que a gente pode fazer é o seguinte, sabe o que dá para fazer? Incluir uma observação. A partir do momento que ele der eficiente, ele cria uma observação aqui. O regulador XPTO deu OK.
+ND
+Nelson Diniz
+5 minutos 13 segundos
+5:13
+Nelson Diniz 5 minutos 13 segundos
+Tudo bem.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+ND
+Nelson Diniz
+0 minutos 58 segundos
+0:58
+Nelson Diniz 0 minutos 58 segundos
+Tá, deixa eu, deixa eu analisar primeiro.
+Nelson Diniz 1 minuto 2 segundos
+Eu te falo se é estabelecer uma estabilidade simples ou se ele bloqueou alguma coisa, tem que correr atrás da gente faz isso.
+Caroline Poteria
+1 minuto 9 segundos
+1:09
+Caroline Poteria 1 minuto 9 segundos
+Combinado. Beleza.
+ND
+Nelson Diniz
+1 minuto 10 segundos
+1:10
+Nelson Diniz 1 minuto 10 segundos
+Yeah.
+Caroline Poteria
+1 minuto 12 segundos
+1:12
+Caroline Poteria 1 minuto 12 segundos
+aí aqui ó essa aqui é a versão que tá lá no teste tá que eles estão testando lembra esse campo aqui que foi criado comunicação do e-mail recebido
+ND
+Nelson Diniz
+1 minuto 20 segundos
+1:20
+Nelson Diniz 1 minuto 20 segundos
+Okay.
+Caroline Poteria
+1 minuto 21 segundos
+1:21
+Caroline Poteria 1 minuto 21 segundos
+aí qual que é a ideia deles tá não que eu acho que seja melhor mas qual que é a ideia deles esse campo eles queriam que ficasse habilitado porque o que que eles querem fazer o sistema preenche sozinha essa informação tá certíssimo só que o que que eles querem a beleza eu vi a informação
+Caroline Poteria 1 minuto 39 segundos
+pago porque o controle deles para saber se o regulador viu ou não esse campo é se essa informação está preenchida.
+ND
+Nelson Diniz
+1 minuto 39 segundos
+1:39
+Nelson Diniz 1 minuto 39 segundos
+He.
+Caroline Poteria
+1 minuto 49 segundos
+1:49
+Caroline Poteria 1 minuto 49 segundos
+Tá só que aí eles beleza aí a ideia inicial era habilitar esse campo para edição não ia dar trabalho tranquilo. Só que agora a gente tem um outro problema. O que acontece? Os anexos também são incluídos em processos que já estão encerrados.
+ND
+Nelson Diniz
+1 minuto 50 segundos
+1:50
+Nelson Diniz 1 minuto 50 segundos
+Yeah.
+Caroline Poteria
+2 minutos 5 segundos
+2:05
+Caroline Poteria 2 minutos 5 segundos
+tá é o sistema permite não é nenhum problema o próprio esse próprio sistema tá fazendo isso né tá dando ruído no seu microfone
+Caroline Poteria 2 minutos 17 segundos
+Sensei.
+ND
+Nelson Diniz
+2 minutos 17 segundos
+2:17
+Nelson Diniz 2 minutos 17 segundos
+You remember point?
+Caroline Poteria
+2 minutos 19 segundos
+2:19
+Caroline Poteria 2 minutos 19 segundos
+É, está saindo um som, está saindo um som de fundo.
+ND
+Nelson Diniz
+2 minutos 22 segundos
+2:22
+Nelson Diniz 2 minutos 22 segundos
+Melhorou.
+Caroline Poteria
+2 minutos 23 segundos
+2:23
+Caroline Poteria 2 minutos 23 segundos
+melhorou melhorou beleza aí o que acontece a nossa regra tá o sistema se for cancelado ele não deixa incluir tá certíssimo voltou e meio de erro tudo bem o encerrado ele deixa então o sistema também aqui deixou tudo perfeito
+Caroline Poteria 2 minutos 38 segundos
+Só que qual que é a questão? Um processo encerrado, o sistema não deixa fazer nenhuma alteração, então ele não poderia alterar essa data. Aí o que o gerente me falou então para a gente não serve.
+ND
+Nelson Diniz
+2 minutos 45 segundos
+2:45
+Nelson Diniz 2 minutos 45 segundos
+Okay.
+Caroline Poteria
+2 minutos 51 segundos
+2:51
+Caroline Poteria 2 minutos 51 segundos
+aí eu falei mas isso é uma regra do sistema ele falou mas para a gente não serve eu tenho que limpar a data o que eu pensei a gente continua com esse campo como não editável tá porque qual que é a minha questão também o regulador falar querer dar um migué no sistema
+ND
+Nelson Diniz
+2 minutos 55 segundos
+2:55
+Nelson Diniz 2 minutos 55 segundos
+No.
+Caroline Poteria
+3 minutos 8 segundos
+3:08
+Caroline Poteria 3 minutos 8 segundos
+Se ele souber dessa regra, ele vai falar, beleza, finge que eu vi, desmarco, depois eu vejo e a gente não vai ter esse rastreio real. O que eu pensei nessa linha, a gente criar um botãozinho escrito ciente.
+ND
+Nelson Diniz
+3 minutos 8 segundos
+3:08
+Nelson Diniz 3 minutos 8 segundos
+G.
+Caroline Poteria
+3 minutos 22 segundos
+3:22
+Caroline Poteria 3 minutos 22 segundos
+Esse botão ciente vai fazer o quê? Apagar essa informação?
+ND
+Nelson Diniz
+3 minutos 22 segundos
+3:22
+Nelson Diniz 3 minutos 22 segundos
+Correct.
+Nelson Diniz 3 minutos 25 segundos
+Thank you.
+Caroline Poteria
+3 minutos 28 segundos
+3:28
+Caroline Poteria 3 minutos 28 segundos
+apagaria essa informação aí é esse campo pode continuar como
+ND
+Nelson Diniz
+3 minutos 28 segundos
+3:28
+Nelson Diniz 3 minutos 28 segundos
+Okay.
+Caroline Poteria
+3 minutos 36 segundos
+3:36
+Caroline Poteria 3 minutos 36 segundos
+Não editável, não tem problema, mas esse botão ciente deixaria o sistema editar mesmo com o processo encerrado.
+Caroline Poteria 3 minutos 46 segundos
+porque ele só vai editar esse campo não o sistema inteiro porque o salvar aqui embaixo né se ele apagar informações não salvar esse salvar ele traz ele ele tenta alterar todos esses Campos né porque ele manda o objeto inteiro do da cronologia
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Yeah, might have any.
+Caroline Poteria
+4 minutos 3 segundos
+4:03
+Caroline Poteria 4 minutos 3 segundos
+Que não é o nosso caso, a gente precisa só alterar essa informação.
+Caroline Poteria 4 minutos 10 segundos
+Aí eu não sei, eu pensei num botão que eu acho que seria talvez uma opção mais mais fácil, né?
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Caroline Poteria
+2 minutos 5 segundos
+2:05
+Caroline Poteria 2 minutos 5 segundos
+tá é o sistema permite não é nenhum problema o próprio esse próprio sistema tá fazendo isso né tá dando ruído no seu microfone
+Caroline Poteria 2 minutos 17 segundos
+Sensei.
+ND
+Nelson Diniz
+2 minutos 17 segundos
+2:17
+Nelson Diniz 2 minutos 17 segundos
+You remember point?
+Caroline Poteria
+2 minutos 19 segundos
+2:19
+Caroline Poteria 2 minutos 19 segundos
+É, está saindo um som, está saindo um som de fundo.
+ND
+Nelson Diniz
+2 minutos 22 segundos
+2:22
+Nelson Diniz 2 minutos 22 segundos
+Melhorou.
+Caroline Poteria
+2 minutos 23 segundos
+2:23
+Caroline Poteria 2 minutos 23 segundos
+melhorou melhorou beleza aí o que acontece a nossa regra tá o sistema se for cancelado ele não deixa incluir tá certíssimo voltou e meio de erro tudo bem o encerrado ele deixa então o sistema também aqui deixou tudo perfeito
+Caroline Poteria 2 minutos 38 segundos
+Só que qual que é a questão? Um processo encerrado, o sistema não deixa fazer nenhuma alteração, então ele não poderia alterar essa data. Aí o que o gerente me falou então para a gente não serve.
+ND
+Nelson Diniz
+2 minutos 45 segundos
+2:45
+Nelson Diniz 2 minutos 45 segundos
+Okay.
+Caroline Poteria
+2 minutos 51 segundos
+2:51
+Caroline Poteria 2 minutos 51 segundos
+aí eu falei mas isso é uma regra do sistema ele falou mas para a gente não serve eu tenho que limpar a data o que eu pensei a gente continua com esse campo como não editável tá porque qual que é a minha questão também o regulador falar querer dar um migué no sistema
+ND
+Nelson Diniz
+2 minutos 55 segundos
+2:55
+Nelson Diniz 2 minutos 55 segundos
+No.
+Caroline Poteria
+3 minutos 8 segundos
+3:08
+Caroline Poteria 3 minutos 8 segundos
+Se ele souber dessa regra, ele vai falar, beleza, finge que eu vi, desmarco, depois eu vejo e a gente não vai ter esse rastreio real. O que eu pensei nessa linha, a gente criar um botãozinho escrito ciente.
+ND
+Nelson Diniz
+3 minutos 8 segundos
+3:08
+Nelson Diniz 3 minutos 8 segundos
+G.
+Caroline Poteria
+3 minutos 22 segundos
+3:22
+Caroline Poteria 3 minutos 22 segundos
+Esse botão ciente vai fazer o quê? Apagar essa informação?
+ND
+Nelson Diniz
+3 minutos 22 segundos
+3:22
+Nelson Diniz 3 minutos 22 segundos
+Correct.
+Nelson Diniz 3 minutos 25 segundos
+Thank you.
+Caroline Poteria
+3 minutos 28 segundos
+3:28
+Caroline Poteria 3 minutos 28 segundos
+apagaria essa informação aí é esse campo pode continuar como
+ND
+Nelson Diniz
+3 minutos 28 segundos
+3:28
+Nelson Diniz 3 minutos 28 segundos
+Okay.
+Caroline Poteria
+3 minutos 36 segundos
+3:36
+Caroline Poteria 3 minutos 36 segundos
+Não editável, não tem problema, mas esse botão ciente deixaria o sistema editar mesmo com o processo encerrado.
+Caroline Poteria 3 minutos 46 segundos
+porque ele só vai editar esse campo não o sistema inteiro porque o salvar aqui embaixo né se ele apagar informações não salvar esse salvar ele traz ele ele tenta alterar todos esses Campos né porque ele manda o objeto inteiro do da cronologia
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Yeah, might have any.
+Caroline Poteria
+4 minutos 3 segundos
+4:03
+Caroline Poteria 4 minutos 3 segundos
+Que não é o nosso caso, a gente precisa só alterar essa informação.
+Caroline Poteria 4 minutos 10 segundos
+Aí eu não sei, eu pensei num botão que eu acho que seria talvez uma opção mais mais fácil, né?
+ND
+Nelson Diniz
+4 minutos 15 segundos
+4:15
+Nelson Diniz 4 minutos 15 segundos
+Okay.
+Nelson Diniz 4 minutos 16 segundos
+É, a gente só não vai conseguir bloquear o cara do migué, não é? anão ser que a gente tenha perfil específico.
+Caroline Poteria
+4 minutos 20 segundos
+4:20
+Caroline Poteria 4 minutos 20 segundos
+He's right.
+Caroline Poteria 4 minutos 22 segundos
+exato exato é porque assim o que eu pensei o Miguel que ele poderia dar é alterar a data tipo é três do 11 para ele ganhar tempo ele troca para o dia 5 por exemplo né isso com com o campo bloqueado ele não consegue mas ele vai conseguir apagar pelo ciente mas aí se ele apagar
+ND
+Nelson Diniz
+4 minutos 32 segundos
+4:32
+Nelson Diniz 4 minutos 32 segundos
+Mm.
+Nelson Diniz 4 minutos 35 segundos
+Yeah.
+Caroline Poteria
+4 minutos 39 segundos
+4:39
+Caroline Poteria 4 minutos 39 segundos
+e não vê aí é um problema dele aí ele vai ter que alinhar com o gestor porque ele tem esse controle depois
+ND
+Nelson Diniz
+4 minutos 46 segundos
+4:46
+Nelson Diniz 4 minutos 46 segundos
+Quando ele salva essa informação, ele vincula o usuário que salvou ou não?
+Caroline Poteria
+4 minutos 51 segundos
+4:51
+Caroline Poteria 4 minutos 51 segundos
+E no salvar sinistro, então, aí é o ponto. No salvar sinistro, ele geralmente altera o nome de quem foi a última pessoa que editou aquele sinistro. A gente tem essa informação, é, eu só não sei.
+Caroline Poteria 5 minutos 7 segundos
+Só que assim é interno no nosso banco. Eles não fica visível para eles essa informação de quem alterou. O que a gente pode fazer é o seguinte, sabe o que dá para fazer? Incluir uma observação. A partir do momento que ele der eficiente, ele cria uma observação aqui. O regulador XPTO deu OK.
+ND
+Nelson Diniz
+5 minutos 13 segundos
+5:13
+Nelson Diniz 5 minutos 13 segundos
+Tudo bem.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+ND
+Nelson Diniz
+0 minutos 58 segundos
+0:58
+Nelson Diniz 0 minutos 58 segundos
+Tá, deixa eu, deixa eu analisar primeiro.
+Nelson Diniz 1 minuto 2 segundos
+Eu te falo se é estabelecer uma estabilidade simples ou se ele bloqueou alguma coisa, tem que correr atrás da gente faz isso.
+Caroline Poteria
+1 minuto 9 segundos
+1:09
+Caroline Poteria 1 minuto 9 segundos
+Combinado. Beleza.
+ND
+Nelson Diniz
+1 minuto 10 segundos
+1:10
+Nelson Diniz 1 minuto 10 segundos
+Yeah.
+Caroline Poteria
+1 minuto 12 segundos
+1:12
+Caroline Poteria 1 minuto 12 segundos
+aí aqui ó essa aqui é a versão que tá lá no teste tá que eles estão testando lembra esse campo aqui que foi criado comunicação do e-mail recebido
+ND
+Nelson Diniz
+1 minuto 20 segundos
+1:20
+Nelson Diniz 1 minuto 20 segundos
+Okay.
+Caroline Poteria
+1 minuto 21 segundos
+1:21
+Caroline Poteria 1 minuto 21 segundos
+aí qual que é a ideia deles tá não que eu acho que seja melhor mas qual que é a ideia deles esse campo eles queriam que ficasse habilitado porque o que que eles querem fazer o sistema preenche sozinha essa informação tá certíssimo só que o que que eles querem a beleza eu vi a informação
+Caroline Poteria 1 minuto 39 segundos
+pago porque o controle deles para saber se o regulador viu ou não esse campo é se essa informação está preenchida.
+ND
+Nelson Diniz
+1 minuto 39 segundos
+1:39
+Nelson Diniz 1 minuto 39 segundos
+He.
+Caroline Poteria
+1 minuto 49 segundos
+1:49
+Caroline Poteria 1 minuto 49 segundos
+Tá só que aí eles beleza aí a ideia inicial era habilitar esse campo para edição não ia dar trabalho tranquilo. Só que agora a gente tem um outro problema. O que acontece? Os anexos também são incluídos em processos que já estão encerrados.
+ND
+Nelson Diniz
+1 minuto 50 segundos
+1:50
+Nelson Diniz 1 minuto 50 segundos
+Yeah.
+Caroline Poteria
+2 minutos 5 segundos
+2:05
+Caroline Poteria 2 minutos 5 segundos
+tá é o sistema permite não é nenhum problema o próprio esse próprio sistema tá fazendo isso né tá dando ruído no seu microfone
+Caroline Poteria 2 minutos 17 segundos
+Sensei.
+ND
+Nelson Diniz
+2 minutos 17 segundos
+2:17
+Nelson Diniz 2 minutos 17 segundos
+You remember point?
+Caroline Poteria
+2 minutos 19 segundos
+2:19
+Caroline Poteria 2 minutos 19 segundos
+É, está saindo um som, está saindo um som de fundo.
+ND
+Nelson Diniz
+2 minutos 22 segundos
+2:22
+Nelson Diniz 2 minutos 22 segundos
+Melhorou.
+Caroline Poteria
+2 minutos 23 segundos
+2:23
+Caroline Poteria 2 minutos 23 segundos
+melhorou melhorou beleza aí o que acontece a nossa regra tá o sistema se for cancelado ele não deixa incluir tá certíssimo voltou e meio de erro tudo bem o encerrado ele deixa então o sistema também aqui deixou tudo perfeito
+Caroline Poteria 2 minutos 38 segundos
+Só que qual que é a questão? Um processo encerrado, o sistema não deixa fazer nenhuma alteração, então ele não poderia alterar essa data. Aí o que o gerente me falou então para a gente não serve.
+ND
+Nelson Diniz
+2 minutos 45 segundos
+2:45
+Nelson Diniz 2 minutos 45 segundos
+Okay.
+Caroline Poteria
+2 minutos 51 segundos
+2:51
+Caroline Poteria 2 minutos 51 segundos
+aí eu falei mas isso é uma regra do sistema ele falou mas para a gente não serve eu tenho que limpar a data o que eu pensei a gente continua com esse campo como não editável tá porque qual que é a minha questão também o regulador falar querer dar um migué no sistema
+ND
+Nelson Diniz
+2 minutos 55 segundos
+2:55
+Nelson Diniz 2 minutos 55 segundos
+No.
+Caroline Poteria
+3 minutos 8 segundos
+3:08
+Caroline Poteria 3 minutos 8 segundos
+Se ele souber dessa regra, ele vai falar, beleza, finge que eu vi, desmarco, depois eu vejo e a gente não vai ter esse rastreio real. O que eu pensei nessa linha, a gente criar um botãozinho escrito ciente.
+ND
+Nelson Diniz
+3 minutos 8 segundos
+3:08
+Nelson Diniz 3 minutos 8 segundos
+G.
+Caroline Poteria
+3 minutos 22 segundos
+3:22
+Caroline Poteria 3 minutos 22 segundos
+Esse botão ciente vai fazer o quê? Apagar essa informação?
+ND
+Nelson Diniz
+3 minutos 22 segundos
+3:22
+Nelson Diniz 3 minutos 22 segundos
+Correct.
+Nelson Diniz 3 minutos 25 segundos
+Thank you.
+Caroline Poteria
+3 minutos 28 segundos
+3:28
+Caroline Poteria 3 minutos 28 segundos
+apagaria essa informação aí é esse campo pode continuar como
+ND
+Nelson Diniz
+3 minutos 28 segundos
+3:28
+Nelson Diniz 3 minutos 28 segundos
+Okay.
+Caroline Poteria
+3 minutos 36 segundos
+3:36
+Caroline Poteria 3 minutos 36 segundos
+Não editável, não tem problema, mas esse botão ciente deixaria o sistema editar mesmo com o processo encerrado.
+Caroline Poteria 3 minutos 46 segundos
+porque ele só vai editar esse campo não o sistema inteiro porque o salvar aqui embaixo né se ele apagar informações não salvar esse salvar ele traz ele ele tenta alterar todos esses Campos né porque ele manda o objeto inteiro do da cronologia
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Yeah, might have any.
+Caroline Poteria
+4 minutos 3 segundos
+4:03
+Caroline Poteria 4 minutos 3 segundos
+Que não é o nosso caso, a gente precisa só alterar essa informação.
+Caroline Poteria 4 minutos 10 segundos
+Aí eu não sei, eu pensei num botão que eu acho que seria talvez uma opção mais mais fácil, né?
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Caroline Poteria
+2 minutos 5 segundos
+2:05
+Caroline Poteria 2 minutos 5 segundos
+tá é o sistema permite não é nenhum problema o próprio esse próprio sistema tá fazendo isso né tá dando ruído no seu microfone
+Caroline Poteria 2 minutos 17 segundos
+Sensei.
+ND
+Nelson Diniz
+2 minutos 17 segundos
+2:17
+Nelson Diniz 2 minutos 17 segundos
+You remember point?
+Caroline Poteria
+2 minutos 19 segundos
+2:19
+Caroline Poteria 2 minutos 19 segundos
+É, está saindo um som, está saindo um som de fundo.
+ND
+Nelson Diniz
+2 minutos 22 segundos
+2:22
+Nelson Diniz 2 minutos 22 segundos
+Melhorou.
+Caroline Poteria
+2 minutos 23 segundos
+2:23
+Caroline Poteria 2 minutos 23 segundos
+melhorou melhorou beleza aí o que acontece a nossa regra tá o sistema se for cancelado ele não deixa incluir tá certíssimo voltou e meio de erro tudo bem o encerrado ele deixa então o sistema também aqui deixou tudo perfeito
+Caroline Poteria 2 minutos 38 segundos
+Só que qual que é a questão? Um processo encerrado, o sistema não deixa fazer nenhuma alteração, então ele não poderia alterar essa data. Aí o que o gerente me falou então para a gente não serve.
+ND
+Nelson Diniz
+2 minutos 45 segundos
+2:45
+Nelson Diniz 2 minutos 45 segundos
+Okay.
+Caroline Poteria
+2 minutos 51 segundos
+2:51
+Caroline Poteria 2 minutos 51 segundos
+aí eu falei mas isso é uma regra do sistema ele falou mas para a gente não serve eu tenho que limpar a data o que eu pensei a gente continua com esse campo como não editável tá porque qual que é a minha questão também o regulador falar querer dar um migué no sistema
+ND
+Nelson Diniz
+2 minutos 55 segundos
+2:55
+Nelson Diniz 2 minutos 55 segundos
+No.
+Caroline Poteria
+3 minutos 8 segundos
+3:08
+Caroline Poteria 3 minutos 8 segundos
+Se ele souber dessa regra, ele vai falar, beleza, finge que eu vi, desmarco, depois eu vejo e a gente não vai ter esse rastreio real. O que eu pensei nessa linha, a gente criar um botãozinho escrito ciente.
+ND
+Nelson Diniz
+3 minutos 8 segundos
+3:08
+Nelson Diniz 3 minutos 8 segundos
+G.
+Caroline Poteria
+3 minutos 22 segundos
+3:22
+Caroline Poteria 3 minutos 22 segundos
+Esse botão ciente vai fazer o quê? Apagar essa informação?
+ND
+Nelson Diniz
+3 minutos 22 segundos
+3:22
+Nelson Diniz 3 minutos 22 segundos
+Correct.
+Nelson Diniz 3 minutos 25 segundos
+Thank you.
+Caroline Poteria
+3 minutos 28 segundos
+3:28
+Caroline Poteria 3 minutos 28 segundos
+apagaria essa informação aí é esse campo pode continuar como
+ND
+Nelson Diniz
+3 minutos 28 segundos
+3:28
+Nelson Diniz 3 minutos 28 segundos
+Okay.
+Caroline Poteria
+3 minutos 36 segundos
+3:36
+Caroline Poteria 3 minutos 36 segundos
+Não editável, não tem problema, mas esse botão ciente deixaria o sistema editar mesmo com o processo encerrado.
+Caroline Poteria 3 minutos 46 segundos
+porque ele só vai editar esse campo não o sistema inteiro porque o salvar aqui embaixo né se ele apagar informações não salvar esse salvar ele traz ele ele tenta alterar todos esses Campos né porque ele manda o objeto inteiro do da cronologia
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Yeah, might have any.
+Caroline Poteria
+4 minutos 3 segundos
+4:03
+Caroline Poteria 4 minutos 3 segundos
+Que não é o nosso caso, a gente precisa só alterar essa informação.
+Caroline Poteria 4 minutos 10 segundos
+Aí eu não sei, eu pensei num botão que eu acho que seria talvez uma opção mais mais fácil, né?
+ND
+Nelson Diniz
+4 minutos 15 segundos
+4:15
+Nelson Diniz 4 minutos 15 segundos
+Okay.
+Nelson Diniz 4 minutos 16 segundos
+É, a gente só não vai conseguir bloquear o cara do migué, não é? anão ser que a gente tenha perfil específico.
+Caroline Poteria
+4 minutos 20 segundos
+4:20
+Caroline Poteria 4 minutos 20 segundos
+He's right.
+Caroline Poteria 4 minutos 22 segundos
+exato exato é porque assim o que eu pensei o Miguel que ele poderia dar é alterar a data tipo é três do 11 para ele ganhar tempo ele troca para o dia 5 por exemplo né isso com com o campo bloqueado ele não consegue mas ele vai conseguir apagar pelo ciente mas aí se ele apagar
+ND
+Nelson Diniz
+4 minutos 32 segundos
+4:32
+Nelson Diniz 4 minutos 32 segundos
+Mm.
+Nelson Diniz 4 minutos 35 segundos
+Yeah.
+Caroline Poteria
+4 minutos 39 segundos
+4:39
+Caroline Poteria 4 minutos 39 segundos
+e não vê aí é um problema dele aí ele vai ter que alinhar com o gestor porque ele tem esse controle depois
+ND
+Nelson Diniz
+4 minutos 46 segundos
+4:46
+Nelson Diniz 4 minutos 46 segundos
+Quando ele salva essa informação, ele vincula o usuário que salvou ou não?
+Caroline Poteria
+4 minutos 51 segundos
+4:51
+Caroline Poteria 4 minutos 51 segundos
+E no salvar sinistro, então, aí é o ponto. No salvar sinistro, ele geralmente altera o nome de quem foi a última pessoa que editou aquele sinistro. A gente tem essa informação, é, eu só não sei.
+Caroline Poteria 5 minutos 7 segundos
+Só que assim é interno no nosso banco. Eles não fica visível para eles essa informação de quem alterou. O que a gente pode fazer é o seguinte, sabe o que dá para fazer? Incluir uma observação. A partir do momento que ele der eficiente, ele cria uma observação aqui. O regulador XPTO deu OK.
+ND
+Nelson Diniz
+5 minutos 13 segundos
+5:13
+Nelson Diniz 5 minutos 13 segundos
+Tudo bem.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+ND
+Nelson Diniz
+0 minutos 58 segundos
+0:58
+Nelson Diniz 0 minutos 58 segundos
+Tá, deixa eu, deixa eu analisar primeiro.
+Nelson Diniz 1 minuto 2 segundos
+Eu te falo se é estabelecer uma estabilidade simples ou se ele bloqueou alguma coisa, tem que correr atrás da gente faz isso.
+Caroline Poteria
+1 minuto 9 segundos
+1:09
+Caroline Poteria 1 minuto 9 segundos
+Combinado. Beleza.
+ND
+Nelson Diniz
+1 minuto 10 segundos
+1:10
+Nelson Diniz 1 minuto 10 segundos
+Yeah.
+Caroline Poteria
+1 minuto 12 segundos
+1:12
+Caroline Poteria 1 minuto 12 segundos
+aí aqui ó essa aqui é a versão que tá lá no teste tá que eles estão testando lembra esse campo aqui que foi criado comunicação do e-mail recebido
+ND
+Nelson Diniz
+1 minuto 20 segundos
+1:20
+Nelson Diniz 1 minuto 20 segundos
+Okay.
+Caroline Poteria
+1 minuto 21 segundos
+1:21
+Caroline Poteria 1 minuto 21 segundos
+aí qual que é a ideia deles tá não que eu acho que seja melhor mas qual que é a ideia deles esse campo eles queriam que ficasse habilitado porque o que que eles querem fazer o sistema preenche sozinha essa informação tá certíssimo só que o que que eles querem a beleza eu vi a informação
+Caroline Poteria 1 minuto 39 segundos
+pago porque o controle deles para saber se o regulador viu ou não esse campo é se essa informação está preenchida.
+ND
+Nelson Diniz
+1 minuto 39 segundos
+1:39
+Nelson Diniz 1 minuto 39 segundos
+He.
+Caroline Poteria
+1 minuto 49 segundos
+1:49
+Caroline Poteria 1 minuto 49 segundos
+Tá só que aí eles beleza aí a ideia inicial era habilitar esse campo para edição não ia dar trabalho tranquilo. Só que agora a gente tem um outro problema. O que acontece? Os anexos também são incluídos em processos que já estão encerrados.
+ND
+Nelson Diniz
+1 minuto 50 segundos
+1:50
+Nelson Diniz 1 minuto 50 segundos
+Yeah.
+Caroline Poteria
+2 minutos 5 segundos
+2:05
+Caroline Poteria 2 minutos 5 segundos
+tá é o sistema permite não é nenhum problema o próprio esse próprio sistema tá fazendo isso né tá dando ruído no seu microfone
+Caroline Poteria 2 minutos 17 segundos
+Sensei.
+ND
+Nelson Diniz
+2 minutos 17 segundos
+2:17
+Nelson Diniz 2 minutos 17 segundos
+You remember point?
+Caroline Poteria
+2 minutos 19 segundos
+2:19
+Caroline Poteria 2 minutos 19 segundos
+É, está saindo um som, está saindo um som de fundo.
+ND
+Nelson Diniz
+2 minutos 22 segundos
+2:22
+Nelson Diniz 2 minutos 22 segundos
+Melhorou.
+Caroline Poteria
+2 minutos 23 segundos
+2:23
+Caroline Poteria 2 minutos 23 segundos
+melhorou melhorou beleza aí o que acontece a nossa regra tá o sistema se for cancelado ele não deixa incluir tá certíssimo voltou e meio de erro tudo bem o encerrado ele deixa então o sistema também aqui deixou tudo perfeito
+Caroline Poteria 2 minutos 38 segundos
+Só que qual que é a questão? Um processo encerrado, o sistema não deixa fazer nenhuma alteração, então ele não poderia alterar essa data. Aí o que o gerente me falou então para a gente não serve.
+ND
+Nelson Diniz
+2 minutos 45 segundos
+2:45
+Nelson Diniz 2 minutos 45 segundos
+Okay.
+Caroline Poteria
+2 minutos 51 segundos
+2:51
+Caroline Poteria 2 minutos 51 segundos
+aí eu falei mas isso é uma regra do sistema ele falou mas para a gente não serve eu tenho que limpar a data o que eu pensei a gente continua com esse campo como não editável tá porque qual que é a minha questão também o regulador falar querer dar um migué no sistema
+ND
+Nelson Diniz
+2 minutos 55 segundos
+2:55
+Nelson Diniz 2 minutos 55 segundos
+No.
+Caroline Poteria
+3 minutos 8 segundos
+3:08
+Caroline Poteria 3 minutos 8 segundos
+Se ele souber dessa regra, ele vai falar, beleza, finge que eu vi, desmarco, depois eu vejo e a gente não vai ter esse rastreio real. O que eu pensei nessa linha, a gente criar um botãozinho escrito ciente.
+ND
+Nelson Diniz
+3 minutos 8 segundos
+3:08
+Nelson Diniz 3 minutos 8 segundos
+G.
+Caroline Poteria
+3 minutos 22 segundos
+3:22
+Caroline Poteria 3 minutos 22 segundos
+Esse botão ciente vai fazer o quê? Apagar essa informação?
+ND
+Nelson Diniz
+3 minutos 22 segundos
+3:22
+Nelson Diniz 3 minutos 22 segundos
+Correct.
+Nelson Diniz 3 minutos 25 segundos
+Thank you.
+Caroline Poteria
+3 minutos 28 segundos
+3:28
+Caroline Poteria 3 minutos 28 segundos
+apagaria essa informação aí é esse campo pode continuar como
+ND
+Nelson Diniz
+3 minutos 28 segundos
+3:28
+Nelson Diniz 3 minutos 28 segundos
+Okay.
+Caroline Poteria
+3 minutos 36 segundos
+3:36
+Caroline Poteria 3 minutos 36 segundos
+Não editável, não tem problema, mas esse botão ciente deixaria o sistema editar mesmo com o processo encerrado.
+Caroline Poteria 3 minutos 46 segundos
+porque ele só vai editar esse campo não o sistema inteiro porque o salvar aqui embaixo né se ele apagar informações não salvar esse salvar ele traz ele ele tenta alterar todos esses Campos né porque ele manda o objeto inteiro do da cronologia
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Yeah, might have any.
+Caroline Poteria
+4 minutos 3 segundos
+4:03
+Caroline Poteria 4 minutos 3 segundos
+Que não é o nosso caso, a gente precisa só alterar essa informação.
+Caroline Poteria 4 minutos 10 segundos
+Aí eu não sei, eu pensei num botão que eu acho que seria talvez uma opção mais mais fácil, né?
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Caroline Poteria
+2 minutos 5 segundos
+2:05
+Caroline Poteria 2 minutos 5 segundos
+tá é o sistema permite não é nenhum problema o próprio esse próprio sistema tá fazendo isso né tá dando ruído no seu microfone
+Caroline Poteria 2 minutos 17 segundos
+Sensei.
+ND
+Nelson Diniz
+2 minutos 17 segundos
+2:17
+Nelson Diniz 2 minutos 17 segundos
+You remember point?
+Caroline Poteria
+2 minutos 19 segundos
+2:19
+Caroline Poteria 2 minutos 19 segundos
+É, está saindo um som, está saindo um som de fundo.
+ND
+Nelson Diniz
+2 minutos 22 segundos
+2:22
+Nelson Diniz 2 minutos 22 segundos
+Melhorou.
+Caroline Poteria
+2 minutos 23 segundos
+2:23
+Caroline Poteria 2 minutos 23 segundos
+melhorou melhorou beleza aí o que acontece a nossa regra tá o sistema se for cancelado ele não deixa incluir tá certíssimo voltou e meio de erro tudo bem o encerrado ele deixa então o sistema também aqui deixou tudo perfeito
+Caroline Poteria 2 minutos 38 segundos
+Só que qual que é a questão? Um processo encerrado, o sistema não deixa fazer nenhuma alteração, então ele não poderia alterar essa data. Aí o que o gerente me falou então para a gente não serve.
+ND
+Nelson Diniz
+2 minutos 45 segundos
+2:45
+Nelson Diniz 2 minutos 45 segundos
+Okay.
+Caroline Poteria
+2 minutos 51 segundos
+2:51
+Caroline Poteria 2 minutos 51 segundos
+aí eu falei mas isso é uma regra do sistema ele falou mas para a gente não serve eu tenho que limpar a data o que eu pensei a gente continua com esse campo como não editável tá porque qual que é a minha questão também o regulador falar querer dar um migué no sistema
+ND
+Nelson Diniz
+2 minutos 55 segundos
+2:55
+Nelson Diniz 2 minutos 55 segundos
+No.
+Caroline Poteria
+3 minutos 8 segundos
+3:08
+Caroline Poteria 3 minutos 8 segundos
+Se ele souber dessa regra, ele vai falar, beleza, finge que eu vi, desmarco, depois eu vejo e a gente não vai ter esse rastreio real. O que eu pensei nessa linha, a gente criar um botãozinho escrito ciente.
+ND
+Nelson Diniz
+3 minutos 8 segundos
+3:08
+Nelson Diniz 3 minutos 8 segundos
+G.
+Caroline Poteria
+3 minutos 22 segundos
+3:22
+Caroline Poteria 3 minutos 22 segundos
+Esse botão ciente vai fazer o quê? Apagar essa informação?
+ND
+Nelson Diniz
+3 minutos 22 segundos
+3:22
+Nelson Diniz 3 minutos 22 segundos
+Correct.
+Nelson Diniz 3 minutos 25 segundos
+Thank you.
+Caroline Poteria
+3 minutos 28 segundos
+3:28
+Caroline Poteria 3 minutos 28 segundos
+apagaria essa informação aí é esse campo pode continuar como
+ND
+Nelson Diniz
+3 minutos 28 segundos
+3:28
+Nelson Diniz 3 minutos 28 segundos
+Okay.
+Caroline Poteria
+3 minutos 36 segundos
+3:36
+Caroline Poteria 3 minutos 36 segundos
+Não editável, não tem problema, mas esse botão ciente deixaria o sistema editar mesmo com o processo encerrado.
+Caroline Poteria 3 minutos 46 segundos
+porque ele só vai editar esse campo não o sistema inteiro porque o salvar aqui embaixo né se ele apagar informações não salvar esse salvar ele traz ele ele tenta alterar todos esses Campos né porque ele manda o objeto inteiro do da cronologia
+ND
+Nelson Diniz
+3 minutos 46 segundos
+3:46
+Nelson Diniz 3 minutos 46 segundos
+Yeah, might have any.
+Caroline Poteria
+4 minutos 3 segundos
+4:03
+Caroline Poteria 4 minutos 3 segundos
+Que não é o nosso caso, a gente precisa só alterar essa informação.
+Caroline Poteria 4 minutos 10 segundos
+Aí eu não sei, eu pensei num botão que eu acho que seria talvez uma opção mais mais fácil, né?
+ND
+Nelson Diniz
+4 minutos 15 segundos
+4:15
+Nelson Diniz 4 minutos 15 segundos
+Okay.
+Nelson Diniz 4 minutos 16 segundos
+É, a gente só não vai conseguir bloquear o cara do migué, não é? anão ser que a gente tenha perfil específico.
+Caroline Poteria
+4 minutos 20 segundos
+4:20
+Caroline Poteria 4 minutos 20 segundos
+He's right.
+Caroline Poteria 4 minutos 22 segundos
+exato exato é porque assim o que eu pensei o Miguel que ele poderia dar é alterar a data tipo é três do 11 para ele ganhar tempo ele troca para o dia 5 por exemplo né isso com com o campo bloqueado ele não consegue mas ele vai conseguir apagar pelo ciente mas aí se ele apagar
+ND
+Nelson Diniz
+4 minutos 32 segundos
+4:32
+Nelson Diniz 4 minutos 32 segundos
+Mm.
+Nelson Diniz 4 minutos 35 segundos
+Yeah.
+Caroline Poteria
+4 minutos 39 segundos
+4:39
+Caroline Poteria 4 minutos 39 segundos
+e não vê aí é um problema dele aí ele vai ter que alinhar com o gestor porque ele tem esse controle depois
+ND
+Nelson Diniz
+4 minutos 46 segundos
+4:46
+Nelson Diniz 4 minutos 46 segundos
+Quando ele salva essa informação, ele vincula o usuário que salvou ou não?
+Caroline Poteria
+4 minutos 51 segundos
+4:51
+Caroline Poteria 4 minutos 51 segundos
+E no salvar sinistro, então, aí é o ponto. No salvar sinistro, ele geralmente altera o nome de quem foi a última pessoa que editou aquele sinistro. A gente tem essa informação, é, eu só não sei.
+Caroline Poteria 5 minutos 7 segundos
+Só que assim é interno no nosso banco. Eles não fica visível para eles essa informação de quem alterou. O que a gente pode fazer é o seguinte, sabe o que dá para fazer? Incluir uma observação. A partir do momento que ele der eficiente, ele cria uma observação aqui. O regulador XPTO deu OK.
+ND
+Nelson Diniz
+5 minutos 13 segundos
+5:13
+Nelson Diniz 5 minutos 13 segundos
+Tudo bem.
+Caroline Poteria
+5 minutos 24 segundos
+5:24
+Caroline Poteria 5 minutos 24 segundos
+Na data de comunicação, aí fica um rastreio aqui para eles.
+ND
+Nelson Diniz
+5 minutos 26 segundos
+5:26
+Nelson Diniz 5 minutos 26 segundos
+Então era isso que eu estava pensando, porque em vez dele limpar a caixa.
+Nelson Diniz 5 minutos 31 segundos
+E esperar salvar a hora que clica, ele já cria esse histórico. Quem foi a pessoa que clicou?
+Caroline Poteria
+5 minutos 31 segundos
+5:31
+Caroline Poteria 5 minutos 31 segundos
+Mhm.
+Caroline Poteria 5 minutos 38 segundos
+Isso só que eu preciso apagar de qualquer jeito. Aquele campo tá? O campo tem que ficar em branco, mas sim, ele salva e salva aqui a informação, porque esse pessoa é a pessoa que está logada.
+ND
+Nelson Diniz
+5 minutos 38 segundos
+5:38
+Nelson Diniz 5 minutos 38 segundos
+Yeah.
+Nelson Diniz 5 minutos 43 segundos
+No, believe here.
+Nelson Diniz 5 minutos 49 segundos
+Mm.
+Caroline Poteria
+5 minutos 50 segundos
+5:50
+Caroline Poteria 5 minutos 50 segundos
+Esse pessoa aqui é o pessoa que tá tudo bem, você pode colocar quem você quiser, mas geralmente o que a gente já tem de regra aqui na própria situação é que tá vendo a troca de regulador principal. Aqui na situação eu tenho esse campo alterar regulador. Quando eu dou um salvar aqui, automaticamente ele salva essa observação.
+Caroline Poteria 6 minutos 7 segundos
+né então dá para usar o mesmo método né e coloca a informação fixa check-in sei lá foi aprovado a informação aí tem que pensar num texto bonito né mas tipo para informar que tipo foi
+Caroline Poteria 6 minutos 26 segundos
+visto e foi dado um ciente né nesse nesse Campo aí apaga o campo beleza mas a informação a observação ficar salva
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+ND
+Nelson Diniz
+4 minutos 15 segundos
+4:15
+Nelson Diniz 4 minutos 15 segundos
+Okay.
+Nelson Diniz 4 minutos 16 segundos
+É, a gente só não vai conseguir bloquear o cara do migué, não é? anão ser que a gente tenha perfil específico.
+Caroline Poteria
+4 minutos 20 segundos
+4:20
+Caroline Poteria 4 minutos 20 segundos
+He's right.
+Caroline Poteria 4 minutos 22 segundos
+exato exato é porque assim o que eu pensei o Miguel que ele poderia dar é alterar a data tipo é três do 11 para ele ganhar tempo ele troca para o dia 5 por exemplo né isso com com o campo bloqueado ele não consegue mas ele vai conseguir apagar pelo ciente mas aí se ele apagar
+ND
+Nelson Diniz
+4 minutos 32 segundos
+4:32
+Nelson Diniz 4 minutos 32 segundos
+Mm.
+Nelson Diniz 4 minutos 35 segundos
+Yeah.
+Caroline Poteria
+4 minutos 39 segundos
+4:39
+Caroline Poteria 4 minutos 39 segundos
+e não vê aí é um problema dele aí ele vai ter que alinhar com o gestor porque ele tem esse controle depois
+ND
+Nelson Diniz
+4 minutos 46 segundos
+4:46
+Nelson Diniz 4 minutos 46 segundos
+Quando ele salva essa informação, ele vincula o usuário que salvou ou não?
+Caroline Poteria
+4 minutos 51 segundos
+4:51
+Caroline Poteria 4 minutos 51 segundos
+E no salvar sinistro, então, aí é o ponto. No salvar sinistro, ele geralmente altera o nome de quem foi a última pessoa que editou aquele sinistro. A gente tem essa informação, é, eu só não sei.
+Caroline Poteria 5 minutos 7 segundos
+Só que assim é interno no nosso banco. Eles não fica visível para eles essa informação de quem alterou. O que a gente pode fazer é o seguinte, sabe o que dá para fazer? Incluir uma observação. A partir do momento que ele der eficiente, ele cria uma observação aqui. O regulador XPTO deu OK.
+ND
+Nelson Diniz
+5 minutos 13 segundos
+5:13
+Nelson Diniz 5 minutos 13 segundos
+Tudo bem.
+Caroline Poteria
+5 minutos 24 segundos
+5:24
+Caroline Poteria 5 minutos 24 segundos
+Na data de comunicação, aí fica um rastreio aqui para eles.
+ND
+Nelson Diniz
+5 minutos 26 segundos
+5:26
+Nelson Diniz 5 minutos 26 segundos
+Então era isso que eu estava pensando, porque em vez dele limpar a caixa.
+Nelson Diniz 5 minutos 31 segundos
+E esperar salvar a hora que clica, ele já cria esse histórico. Quem foi a pessoa que clicou?
+Caroline Poteria
+5 minutos 31 segundos
+5:31
+Caroline Poteria 5 minutos 31 segundos
+Mhm.
+Caroline Poteria 5 minutos 38 segundos
+Isso só que eu preciso apagar de qualquer jeito. Aquele campo tá? O campo tem que ficar em branco, mas sim, ele salva e salva aqui a informação, porque esse pessoa é a pessoa que está logada.
+ND
+Nelson Diniz
+5 minutos 38 segundos
+5:38
+Nelson Diniz 5 minutos 38 segundos
+Yeah.
+Nelson Diniz 5 minutos 43 segundos
+No, believe here.
+Nelson Diniz 5 minutos 49 segundos
+Mm.
+Caroline Poteria
+5 minutos 50 segundos
+5:50
+Caroline Poteria 5 minutos 50 segundos
+Esse pessoa aqui é o pessoa que tá tudo bem, você pode colocar quem você quiser, mas geralmente o que a gente já tem de regra aqui na própria situação é que tá vendo a troca de regulador principal. Aqui na situação eu tenho esse campo alterar regulador. Quando eu dou um salvar aqui, automaticamente ele salva essa observação.
+Caroline Poteria 6 minutos 7 segundos
+né então dá para usar o mesmo método né e coloca a informação fixa check-in sei lá foi aprovado a informação aí tem que pensar num texto bonito né mas tipo para informar que tipo foi
+Caroline Poteria 6 minutos 26 segundos
+visto e foi dado um ciente né nesse nesse Campo aí apaga o campo beleza mas a informação a observação ficar salva
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Yeah, see.
+Caroline Poteria
+6 minutos 36 segundos
+6:36
+Caroline Poteria 6 minutos 36 segundos
+Aí com o botão dá para fazer, eu acho que com o botão eu acho que é a maneira mais fácil.
+ND
+Nelson Diniz
+6 minutos 39 segundos
+6:39
+Nelson Diniz 6 minutos 39 segundos
+Yes.
+Nelson Diniz 6 minutos 41 segundos
+Não é nenhum botãozinho, pode colocar só um linkzinho do lado, um textinho ciente.
+Caroline Poteria
+6 minutos 48 segundos
+6:48
+Caroline Poteria 6 minutos 48 segundos
+Então que eu pensei no botão, porque aí fica mais fácil para o próprio regulador entender que é um ok que ele tem que dar, porque ele está acostumado a trabalhar com o botão. Então a gente deixaria um botãozinho lá verdinho, sei lá, um botãozinho de ciente. O botão vem, salva a observação e sal e apaga a informação da cronologia. Só tem que garantir.
+Caroline Poteria 7 minutos 7 segundos
+que ele vai deixar fazer isso com processo só encerrado tá porque geralmente processos encerrados a gente não pode fazer nenhuma alteração né mas a gente tem uma tela que deixa que essa tela aqui de informações adicionais tudo que tá aqui ele deixa salvar com processo encerrado ele até falou ah leva o campo para cá só que eu falei cara não faz sentido
+Caroline Poteria 7 minutos 27 segundos
+Porque esses Campos, na verdade, tem que sair daqui para ir para lá, só que aí a gente cai nessa questão do que ele pode ou não.
+ND
+Nelson Diniz
+7 minutos 32 segundos
+7:32
+Nelson Diniz 7 minutos 32 segundos
+Tá, mas o que bloqueia hoje é o front-end ou o back-end que bloqueia o back?
+Caroline Poteria
+7 minutos 36 segundos
+7:36
+Caroline Poteria 7 minutos 36 segundos
+o próprio back o próprio back bloqueia mas o que que você pode fazer tá foi o que a gente fez para esse campo aqui hoje se você chamar o OBJ ou BJ sinistro e dá o salvar o update do OBJ sinistro ele cai na regra processo encerrado ele não permite
+Caroline Poteria 7 minutos 54 segundos
+Essa informações adicionais, ele não chama o OBJ sinistro, ele altera direto esses campos aqui dentro da tabela, então ele pula essa validação. Você pode fazer a mesma coisa aqui na cronologia, em vez dele chamar o OBJ cronologia que.
+ND
+Nelson Diniz
+8 minutos 8 segundos
+8:08
+Nelson Diniz 8 minutos 8 segundos
+Okay.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Caroline Poteria
+5 minutos 24 segundos
+5:24
+Caroline Poteria 5 minutos 24 segundos
+Na data de comunicação, aí fica um rastreio aqui para eles.
+ND
+Nelson Diniz
+5 minutos 26 segundos
+5:26
+Nelson Diniz 5 minutos 26 segundos
+Então era isso que eu estava pensando, porque em vez dele limpar a caixa.
+Nelson Diniz 5 minutos 31 segundos
+E esperar salvar a hora que clica, ele já cria esse histórico. Quem foi a pessoa que clicou?
+Caroline Poteria
+5 minutos 31 segundos
+5:31
+Caroline Poteria 5 minutos 31 segundos
+Mhm.
+Caroline Poteria 5 minutos 38 segundos
+Isso só que eu preciso apagar de qualquer jeito. Aquele campo tá? O campo tem que ficar em branco, mas sim, ele salva e salva aqui a informação, porque esse pessoa é a pessoa que está logada.
+ND
+Nelson Diniz
+5 minutos 38 segundos
+5:38
+Nelson Diniz 5 minutos 38 segundos
+Yeah.
+Nelson Diniz 5 minutos 43 segundos
+No, believe here.
+Nelson Diniz 5 minutos 49 segundos
+Mm.
+Caroline Poteria
+5 minutos 50 segundos
+5:50
+Caroline Poteria 5 minutos 50 segundos
+Esse pessoa aqui é o pessoa que tá tudo bem, você pode colocar quem você quiser, mas geralmente o que a gente já tem de regra aqui na própria situação é que tá vendo a troca de regulador principal. Aqui na situação eu tenho esse campo alterar regulador. Quando eu dou um salvar aqui, automaticamente ele salva essa observação.
+Caroline Poteria 6 minutos 7 segundos
+né então dá para usar o mesmo método né e coloca a informação fixa check-in sei lá foi aprovado a informação aí tem que pensar num texto bonito né mas tipo para informar que tipo foi
+Caroline Poteria 6 minutos 26 segundos
+visto e foi dado um ciente né nesse nesse Campo aí apaga o campo beleza mas a informação a observação ficar salva
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Yeah, see.
+Caroline Poteria
+6 minutos 36 segundos
+6:36
+Caroline Poteria 6 minutos 36 segundos
+Aí com o botão dá para fazer, eu acho que com o botão eu acho que é a maneira mais fácil.
+ND
+Nelson Diniz
+6 minutos 39 segundos
+6:39
+Nelson Diniz 6 minutos 39 segundos
+Yes.
+Nelson Diniz 6 minutos 41 segundos
+Não é nenhum botãozinho, pode colocar só um linkzinho do lado, um textinho ciente.
+Caroline Poteria
+6 minutos 48 segundos
+6:48
+Caroline Poteria 6 minutos 48 segundos
+Então que eu pensei no botão, porque aí fica mais fácil para o próprio regulador entender que é um ok que ele tem que dar, porque ele está acostumado a trabalhar com o botão. Então a gente deixaria um botãozinho lá verdinho, sei lá, um botãozinho de ciente. O botão vem, salva a observação e sal e apaga a informação da cronologia. Só tem que garantir.
+Caroline Poteria 7 minutos 7 segundos
+que ele vai deixar fazer isso com processo só encerrado tá porque geralmente processos encerrados a gente não pode fazer nenhuma alteração né mas a gente tem uma tela que deixa que essa tela aqui de informações adicionais tudo que tá aqui ele deixa salvar com processo encerrado ele até falou ah leva o campo para cá só que eu falei cara não faz sentido
+Caroline Poteria 7 minutos 27 segundos
+Porque esses Campos, na verdade, tem que sair daqui para ir para lá, só que aí a gente cai nessa questão do que ele pode ou não.
+ND
+Nelson Diniz
+7 minutos 32 segundos
+7:32
+Nelson Diniz 7 minutos 32 segundos
+Tá, mas o que bloqueia hoje é o front-end ou o back-end que bloqueia o back?
+Caroline Poteria
+7 minutos 36 segundos
+7:36
+Caroline Poteria 7 minutos 36 segundos
+o próprio back o próprio back bloqueia mas o que que você pode fazer tá foi o que a gente fez para esse campo aqui hoje se você chamar o OBJ ou BJ sinistro e dá o salvar o update do OBJ sinistro ele cai na regra processo encerrado ele não permite
+Caroline Poteria 7 minutos 54 segundos
+Essa informações adicionais, ele não chama o OBJ sinistro, ele altera direto esses campos aqui dentro da tabela, então ele pula essa validação. Você pode fazer a mesma coisa aqui na cronologia, em vez dele chamar o OBJ cronologia que.
+ND
+Nelson Diniz
+8 minutos 8 segundos
+8:08
+Nelson Diniz 8 minutos 8 segundos
+Okay.
+Caroline Poteria
+8 minutos 10 segundos
+8:10
+Caroline Poteria 8 minutos 10 segundos
+com certeza tem a validação de sinistro encerrado sim ou não você cria um objeto novo para fazer o update só desse Campo aí ele você não precisa colocar validação de sinistro aberto sim ou não sinistro encerrado né sim ou não
+Caroline Poteria 8 minutos 25 segundos
+obviamente tem que ter validação de sinistro existe aquelas validações básicas Mas você pode pular a parte do sinistro encerrado porque você não precisa porque aquele pode fazer mesmo com sinistro encerrado o que ele não pode é se for cancelado cancelado ele não pode aí eu não tenho certeza se no back
+Caroline Poteria 8 minutos 42 segundos
+que eu não vou conseguir abrir agora como tá fechado e minha máquina tá uma lerdeza então pode ser que se eu fizer isso ele vai travar tudo aqui mas aí você tá uma validada porque é um método meio que padrão né É então se for encerrado ele pode editar se for cancelado não
+Caroline Poteria 8 minutos 58 segundos
+Nenhuma alteração é permitida para processos cancelados.
+ND
+Nelson Diniz
+9 minutos 2 segundos
+9:02
+Nelson Diniz 9 minutos 2 segundos
+Tá aí eu vou fazer assim na questão do cancelado, é, não aparece nenhum botão.
+Caroline Poteria
+9 minutos 9 segundos
+9:09
+Caroline Poteria 9 minutos 9 segundos
+Pode say, pode say.
+ND
+Nelson Diniz
+9 minutos 12 segundos
+9:12
+Nelson Diniz 9 minutos 12 segundos
+Eu acho mais seguro.
+Caroline Poteria
+9 minutos 13 segundos
+9:13
+Caroline Poteria 9 minutos 13 segundos
+pode ser ou se você quiser não tem assim porque senão você vai ter que fazer uma validação no front também se você quiser pode deixar o botão mas o próprio backend barra se não pode alterar sinistro errado porque hoje esse salvar todos os salvar né salvar aqui do dados básicos e tudo ele já faz isso
+Caroline Poteria 9 minutos 29 segundos
+se eu pego um processo cancelado ele não me deixa ele não me deixa editar assim aparece todos os Campos e tudo mas ele não me deixa alterar ele já aparece sozinho essa mensagem de sinistro cancelado
+Caroline Poteria 9 minutos 45 segundos
+Quer ver? Por exemplo, aqui está cancelado. Eu tenho tudo bonitinho, mas se eu der um salvar, não pode cancelar o sinistro cancelado, alterar o sinistro cancelado. Já existe essa regra no back. Você pode só trazer a mesma regra do back, não tem problema.
+ND
+Nelson Diniz
+9 minutos 53 segundos
+9:53
+Nelson Diniz 9 minutos 53 segundos
+Okay.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+ND
+Nelson Diniz
+6 minutos 36 segundos
+6:36
+Nelson Diniz 6 minutos 36 segundos
+Yeah, see.
+Caroline Poteria
+6 minutos 36 segundos
+6:36
+Caroline Poteria 6 minutos 36 segundos
+Aí com o botão dá para fazer, eu acho que com o botão eu acho que é a maneira mais fácil.
+ND
+Nelson Diniz
+6 minutos 39 segundos
+6:39
+Nelson Diniz 6 minutos 39 segundos
+Yes.
+Nelson Diniz 6 minutos 41 segundos
+Não é nenhum botãozinho, pode colocar só um linkzinho do lado, um textinho ciente.
+Caroline Poteria
+6 minutos 48 segundos
+6:48
+Caroline Poteria 6 minutos 48 segundos
+Então que eu pensei no botão, porque aí fica mais fácil para o próprio regulador entender que é um ok que ele tem que dar, porque ele está acostumado a trabalhar com o botão. Então a gente deixaria um botãozinho lá verdinho, sei lá, um botãozinho de ciente. O botão vem, salva a observação e sal e apaga a informação da cronologia. Só tem que garantir.
+Caroline Poteria 7 minutos 7 segundos
+que ele vai deixar fazer isso com processo só encerrado tá porque geralmente processos encerrados a gente não pode fazer nenhuma alteração né mas a gente tem uma tela que deixa que essa tela aqui de informações adicionais tudo que tá aqui ele deixa salvar com processo encerrado ele até falou ah leva o campo para cá só que eu falei cara não faz sentido
+Caroline Poteria 7 minutos 27 segundos
+Porque esses Campos, na verdade, tem que sair daqui para ir para lá, só que aí a gente cai nessa questão do que ele pode ou não.
+ND
+Nelson Diniz
+7 minutos 32 segundos
+7:32
+Nelson Diniz 7 minutos 32 segundos
+Tá, mas o que bloqueia hoje é o front-end ou o back-end que bloqueia o back?
+Caroline Poteria
+7 minutos 36 segundos
+7:36
+Caroline Poteria 7 minutos 36 segundos
+o próprio back o próprio back bloqueia mas o que que você pode fazer tá foi o que a gente fez para esse campo aqui hoje se você chamar o OBJ ou BJ sinistro e dá o salvar o update do OBJ sinistro ele cai na regra processo encerrado ele não permite
+Caroline Poteria 7 minutos 54 segundos
+Essa informações adicionais, ele não chama o OBJ sinistro, ele altera direto esses campos aqui dentro da tabela, então ele pula essa validação. Você pode fazer a mesma coisa aqui na cronologia, em vez dele chamar o OBJ cronologia que.
+ND
+Nelson Diniz
+8 minutos 8 segundos
+8:08
+Nelson Diniz 8 minutos 8 segundos
+Okay.
+Caroline Poteria
+8 minutos 10 segundos
+8:10
+Caroline Poteria 8 minutos 10 segundos
+com certeza tem a validação de sinistro encerrado sim ou não você cria um objeto novo para fazer o update só desse Campo aí ele você não precisa colocar validação de sinistro aberto sim ou não sinistro encerrado né sim ou não
+Caroline Poteria 8 minutos 25 segundos
+obviamente tem que ter validação de sinistro existe aquelas validações básicas Mas você pode pular a parte do sinistro encerrado porque você não precisa porque aquele pode fazer mesmo com sinistro encerrado o que ele não pode é se for cancelado cancelado ele não pode aí eu não tenho certeza se no back
+Caroline Poteria 8 minutos 42 segundos
+que eu não vou conseguir abrir agora como tá fechado e minha máquina tá uma lerdeza então pode ser que se eu fizer isso ele vai travar tudo aqui mas aí você tá uma validada porque é um método meio que padrão né É então se for encerrado ele pode editar se for cancelado não
+Caroline Poteria 8 minutos 58 segundos
+Nenhuma alteração é permitida para processos cancelados.
+ND
+Nelson Diniz
+9 minutos 2 segundos
+9:02
+Nelson Diniz 9 minutos 2 segundos
+Tá aí eu vou fazer assim na questão do cancelado, é, não aparece nenhum botão.
+Caroline Poteria
+9 minutos 9 segundos
+9:09
+Caroline Poteria 9 minutos 9 segundos
+Pode say, pode say.
+ND
+Nelson Diniz
+9 minutos 12 segundos
+9:12
+Nelson Diniz 9 minutos 12 segundos
+Eu acho mais seguro.
+Caroline Poteria
+9 minutos 13 segundos
+9:13
+Caroline Poteria 9 minutos 13 segundos
+pode ser ou se você quiser não tem assim porque senão você vai ter que fazer uma validação no front também se você quiser pode deixar o botão mas o próprio backend barra se não pode alterar sinistro errado porque hoje esse salvar todos os salvar né salvar aqui do dados básicos e tudo ele já faz isso
+Caroline Poteria 9 minutos 29 segundos
+se eu pego um processo cancelado ele não me deixa ele não me deixa editar assim aparece todos os Campos e tudo mas ele não me deixa alterar ele já aparece sozinho essa mensagem de sinistro cancelado
+Caroline Poteria 9 minutos 45 segundos
+Quer ver? Por exemplo, aqui está cancelado. Eu tenho tudo bonitinho, mas se eu der um salvar, não pode cancelar o sinistro cancelado, alterar o sinistro cancelado. Já existe essa regra no back. Você pode só trazer a mesma regra do back, não tem problema.
+ND
+Nelson Diniz
+9 minutos 53 segundos
+9:53
+Nelson Diniz 9 minutos 53 segundos
+Okay.
+Nelson Diniz 9 minutos 56 segundos
+You.
+Nelson Diniz 10 minutos
+Tudo bem, eu te.
+Caroline Poteria
+10 minutos 2 segundos
+10:02
+Caroline Poteria 10 minutos 2 segundos
+no front também porque a gente tem na tabela de situação a gente tem um boleano para identificar se aquela situação é de cancelado sim ou não a gente não valida pelo nome né então a gente tem isso só que aí você teria que trazer para o front essa validação também então acho que daria mais trabalho
+ND
+Nelson Diniz
+10 minutos 5 segundos
+10:05
+Nelson Diniz 10 minutos 5 segundos
+Thank you.
+Caroline Poteria
+10 minutos 20 segundos
+10:20
+Caroline Poteria 10 minutos 20 segundos
+Pode deixar o botão lá e o próprio sistema bloqueia na tela, no back.
+ND
+Nelson Diniz
+10 minutos 21 segundos
+10:21
+Nelson Diniz 10 minutos 21 segundos
+Mhm.
+Nelson Diniz 10 minutos 26 segundos
+Está e eu vou ter um e a hora que ele clicar no cliente, eu vou ter que abrir um formulário de confirmando só para não correr o risco dele clicar sem querer enquanto rola a tela.
+Caroline Poteria
+10 minutos 27 segundos
+10:27
+Caroline Poteria 10 minutos 27 segundos
+Que é uma validação que você vai ter que fazer.
+Caroline Poteria 10 minutos 37 segundos
+Pode say, pode say.
+ND
+Nelson Diniz
+10 minutos 39 segundos
+10:39
+Nelson Diniz 10 minutos 39 segundos
+aparecer um pop-up desse daí você confirma
+Caroline Poteria
+10 minutos 44 segundos
+10:44
+Caroline Poteria 10 minutos 44 segundos
+Isso é melhor, pode ser, pode ser sim, porque senão ele pode clicar sem querer, né?
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Caroline Poteria
+8 minutos 10 segundos
+8:10
+Caroline Poteria 8 minutos 10 segundos
+com certeza tem a validação de sinistro encerrado sim ou não você cria um objeto novo para fazer o update só desse Campo aí ele você não precisa colocar validação de sinistro aberto sim ou não sinistro encerrado né sim ou não
+Caroline Poteria 8 minutos 25 segundos
+obviamente tem que ter validação de sinistro existe aquelas validações básicas Mas você pode pular a parte do sinistro encerrado porque você não precisa porque aquele pode fazer mesmo com sinistro encerrado o que ele não pode é se for cancelado cancelado ele não pode aí eu não tenho certeza se no back
+Caroline Poteria 8 minutos 42 segundos
+que eu não vou conseguir abrir agora como tá fechado e minha máquina tá uma lerdeza então pode ser que se eu fizer isso ele vai travar tudo aqui mas aí você tá uma validada porque é um método meio que padrão né É então se for encerrado ele pode editar se for cancelado não
+Caroline Poteria 8 minutos 58 segundos
+Nenhuma alteração é permitida para processos cancelados.
+ND
+Nelson Diniz
+9 minutos 2 segundos
+9:02
+Nelson Diniz 9 minutos 2 segundos
+Tá aí eu vou fazer assim na questão do cancelado, é, não aparece nenhum botão.
+Caroline Poteria
+9 minutos 9 segundos
+9:09
+Caroline Poteria 9 minutos 9 segundos
+Pode say, pode say.
+ND
+Nelson Diniz
+9 minutos 12 segundos
+9:12
+Nelson Diniz 9 minutos 12 segundos
+Eu acho mais seguro.
+Caroline Poteria
+9 minutos 13 segundos
+9:13
+Caroline Poteria 9 minutos 13 segundos
+pode ser ou se você quiser não tem assim porque senão você vai ter que fazer uma validação no front também se você quiser pode deixar o botão mas o próprio backend barra se não pode alterar sinistro errado porque hoje esse salvar todos os salvar né salvar aqui do dados básicos e tudo ele já faz isso
+Caroline Poteria 9 minutos 29 segundos
+se eu pego um processo cancelado ele não me deixa ele não me deixa editar assim aparece todos os Campos e tudo mas ele não me deixa alterar ele já aparece sozinho essa mensagem de sinistro cancelado
+Caroline Poteria 9 minutos 45 segundos
+Quer ver? Por exemplo, aqui está cancelado. Eu tenho tudo bonitinho, mas se eu der um salvar, não pode cancelar o sinistro cancelado, alterar o sinistro cancelado. Já existe essa regra no back. Você pode só trazer a mesma regra do back, não tem problema.
+ND
+Nelson Diniz
+9 minutos 53 segundos
+9:53
+Nelson Diniz 9 minutos 53 segundos
+Okay.
+Nelson Diniz 9 minutos 56 segundos
+You.
+Nelson Diniz 10 minutos
+Tudo bem, eu te.
+Caroline Poteria
+10 minutos 2 segundos
+10:02
+Caroline Poteria 10 minutos 2 segundos
+no front também porque a gente tem na tabela de situação a gente tem um boleano para identificar se aquela situação é de cancelado sim ou não a gente não valida pelo nome né então a gente tem isso só que aí você teria que trazer para o front essa validação também então acho que daria mais trabalho
+ND
+Nelson Diniz
+10 minutos 5 segundos
+10:05
+Nelson Diniz 10 minutos 5 segundos
+Thank you.
+Caroline Poteria
+10 minutos 20 segundos
+10:20
+Caroline Poteria 10 minutos 20 segundos
+Pode deixar o botão lá e o próprio sistema bloqueia na tela, no back.
+ND
+Nelson Diniz
+10 minutos 21 segundos
+10:21
+Nelson Diniz 10 minutos 21 segundos
+Mhm.
+Nelson Diniz 10 minutos 26 segundos
+Está e eu vou ter um e a hora que ele clicar no cliente, eu vou ter que abrir um formulário de confirmando só para não correr o risco dele clicar sem querer enquanto rola a tela.
+Caroline Poteria
+10 minutos 27 segundos
+10:27
+Caroline Poteria 10 minutos 27 segundos
+Que é uma validação que você vai ter que fazer.
+Caroline Poteria 10 minutos 37 segundos
+Pode say, pode say.
+ND
+Nelson Diniz
+10 minutos 39 segundos
+10:39
+Nelson Diniz 10 minutos 39 segundos
+aparecer um pop-up desse daí você confirma
+Caroline Poteria
+10 minutos 44 segundos
+10:44
+Caroline Poteria 10 minutos 44 segundos
+Isso é melhor, pode ser, pode ser sim, porque senão ele pode clicar sem querer, né?
+ND
+Nelson Diniz
+10 minutos 47 segundos
+10:47
+Nelson Diniz 10 minutos 47 segundos
+Yeah.
+Nelson Diniz 10 minutos 50 segundos
+É.
+Caroline Poteria
+10 minutos 51 segundos
+10:51
+Caroline Poteria 10 minutos 51 segundos
+Uhum, tá bom, pode ser.
+Caroline Poteria 10 minutos 55 segundos
+aí por ele deve dois a princípio é só isso pelo menos assim eles continuaram testando lá o dia que eles mandaram mais mais informações eu testei aí eu mandei até para eles a validar os e-mails né aparentemente tá tudo certinho
+ND
+Nelson Diniz
+11 minutos 11 segundos
+11:11
+Nelson Diniz 11 minutos 11 segundos
+Beleza.
+Caroline Poteria
+11 minutos 11 segundos
+11:11
+Caroline Poteria 11 minutos 11 segundos
+Aí fazendo esse ajuste, eles vão testar isso e eu acho que já vai estar liberado pra gente subir para a produção.
+ND
+Nelson Diniz
+11 minutos 17 segundos
+11:17
+Nelson Diniz 11 minutos 17 segundos
+Ah legal a PR que já aprovou né?
+Caroline Poteria
+11 minutos 20 segundos
+11:20
+Caroline Poteria 11 minutos 20 segundos
+já aprovei já subi já tá no Stage já eu subi na sexta eu subi eu aprovei na quinta subi na sexta de manhã à tarde eu testei com eles acho que na hora do almoço que eu testei com ele já testei já entro já em cima da PR nova então eles já estão validando eu acho que aquele erro tava dando do arquivo
+ND
+Nelson Diniz
+11 minutos 23 segundos
+11:23
+Nelson Diniz 11 minutos 23 segundos
+And I will.
+Caroline Poteria
+11 minutos 39 segundos
+11:39
+Caroline Poteria 11 minutos 39 segundos
+De já escrito, porque tinha 2 instâncias rodando do mesmo microsserviço.
+ND
+Nelson Diniz
+11 minutos 45 segundos
+11:45
+Nelson Diniz 11 minutos 45 segundos
+Então é, eu estava com essa suspeita também, mas eu não consegui meio que explicar. Olha o tempo.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Nelson Diniz 9 minutos 56 segundos
+You.
+Nelson Diniz 10 minutos
+Tudo bem, eu te.
+Caroline Poteria
+10 minutos 2 segundos
+10:02
+Caroline Poteria 10 minutos 2 segundos
+no front também porque a gente tem na tabela de situação a gente tem um boleano para identificar se aquela situação é de cancelado sim ou não a gente não valida pelo nome né então a gente tem isso só que aí você teria que trazer para o front essa validação também então acho que daria mais trabalho
+ND
+Nelson Diniz
+10 minutos 5 segundos
+10:05
+Nelson Diniz 10 minutos 5 segundos
+Thank you.
+Caroline Poteria
+10 minutos 20 segundos
+10:20
+Caroline Poteria 10 minutos 20 segundos
+Pode deixar o botão lá e o próprio sistema bloqueia na tela, no back.
+ND
+Nelson Diniz
+10 minutos 21 segundos
+10:21
+Nelson Diniz 10 minutos 21 segundos
+Mhm.
+Nelson Diniz 10 minutos 26 segundos
+Está e eu vou ter um e a hora que ele clicar no cliente, eu vou ter que abrir um formulário de confirmando só para não correr o risco dele clicar sem querer enquanto rola a tela.
+Caroline Poteria
+10 minutos 27 segundos
+10:27
+Caroline Poteria 10 minutos 27 segundos
+Que é uma validação que você vai ter que fazer.
+Caroline Poteria 10 minutos 37 segundos
+Pode say, pode say.
+ND
+Nelson Diniz
+10 minutos 39 segundos
+10:39
+Nelson Diniz 10 minutos 39 segundos
+aparecer um pop-up desse daí você confirma
+Caroline Poteria
+10 minutos 44 segundos
+10:44
+Caroline Poteria 10 minutos 44 segundos
+Isso é melhor, pode ser, pode ser sim, porque senão ele pode clicar sem querer, né?
+ND
+Nelson Diniz
+10 minutos 47 segundos
+10:47
+Nelson Diniz 10 minutos 47 segundos
+Yeah.
+Nelson Diniz 10 minutos 50 segundos
+É.
+Caroline Poteria
+10 minutos 51 segundos
+10:51
+Caroline Poteria 10 minutos 51 segundos
+Uhum, tá bom, pode ser.
+Caroline Poteria 10 minutos 55 segundos
+aí por ele deve dois a princípio é só isso pelo menos assim eles continuaram testando lá o dia que eles mandaram mais mais informações eu testei aí eu mandei até para eles a validar os e-mails né aparentemente tá tudo certinho
+ND
+Nelson Diniz
+11 minutos 11 segundos
+11:11
+Nelson Diniz 11 minutos 11 segundos
+Beleza.
+Caroline Poteria
+11 minutos 11 segundos
+11:11
+Caroline Poteria 11 minutos 11 segundos
+Aí fazendo esse ajuste, eles vão testar isso e eu acho que já vai estar liberado pra gente subir para a produção.
+ND
+Nelson Diniz
+11 minutos 17 segundos
+11:17
+Nelson Diniz 11 minutos 17 segundos
+Ah legal a PR que já aprovou né?
+Caroline Poteria
+11 minutos 20 segundos
+11:20
+Caroline Poteria 11 minutos 20 segundos
+já aprovei já subi já tá no Stage já eu subi na sexta eu subi eu aprovei na quinta subi na sexta de manhã à tarde eu testei com eles acho que na hora do almoço que eu testei com ele já testei já entro já em cima da PR nova então eles já estão validando eu acho que aquele erro tava dando do arquivo
+ND
+Nelson Diniz
+11 minutos 23 segundos
+11:23
+Nelson Diniz 11 minutos 23 segundos
+And I will.
+Caroline Poteria
+11 minutos 39 segundos
+11:39
+Caroline Poteria 11 minutos 39 segundos
+De já escrito, porque tinha 2 instâncias rodando do mesmo microsserviço.
+ND
+Nelson Diniz
+11 minutos 45 segundos
+11:45
+Nelson Diniz 11 minutos 45 segundos
+Então é, eu estava com essa suspeita também, mas eu não consegui meio que explicar. Olha o tempo.
+Caroline Poteria
+11 minutos 47 segundos
+11:47
+Caroline Poteria 11 minutos 47 segundos
+Eu acho que foi isso, foi.
+Caroline Poteria 11 minutos 52 segundos
+não e os meninos acho que eles não estavam com acesso só quem tava com acesso era o William não sei o que que aconteceu porque a gente aquele primeiro que a gente criou né que tava com o nome errado só que eu também não conseguia pagar mas por algum motivo deixaram os dois rodando tanto de o Staging como o antigo com o nome errado mas o mesmo lugar
+ND
+Nelson Diniz
+11 minutos 56 segundos
+11:56
+Nelson Diniz 11 minutos 56 segundos
+Yeah.
+Caroline Poteria
+12 minutos 9 segundos
+12:09
+Caroline Poteria 12 minutos 9 segundos
+Então era isso, mas aí eu desativei ele lá e deixei um só, mas de qualquer forma você mandou também a PR que desabilitava o arquivo, então está tudo certo.
+ND
+Nelson Diniz
+12 minutos 10 segundos
+12:10
+Nelson Diniz 12 minutos 10 segundos
+Mm.
+Nelson Diniz 12 minutos 18 segundos
+É porque o que esse arquivo fazia? Ele pegava o último e-mail que ele leu e marcava que era para saber que era para ler a partir daquele e-mail. Mas eu lembrei que você falou que ninguém acessa a caixa.
+Caroline Poteria
+12 minutos 28 segundos
+12:28
+Caroline Poteria 12 minutos 28 segundos
+Mhm.
+Caroline Poteria 12 minutos 31 segundos
+isso ninguém vai acessar eu já avisei eles que eles não vão ter esse acesso
+ND
+Nelson Diniz
+12 minutos 35 segundos
+12:35
+Nelson Diniz 12 minutos 35 segundos
+Então aí eu alterei ele para trabalhar em cima dos meios não lidos.
+Caroline Poteria
+12 minutos 39 segundos
+12:39
+Caroline Poteria 12 minutos 39 segundos
+Mhm.
+ND
+Nelson Diniz
+12 minutos 40 segundos
+12:40
+Nelson Diniz 12 minutos 40 segundos
+Então, ao invés dele ficar marcando o checkpoint do que ele leu, ele vai lá e pega o que está não lido.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+ND
+Nelson Diniz
+10 minutos 47 segundos
+10:47
+Nelson Diniz 10 minutos 47 segundos
+Yeah.
+Nelson Diniz 10 minutos 50 segundos
+É.
+Caroline Poteria
+10 minutos 51 segundos
+10:51
+Caroline Poteria 10 minutos 51 segundos
+Uhum, tá bom, pode ser.
+Caroline Poteria 10 minutos 55 segundos
+aí por ele deve dois a princípio é só isso pelo menos assim eles continuaram testando lá o dia que eles mandaram mais mais informações eu testei aí eu mandei até para eles a validar os e-mails né aparentemente tá tudo certinho
+ND
+Nelson Diniz
+11 minutos 11 segundos
+11:11
+Nelson Diniz 11 minutos 11 segundos
+Beleza.
+Caroline Poteria
+11 minutos 11 segundos
+11:11
+Caroline Poteria 11 minutos 11 segundos
+Aí fazendo esse ajuste, eles vão testar isso e eu acho que já vai estar liberado pra gente subir para a produção.
+ND
+Nelson Diniz
+11 minutos 17 segundos
+11:17
+Nelson Diniz 11 minutos 17 segundos
+Ah legal a PR que já aprovou né?
+Caroline Poteria
+11 minutos 20 segundos
+11:20
+Caroline Poteria 11 minutos 20 segundos
+já aprovei já subi já tá no Stage já eu subi na sexta eu subi eu aprovei na quinta subi na sexta de manhã à tarde eu testei com eles acho que na hora do almoço que eu testei com ele já testei já entro já em cima da PR nova então eles já estão validando eu acho que aquele erro tava dando do arquivo
+ND
+Nelson Diniz
+11 minutos 23 segundos
+11:23
+Nelson Diniz 11 minutos 23 segundos
+And I will.
+Caroline Poteria
+11 minutos 39 segundos
+11:39
+Caroline Poteria 11 minutos 39 segundos
+De já escrito, porque tinha 2 instâncias rodando do mesmo microsserviço.
+ND
+Nelson Diniz
+11 minutos 45 segundos
+11:45
+Nelson Diniz 11 minutos 45 segundos
+Então é, eu estava com essa suspeita também, mas eu não consegui meio que explicar. Olha o tempo.
+Caroline Poteria
+11 minutos 47 segundos
+11:47
+Caroline Poteria 11 minutos 47 segundos
+Eu acho que foi isso, foi.
+Caroline Poteria 11 minutos 52 segundos
+não e os meninos acho que eles não estavam com acesso só quem tava com acesso era o William não sei o que que aconteceu porque a gente aquele primeiro que a gente criou né que tava com o nome errado só que eu também não conseguia pagar mas por algum motivo deixaram os dois rodando tanto de o Staging como o antigo com o nome errado mas o mesmo lugar
+ND
+Nelson Diniz
+11 minutos 56 segundos
+11:56
+Nelson Diniz 11 minutos 56 segundos
+Yeah.
+Caroline Poteria
+12 minutos 9 segundos
+12:09
+Caroline Poteria 12 minutos 9 segundos
+Então era isso, mas aí eu desativei ele lá e deixei um só, mas de qualquer forma você mandou também a PR que desabilitava o arquivo, então está tudo certo.
+ND
+Nelson Diniz
+12 minutos 10 segundos
+12:10
+Nelson Diniz 12 minutos 10 segundos
+Mm.
+Nelson Diniz 12 minutos 18 segundos
+É porque o que esse arquivo fazia? Ele pegava o último e-mail que ele leu e marcava que era para saber que era para ler a partir daquele e-mail. Mas eu lembrei que você falou que ninguém acessa a caixa.
+Caroline Poteria
+12 minutos 28 segundos
+12:28
+Caroline Poteria 12 minutos 28 segundos
+Mhm.
+Caroline Poteria 12 minutos 31 segundos
+isso ninguém vai acessar eu já avisei eles que eles não vão ter esse acesso
+ND
+Nelson Diniz
+12 minutos 35 segundos
+12:35
+Nelson Diniz 12 minutos 35 segundos
+Então aí eu alterei ele para trabalhar em cima dos meios não lidos.
+Caroline Poteria
+12 minutos 39 segundos
+12:39
+Caroline Poteria 12 minutos 39 segundos
+Mhm.
+ND
+Nelson Diniz
+12 minutos 40 segundos
+12:40
+Nelson Diniz 12 minutos 40 segundos
+Então, ao invés dele ficar marcando o checkpoint do que ele leu, ele vai lá e pega o que está não lido.
+Caroline Poteria
+12 minutos 41 segundos
+12:41
+Caroline Poteria 12 minutos 41 segundos
+And.
+Caroline Poteria 12 minutos 46 segundos
+Mm-hmm.
+ND
+Nelson Diniz
+12 minutos 48 segundos
+12:48
+Nelson Diniz 12 minutos 48 segundos
+Aí não precisa do arquivo.
+Caroline Poteria
+12 minutos 48 segundos
+12:48
+Caroline Poteria 12 minutos 48 segundos
+No, perfect.
+Caroline Poteria 12 minutos 50 segundos
+É tanto que eu falei para eles, vocês não vão ter acesso. Por quê? Porque a caixa valida os e-mails não lidos. Então, se vocês entrarem e clicarem, vocês vão perder. O sistema não vai funcionar. Aí eles não, não precisa a gente ter acesso, porque realmente se não vai cair no mesmo problema que a gente tem hoje.
+ND
+Nelson Diniz
+13 minutos 2 segundos
+13:02
+Nelson Diniz 13 minutos 2 segundos
+At.
+Caroline Poteria
+13 minutos 6 segundos
+13:06
+Caroline Poteria 13 minutos 6 segundos
+são sei lá 20 17 mil e-mails que caem por dia e ou só que hoje eles fazem manualmente esse trabalho se eu dou acesso para eles eles não continua fazendo porque eu sei como que é a gente sabe como esse povo é então eu falei não deixa que
+ND
+Nelson Diniz
+13 minutos 17 segundos
+13:17
+Nelson Diniz 13 minutos 17 segundos
+Perfect.
+Caroline Poteria
+13 minutos 21 segundos
+13:21
+Caroline Poteria 13 minutos 21 segundos
+A gente tira esse acesso de vocês e está tudo certo.
+Caroline Poteria 13 minutos 28 segundos
+Então foi isso. Mas assim, o único ajuste que vai precisar é esse. Aí quando você quiser, você me avisa que eu já subo lá no teste, aviso eles para eles validarem e aí a gente já programa subir para a produção.
+ND
+Nelson Diniz
+13 minutos 29 segundos
+13:29
+Nelson Diniz 13 minutos 29 segundos
+Okay.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Caroline Poteria
+11 minutos 47 segundos
+11:47
+Caroline Poteria 11 minutos 47 segundos
+Eu acho que foi isso, foi.
+Caroline Poteria 11 minutos 52 segundos
+não e os meninos acho que eles não estavam com acesso só quem tava com acesso era o William não sei o que que aconteceu porque a gente aquele primeiro que a gente criou né que tava com o nome errado só que eu também não conseguia pagar mas por algum motivo deixaram os dois rodando tanto de o Staging como o antigo com o nome errado mas o mesmo lugar
+ND
+Nelson Diniz
+11 minutos 56 segundos
+11:56
+Nelson Diniz 11 minutos 56 segundos
+Yeah.
+Caroline Poteria
+12 minutos 9 segundos
+12:09
+Caroline Poteria 12 minutos 9 segundos
+Então era isso, mas aí eu desativei ele lá e deixei um só, mas de qualquer forma você mandou também a PR que desabilitava o arquivo, então está tudo certo.
+ND
+Nelson Diniz
+12 minutos 10 segundos
+12:10
+Nelson Diniz 12 minutos 10 segundos
+Mm.
+Nelson Diniz 12 minutos 18 segundos
+É porque o que esse arquivo fazia? Ele pegava o último e-mail que ele leu e marcava que era para saber que era para ler a partir daquele e-mail. Mas eu lembrei que você falou que ninguém acessa a caixa.
+Caroline Poteria
+12 minutos 28 segundos
+12:28
+Caroline Poteria 12 minutos 28 segundos
+Mhm.
+Caroline Poteria 12 minutos 31 segundos
+isso ninguém vai acessar eu já avisei eles que eles não vão ter esse acesso
+ND
+Nelson Diniz
+12 minutos 35 segundos
+12:35
+Nelson Diniz 12 minutos 35 segundos
+Então aí eu alterei ele para trabalhar em cima dos meios não lidos.
+Caroline Poteria
+12 minutos 39 segundos
+12:39
+Caroline Poteria 12 minutos 39 segundos
+Mhm.
+ND
+Nelson Diniz
+12 minutos 40 segundos
+12:40
+Nelson Diniz 12 minutos 40 segundos
+Então, ao invés dele ficar marcando o checkpoint do que ele leu, ele vai lá e pega o que está não lido.
+Caroline Poteria
+12 minutos 41 segundos
+12:41
+Caroline Poteria 12 minutos 41 segundos
+And.
+Caroline Poteria 12 minutos 46 segundos
+Mm-hmm.
+ND
+Nelson Diniz
+12 minutos 48 segundos
+12:48
+Nelson Diniz 12 minutos 48 segundos
+Aí não precisa do arquivo.
+Caroline Poteria
+12 minutos 48 segundos
+12:48
+Caroline Poteria 12 minutos 48 segundos
+No, perfect.
+Caroline Poteria 12 minutos 50 segundos
+É tanto que eu falei para eles, vocês não vão ter acesso. Por quê? Porque a caixa valida os e-mails não lidos. Então, se vocês entrarem e clicarem, vocês vão perder. O sistema não vai funcionar. Aí eles não, não precisa a gente ter acesso, porque realmente se não vai cair no mesmo problema que a gente tem hoje.
+ND
+Nelson Diniz
+13 minutos 2 segundos
+13:02
+Nelson Diniz 13 minutos 2 segundos
+At.
+Caroline Poteria
+13 minutos 6 segundos
+13:06
+Caroline Poteria 13 minutos 6 segundos
+são sei lá 20 17 mil e-mails que caem por dia e ou só que hoje eles fazem manualmente esse trabalho se eu dou acesso para eles eles não continua fazendo porque eu sei como que é a gente sabe como esse povo é então eu falei não deixa que
+ND
+Nelson Diniz
+13 minutos 17 segundos
+13:17
+Nelson Diniz 13 minutos 17 segundos
+Perfect.
+Caroline Poteria
+13 minutos 21 segundos
+13:21
+Caroline Poteria 13 minutos 21 segundos
+A gente tira esse acesso de vocês e está tudo certo.
+Caroline Poteria 13 minutos 28 segundos
+Então foi isso. Mas assim, o único ajuste que vai precisar é esse. Aí quando você quiser, você me avisa que eu já subo lá no teste, aviso eles para eles validarem e aí a gente já programa subir para a produção.
+ND
+Nelson Diniz
+13 minutos 29 segundos
+13:29
+Nelson Diniz 13 minutos 29 segundos
+Okay.
+Nelson Diniz 13 minutos 32 segundos
+Okay.
+Nelson Diniz 13 minutos 42 segundos
+Beleza, hoje eu consigo fazer um ajuste.
+Caroline Poteria
+13 minutos 43 segundos
+13:43
+Caroline Poteria 13 minutos 43 segundos
+Aí talvez no dia que eu for subir para a produção, como é o micro serviço, acho que eu posso subir durante o dia. Aí eu acho que eu vou só precisar de você para a gente, caso tenha alguma questão, né? Aí você tá de apoio para minha humilde pessoa.
+Caroline Poteria 13 minutos 58 segundos
+mas aí eu subo durante o dia a gente organiza certinho a parte do Beck eu subo de noite aí eu já aviso eles que está em produção que o que eu acordei com eles a gente vai subir eu subo para vocês mas a gente vai subindo vai aos poucos sabe notificando o pessoal aos poucos para não correr risco de
+ND
+Nelson Diniz
+14 minutos 7 segundos
+14:07
+Nelson Diniz 14 minutos 7 segundos
+Okay.
+Caroline Poteria
+14 minutos 15 segundos
+14:15
+Caroline Poteria 14 minutos 15 segundos
+De para poder ir testando, sentindo como vai ser a aderência em produção, porque no teste é uma coisa, o pessoal está com uma dificuldade.
+ND
+Nelson Diniz
+14 minutos 20 segundos
+14:20
+Nelson Diniz 14 minutos 20 segundos
+É porque se der, se der alguma coisa ruim, é melhor que dê ruim, não é meio do que 1000, não é?
+Caroline Poteria
+14 minutos 26 segundos
+14:26
+Caroline Poteria 14 minutos 26 segundos
+exatamente e assim eles já estão com muita dificuldade para porque toda vez que eu falo olha tá no ambiente de staging esse ambiente cuidado mostra a URL falo cuidado mas assim vocês podem fazer o que quiser eu falei aí deu 5 minutos a menina aí agora eu posso apagar os testes que eu fiz para não confundir os reguladores eu falei então como eu avisei
+Caroline Poteria 14 minutos 46 segundos
+esse daqui é um ambiente de teste pode fazer o que você quiser mas né é o usuário não tem muito o que fazer né É difícil entrar na cabeça então não vou julgá-los né então é isso mas foi o que eu falei a gente sobe
+ND
+Nelson Diniz
+14 minutos 53 segundos
+14:53
+Nelson Diniz 14 minutos 53 segundos
+You can learn more.
+Caroline Poteria
+15 minutos 3 segundos
+15:03
+Caroline Poteria 15 minutos 3 segundos
+Mas vai notificando o pessoal aos poucos.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Caroline Poteria
+12 minutos 41 segundos
+12:41
+Caroline Poteria 12 minutos 41 segundos
+And.
+Caroline Poteria 12 minutos 46 segundos
+Mm-hmm.
+ND
+Nelson Diniz
+12 minutos 48 segundos
+12:48
+Nelson Diniz 12 minutos 48 segundos
+Aí não precisa do arquivo.
+Caroline Poteria
+12 minutos 48 segundos
+12:48
+Caroline Poteria 12 minutos 48 segundos
+No, perfect.
+Caroline Poteria 12 minutos 50 segundos
+É tanto que eu falei para eles, vocês não vão ter acesso. Por quê? Porque a caixa valida os e-mails não lidos. Então, se vocês entrarem e clicarem, vocês vão perder. O sistema não vai funcionar. Aí eles não, não precisa a gente ter acesso, porque realmente se não vai cair no mesmo problema que a gente tem hoje.
+ND
+Nelson Diniz
+13 minutos 2 segundos
+13:02
+Nelson Diniz 13 minutos 2 segundos
+At.
+Caroline Poteria
+13 minutos 6 segundos
+13:06
+Caroline Poteria 13 minutos 6 segundos
+são sei lá 20 17 mil e-mails que caem por dia e ou só que hoje eles fazem manualmente esse trabalho se eu dou acesso para eles eles não continua fazendo porque eu sei como que é a gente sabe como esse povo é então eu falei não deixa que
+ND
+Nelson Diniz
+13 minutos 17 segundos
+13:17
+Nelson Diniz 13 minutos 17 segundos
+Perfect.
+Caroline Poteria
+13 minutos 21 segundos
+13:21
+Caroline Poteria 13 minutos 21 segundos
+A gente tira esse acesso de vocês e está tudo certo.
+Caroline Poteria 13 minutos 28 segundos
+Então foi isso. Mas assim, o único ajuste que vai precisar é esse. Aí quando você quiser, você me avisa que eu já subo lá no teste, aviso eles para eles validarem e aí a gente já programa subir para a produção.
+ND
+Nelson Diniz
+13 minutos 29 segundos
+13:29
+Nelson Diniz 13 minutos 29 segundos
+Okay.
+Nelson Diniz 13 minutos 32 segundos
+Okay.
+Nelson Diniz 13 minutos 42 segundos
+Beleza, hoje eu consigo fazer um ajuste.
+Caroline Poteria
+13 minutos 43 segundos
+13:43
+Caroline Poteria 13 minutos 43 segundos
+Aí talvez no dia que eu for subir para a produção, como é o micro serviço, acho que eu posso subir durante o dia. Aí eu acho que eu vou só precisar de você para a gente, caso tenha alguma questão, né? Aí você tá de apoio para minha humilde pessoa.
+Caroline Poteria 13 minutos 58 segundos
+mas aí eu subo durante o dia a gente organiza certinho a parte do Beck eu subo de noite aí eu já aviso eles que está em produção que o que eu acordei com eles a gente vai subir eu subo para vocês mas a gente vai subindo vai aos poucos sabe notificando o pessoal aos poucos para não correr risco de
+ND
+Nelson Diniz
+14 minutos 7 segundos
+14:07
+Nelson Diniz 14 minutos 7 segundos
+Okay.
+Caroline Poteria
+14 minutos 15 segundos
+14:15
+Caroline Poteria 14 minutos 15 segundos
+De para poder ir testando, sentindo como vai ser a aderência em produção, porque no teste é uma coisa, o pessoal está com uma dificuldade.
+ND
+Nelson Diniz
+14 minutos 20 segundos
+14:20
+Nelson Diniz 14 minutos 20 segundos
+É porque se der, se der alguma coisa ruim, é melhor que dê ruim, não é meio do que 1000, não é?
+Caroline Poteria
+14 minutos 26 segundos
+14:26
+Caroline Poteria 14 minutos 26 segundos
+exatamente e assim eles já estão com muita dificuldade para porque toda vez que eu falo olha tá no ambiente de staging esse ambiente cuidado mostra a URL falo cuidado mas assim vocês podem fazer o que quiser eu falei aí deu 5 minutos a menina aí agora eu posso apagar os testes que eu fiz para não confundir os reguladores eu falei então como eu avisei
+Caroline Poteria 14 minutos 46 segundos
+esse daqui é um ambiente de teste pode fazer o que você quiser mas né é o usuário não tem muito o que fazer né É difícil entrar na cabeça então não vou julgá-los né então é isso mas foi o que eu falei a gente sobe
+ND
+Nelson Diniz
+14 minutos 53 segundos
+14:53
+Nelson Diniz 14 minutos 53 segundos
+You can learn more.
+Caroline Poteria
+15 minutos 3 segundos
+15:03
+Caroline Poteria 15 minutos 3 segundos
+Mas vai notificando o pessoal aos poucos.
+Caroline Poteria 15 minutos 6 segundos
+A gente vai subir isso, mas sobe aos poucos para não causar é problema, não é?
+ND
+Nelson Diniz
+15 minutos 14 segundos
+15:14
+Nelson Diniz 15 minutos 14 segundos
+Okay.
+Caroline Poteria
+15 minutos 16 segundos
+15:16
+Caroline Poteria 15 minutos 16 segundos
+Mas beleza, acho que assim a única questão então é essa.
+ND
+Nelson Diniz
+15 minutos 20 segundos
+15:20
+Nelson Diniz 15 minutos 20 segundos
+Ai, quando aí dá, eu acho que até o marco no final da tarde eu já tô te mandando aqui PR bonitinho.
+Caroline Poteria
+15 minutos 26 segundos
+15:26
+Caroline Poteria 15 minutos 26 segundos
+tá combinado você me mandando as terras eu já subo aqui coloco no teste e a gente a gente valida aí se você quiser dar uma olhada nas todos os códigos de salvar todos os serviços né de update eles têm essas validações básicas já
+ND
+Nelson Diniz
+15 minutos 27 segundos
+15:27
+Nelson Diniz 15 minutos 27 segundos
+Mm.
+Caroline Poteria
+15 minutos 44 segundos
+15:44
+Caroline Poteria 15 minutos 44 segundos
+Você pode pegar o validation de lá, só tira o encerrado, o cancelado mantém, só tira o encerrado.
+ND
+Nelson Diniz
+15 minutos 47 segundos
+15:47
+Nelson Diniz 15 minutos 47 segundos
+Yes.
+Caroline Poteria
+15 minutos 52 segundos
+15:52
+Caroline Poteria 15 minutos 52 segundos
+E aí ele deixa alterar também no encerrado.
+ND
+Nelson Diniz
+15 minutos 52 segundos
+15:52
+Nelson Diniz 15 minutos 52 segundos
+Got.
+Nelson Diniz 15 minutos 55 segundos
+Yes.
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Nelson Diniz 13 minutos 32 segundos
+Okay.
+Nelson Diniz 13 minutos 42 segundos
+Beleza, hoje eu consigo fazer um ajuste.
+Caroline Poteria
+13 minutos 43 segundos
+13:43
+Caroline Poteria 13 minutos 43 segundos
+Aí talvez no dia que eu for subir para a produção, como é o micro serviço, acho que eu posso subir durante o dia. Aí eu acho que eu vou só precisar de você para a gente, caso tenha alguma questão, né? Aí você tá de apoio para minha humilde pessoa.
+Caroline Poteria 13 minutos 58 segundos
+mas aí eu subo durante o dia a gente organiza certinho a parte do Beck eu subo de noite aí eu já aviso eles que está em produção que o que eu acordei com eles a gente vai subir eu subo para vocês mas a gente vai subindo vai aos poucos sabe notificando o pessoal aos poucos para não correr risco de
+ND
+Nelson Diniz
+14 minutos 7 segundos
+14:07
+Nelson Diniz 14 minutos 7 segundos
+Okay.
+Caroline Poteria
+14 minutos 15 segundos
+14:15
+Caroline Poteria 14 minutos 15 segundos
+De para poder ir testando, sentindo como vai ser a aderência em produção, porque no teste é uma coisa, o pessoal está com uma dificuldade.
+ND
+Nelson Diniz
+14 minutos 20 segundos
+14:20
+Nelson Diniz 14 minutos 20 segundos
+É porque se der, se der alguma coisa ruim, é melhor que dê ruim, não é meio do que 1000, não é?
+Caroline Poteria
+14 minutos 26 segundos
+14:26
+Caroline Poteria 14 minutos 26 segundos
+exatamente e assim eles já estão com muita dificuldade para porque toda vez que eu falo olha tá no ambiente de staging esse ambiente cuidado mostra a URL falo cuidado mas assim vocês podem fazer o que quiser eu falei aí deu 5 minutos a menina aí agora eu posso apagar os testes que eu fiz para não confundir os reguladores eu falei então como eu avisei
+Caroline Poteria 14 minutos 46 segundos
+esse daqui é um ambiente de teste pode fazer o que você quiser mas né é o usuário não tem muito o que fazer né É difícil entrar na cabeça então não vou julgá-los né então é isso mas foi o que eu falei a gente sobe
+ND
+Nelson Diniz
+14 minutos 53 segundos
+14:53
+Nelson Diniz 14 minutos 53 segundos
+You can learn more.
+Caroline Poteria
+15 minutos 3 segundos
+15:03
+Caroline Poteria 15 minutos 3 segundos
+Mas vai notificando o pessoal aos poucos.
+Caroline Poteria 15 minutos 6 segundos
+A gente vai subir isso, mas sobe aos poucos para não causar é problema, não é?
+ND
+Nelson Diniz
+15 minutos 14 segundos
+15:14
+Nelson Diniz 15 minutos 14 segundos
+Okay.
+Caroline Poteria
+15 minutos 16 segundos
+15:16
+Caroline Poteria 15 minutos 16 segundos
+Mas beleza, acho que assim a única questão então é essa.
+ND
+Nelson Diniz
+15 minutos 20 segundos
+15:20
+Nelson Diniz 15 minutos 20 segundos
+Ai, quando aí dá, eu acho que até o marco no final da tarde eu já tô te mandando aqui PR bonitinho.
+Caroline Poteria
+15 minutos 26 segundos
+15:26
+Caroline Poteria 15 minutos 26 segundos
+tá combinado você me mandando as terras eu já subo aqui coloco no teste e a gente a gente valida aí se você quiser dar uma olhada nas todos os códigos de salvar todos os serviços né de update eles têm essas validações básicas já
+ND
+Nelson Diniz
+15 minutos 27 segundos
+15:27
+Nelson Diniz 15 minutos 27 segundos
+Mm.
+Caroline Poteria
+15 minutos 44 segundos
+15:44
+Caroline Poteria 15 minutos 44 segundos
+Você pode pegar o validation de lá, só tira o encerrado, o cancelado mantém, só tira o encerrado.
+ND
+Nelson Diniz
+15 minutos 47 segundos
+15:47
+Nelson Diniz 15 minutos 47 segundos
+Yes.
+Caroline Poteria
+15 minutos 52 segundos
+15:52
+Caroline Poteria 15 minutos 52 segundos
+E aí ele deixa alterar também no encerrado.
+ND
+Nelson Diniz
+15 minutos 52 segundos
+15:52
+Nelson Diniz 15 minutos 52 segundos
+Got.
+Nelson Diniz 15 minutos 55 segundos
+Yes.
+Caroline Poteria
+15 minutos 58 segundos
+15:58
+Caroline Poteria 15 minutos 58 segundos
+mas qualquer dúvida qualquer coisa que quiser você me fala você me chama a gente dá uma olhada junto no Beck
+ND
+Nelson Diniz
+15 minutos 58 segundos
+15:58
+Nelson Diniz 15 minutos 58 segundos
+No.
+Nelson Diniz 16 minutos 3 segundos
+Fish up, it's jumping computer.
+Caroline Poteria
+16 minutos 5 segundos
+16:05
+Caroline Poteria 16 minutos 5 segundos
+Tá bom. Então é isso, é tudo isso.
+ND
+Nelson Diniz
+16 minutos 9 segundos
+16:09
+Nelson Diniz 16 minutos 9 segundos
+Yeah, de boa.
+Caroline Poteria
+16 minutos 11 segundos
+16:11
+Caroline Poteria 16 minutos 11 segundos
+Tá ficando mais fácil, tá ficando mais fácil.
+ND
+Nelson Diniz
+16 minutos 13 segundos
+16:13
+Nelson Diniz 16 minutos 13 segundos
+É, agora está cada dia mais fácil.
+Nelson Diniz 16 minutos 17 segundos
+Okay.
+Caroline Poteria
+16 minutos 17 segundos
+16:17
+Caroline Poteria 16 minutos 17 segundos
+Combinado, então?
+Caroline Poteria 16 minutos 20 segundos
+Beleza Nelson, acho que é isso, mas qualquer coisa você me chama se precisar.
+ND
+Nelson Diniz
+16 minutos 23 segundos
+16:23
+Nelson Diniz 16 minutos 23 segundos
+Tower something.
+Caroline Poteria
+16 minutos 25 segundos
+16:25
+Caroline Poteria 16 minutos 25 segundos
+Belê? Valeu!
+ND
+Nelson Diniz
+16 minutos 26 segundos
+16:26
+Nelson Diniz 16 minutos 26 segundos
+Beleza.
+Caroline Poteria
+16 minutos 29 segundos
+16:29
+Caroline Poteria 16 minutos 29 segundos
+Tell me. Imagina, brigada you. Tchau, tchau.
+ND
+Nelson Diniz
+16 minutos 32 segundos
+16:32
+Nelson Diniz 16 minutos 32 segundos
+Gotcha.
+Nelson Diniz 16 minutos 36 segundos
+Yes.
+Caroline Poteria
+16 minutos 36 segundos
+16:36
+Caroline Poteria 16 minutos 36 segundos
+Yeah.
+
+
+Caroline Poteria
+parou a transcrição
+ND
+Nelson Diniz
+0 minutos 4 segundos
+0:04
+Nelson Diniz 0 minutos 4 segundos
+Yeah.
+Caroline Poteria
+0 minutos 5 segundos
+0:05
+Caroline Poteria 0 minutos 5 segundos
+Chegou, cadê?
+Caroline Poteria 0 minutos 9 segundos
+Cadê quando que ele veio? Ele caiu pra gente domingo, ontem à tarde. Aí eu não sei o que aconteceu.
+ND
+Nelson Diniz
+0 minutos 17 segundos
+0:17
+Nelson Diniz 0 minutos 17 segundos
+He.
+Nelson Diniz 0 minutos 18 segundos
+Será que a estabilidade da caixa porque ele deu excesso de tentativas?
+Caroline Poteria
+0 minutos 24 segundos
+0:24
+Caroline Poteria 0 minutos 24 segundos
+Pode ser e de assim, apesar que eu também não testei mais, mas assim só deu esse, tá? Só veio esse, veio ontem 5 e meia, 5 e 46 e só.
+ND
+Nelson Diniz
+0 minutos 36 segundos
+0:36
+Nelson Diniz 0 minutos 36 segundos
+Tá, eu vou ver porque se for isso daí é certo de tentativas, ele pode até bloquear o token. Eu vou dar uma olhada.
+Caroline Poteria
+0 minutos 42 segundos
+0:42
+Caroline Poteria 0 minutos 42 segundos
+Beleza, é, eu te mandei porque assim eu não sei o que pode ser. Aí eu falei, vou mandar porque vai que alguma coisa do código que se der para tratar no código, ótimo.
+Caroline Poteria 0 minutos 52 segundos
+Mas assim, não deu mais. Então eu posso até mandar um e-mail lá depois para ver se foi, né? Mas não deu mais erro.
+Caroline Poteria 15 minutos 6 segundos
+A gente vai subir isso, mas sobe aos poucos para não causar é problema, não é?
+ND
+Nelson Diniz
+15 minutos 14 segundos
+15:14
+Nelson Diniz 15 minutos 14 segundos
+Okay.
+Caroline Poteria
+15 minutos 16 segundos
+15:16
+Caroline Poteria 15 minutos 16 segundos
+Mas beleza, acho que assim a única questão então é essa.
+ND
+Nelson Diniz
+15 minutos 20 segundos
+15:20
+Nelson Diniz 15 minutos 20 segundos
+Ai, quando aí dá, eu acho que até o marco no final da tarde eu já tô te mandando aqui PR bonitinho.
+Caroline Poteria
+15 minutos 26 segundos
+15:26
+Caroline Poteria 15 minutos 26 segundos
+tá combinado você me mandando as terras eu já subo aqui coloco no teste e a gente a gente valida aí se você quiser dar uma olhada nas todos os códigos de salvar todos os serviços né de update eles têm essas validações básicas já
+ND
+Nelson Diniz
+15 minutos 27 segundos
+15:27
+Nelson Diniz 15 minutos 27 segundos
+Mm.
+Caroline Poteria
+15 minutos 44 segundos
+15:44
+Caroline Poteria 15 minutos 44 segundos
+Você pode pegar o validation de lá, só tira o encerrado, o cancelado mantém, só tira o encerrado.
+ND
+Nelson Diniz
+15 minutos 47 segundos
+15:47
+Nelson Diniz 15 minutos 47 segundos
+Yes.
+Caroline Poteria
+15 minutos 52 segundos
+15:52
+Caroline Poteria 15 minutos 52 segundos
+E aí ele deixa alterar também no encerrado.
+ND
+Nelson Diniz
+15 minutos 52 segundos
+15:52
+Nelson Diniz 15 minutos 52 segundos
+Got.
+Nelson Diniz 15 minutos 55 segundos
+Yes.
+Caroline Poteria
+15 minutos 58 segundos
+15:58
+Caroline Poteria 15 minutos 58 segundos
+mas qualquer dúvida qualquer coisa que quiser você me fala você me chama a gente dá uma olhada junto no Beck
+ND
+Nelson Diniz
+15 minutos 58 segundos
+15:58
+Nelson Diniz 15 minutos 58 segundos
+No.
+Nelson Diniz 16 minutos 3 segundos
+Fish up, it's jumping computer.
+Caroline Poteria
+16 minutos 5 segundos
+16:05
+Caroline Poteria 16 minutos 5 segundos
+Tá bom. Então é isso, é tudo isso.
+ND
+Nelson Diniz
+16 minutos 9 segundos
+16:09
+Nelson Diniz 16 minutos 9 segundos
+Yeah, de boa.
+Caroline Poteria
+16 minutos 11 segundos
+16:11
+Caroline Poteria 16 minutos 11 segundos
+Tá ficando mais fácil, tá ficando mais fácil.
+ND
+Nelson Diniz
+16 minutos 13 segundos
+16:13
+Nelson Diniz 16 minutos 13 segundos
+É, agora está cada dia mais fácil.
+Nelson Diniz 16 minutos 17 segundos
+Okay.
+Caroline Poteria
+16 minutos 17 segundos
+16:17
+Caroline Poteria 16 minutos 17 segundos
+Combinado, então?
+Caroline Poteria 16 minutos 20 segundos
+Beleza Nelson, acho que é isso, mas qualquer coisa você me chama se precisar.
+ND
+Nelson Diniz
+16 minutos 23 segundos
+16:23
+Nelson Diniz 16 minutos 23 segundos
+Tower something.
+Caroline Poteria
+16 minutos 25 segundos
+16:25
+Caroline Poteria 16 minutos 25 segundos
+Belê? Valeu!
+ND
+Nelson Diniz
+16 minutos 26 segundos
+16:26
+Nelson Diniz 16 minutos 26 segundos
+Beleza.
+Caroline Poteria
+16 minutos 29 segundos
+16:29
+Caroline Poteria 16 minutos 29 segundos
+Tell me. Imagina, brigada you. Tchau, tchau.
+ND
+Nelson Diniz
+16 minutos 32 segundos
+16:32
+Nelson Diniz 16 minutos 32 segundos
+Gotcha.
+Nelson Diniz 16 minutos 36 segundos
+Yes.
+Caroline Poteria
+16 minutos 36 segundos
+16:36
+Caroline Poteria 16 minutos 36 segundos
+Yeah.
+
+
+Caroline Poteria
+parou a transcrição
